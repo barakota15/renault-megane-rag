@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_84_85_p0939_0950",
+  "chapter_or_system": "Body Electrical",
+  "notes": "Visual agent ingestion: Controls, Stalks, Switches & Wipers (p.939-950)",
+  "pages": [
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98931R, A1, A2, A3, A4, B1, B2, B3, B4",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "door mirror control switch, electric mirror adjustment, pinout, connector C, commande rétroviseur extérieur, connecteur, مفتاح مرايات كهرباء, فيشة المرايات, ضبط المرايا, كهرباء الباب",
+      "page_number": 939,
+      "section_title": "CONTROLS - SIGNALS - Switches on door panel (Door Mirror Control (C))",
+      "transcribed_text": "CONTROLS - SIGNALS\nSwitches on door panel (84)\n\nDOOR MIRROR CONTROL (C)\n\nControl position / Outputs table:\nRight hand door mirror:\n- Up (↑): B4 (-), B2 (+)\n- Down (↓): B4 (+), B2 (-)\n- Left (←): B4 (-), B1 (+)\n- Right (→): B4 (+), B1 (-)\nLeft hand door mirror:\n- Up (↑): B4 (-), A3 (+)\n- Down (↓): B4 (+), A3 (-)\n- Left (←): B4 (-), A1 (+)\n- Right (→): B4 (+), A1 (-)\n\nNOTE: this switch does not have night illumination.\n\nCONNECTION:\nTrack | Allocation\nA1 | Left/right orientation driver's door mirror\nA2 | Earth\nA3 | Up/down orientation driver's door mirror\nA4 | Not used\nB1 | Left/right orientation passenger's door mirror\nB2 | Up/down orientation passenger's door mirror\nB3 | + before ignition\nB4 | Common door mirrors",
+      "visual_description": "Technical line drawing (98931R) showing a 3D perspective view of the door mirror control switch (C) and its 2-row, 8-pin connector housing. Rows are labeled A (bottom/inner) and B (top/outer) with terminal positions numbered 1 (right) to 4 (left). Also includes an output polarity truth table for right-hand and left-hand mirror directions (up, down, left, right) across tracks B4, B2, B1, A1, A3, and an 8-track connector pinout table."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "99297R",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "passenger window switch, electric window switch, door panel switch, pinout, lève-vitre passager, interrupteur lève-vitre, زرار زجاج كهرباء, مفتاح زجاج الراكب, فيشة زرار الزجاج, باب الراكب",
+      "page_number": 940,
+      "section_title": "CONTROLS - SIGNALS - Switches on door panel (Passenger's Window Switch)",
+      "transcribed_text": "CONTROLS - SIGNALS\nSwitches on door panel (84)\n\nPASSENGER'S WINDOW SWITCH ON PASSENGER'S DOOR\n\nCONNECTION:\nTrack | Allocation\n1 | + lighting\n2 | Motor supply\n3 | + or - motor\n4 | Earth\n5 | + or - motor\n6 | Motor supply",
+      "visual_description": "Technical line drawing (99297R) showing a perspective view of the passenger's door electric window rocker switch from the rear connector side. Arrows indicate the 6 inline terminal pins numbered 1 (left) through 6 (right). Below the drawing is a 6-track CONNECTION pinout allocation table."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "95073-6R, Chapter 81, A1, A2, A3, B1, B2, B3",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "sunroof switch, roof console, removal, pinout, tilt, slide, toit ouvrant, console de pavillon, interrupteur, مفتاح فتحة السقف, كونسول السقف, زرار فتحة سقف, فيشة فتحة السقف",
+      "page_number": 941,
+      "section_title": "CONTROLS - SIGNALS - Roof console switch (Sunroof Switch)",
+      "transcribed_text": "CONTROLS - SIGNALS\nRoof console switch (84)\n\nSUNROOF SWITCH\n\nREMOVAL\nTo remove this switch, the roof console has to be removed.\nTo do this, follow the method described in the \"Roof\" section of chapter 81.\nDisconnect the connector.\nThen slacken the 2 switch mountings.\n\nCONNECTION:\nTrack | Allocation\nA1 | Sunroof motor and relay\nA2 | Not used\nA3 | Tilt supply\nB1 | Slide supply\nB2 | Earth\nB3 | Motor through relay",
+      "visual_description": "Technical line drawing (95073-6R) showing a perspective view of the sunroof switch assembly and its recessed 2-row, 6-pin connector cavity. Row A (top) and row B (bottom) are labeled with arrows, and terminal columns 1 (left) and 3 (right) are marked with vertical arrows. Below the diagram is the 6-track CONNECTION pinout table (A1–A3, B1–B3)."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "99296R, A1, A2, A3, B1, B2, B3",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "childproofing switch, rear window lock, centre console, gear lever console, pinout, sécurité enfants, condamnation vitres arrière, زرار أمان الأطفال, قفل زجاج خلفي, كونسول وسط, عصاية الفتيس",
+      "page_number": 942,
+      "section_title": "CONTROLS - SIGNALS - Centre console switches (Childproofing Switch)",
+      "transcribed_text": "CONTROLS - SIGNALS\nCentre console switches (84)\n\nCHILDPROOFING SWITCH\nThis prevents the rear windows being operated.\n\nREMOVAL\nTo remove this switch, unclip the switch mounting plate (C) located on the front of the gear lever console.\nSlacken the 2 switch mountings.\n\nCONNECTION:\nTrack | Allocation\nA1 | + after ignition\nA2 | Not used\nA3 | Not used\nB1 | + lighting\nB2 | Earth\nB3 | Rear windows lock",
+      "visual_description": "Two technical illustrations: on the left, a stippled dashboard/centre console view showing the steering wheel, air vents, HVAC controls, and gear lever with callout C pointing to the switch mounting plate in front of the gear lever console; on the right (99296R), a rear view of the removed switch mounting plate showing the 2-row, 6-pin connector with rows B (left) and A (right) and pin positions 1 (top) to 3 (bottom). Below the right drawing is the 6-track CONNECTION pinout table."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "99725R, 98928-1R, 98928-2R",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "rear window switches, centre console, grey connector, green connector, pinout, lève-vitres arrière, console centrale, زراير زجاج خلفي, مفتاح زجاج خلفي, فيشة رمادي, فيشة خضراء, كونسول وسط",
+      "page_number": 943,
+      "section_title": "CONTROLS - SIGNALS - Centre console switches (Rear Window Switches)",
+      "transcribed_text": "CONTROLS - SIGNALS\nCentre console switches (84)\n\nREAR WINDOW SWITCHES\n\nREMOVAL\nUnclip the switch mounting plate (A) from the centre unit.\nDisconnect the connectors.\nRemove the switches, after having noted their positions, by pressing the 4 lugs (B).\nNOTE: an inscription on each unit shows the colour of the connector to which it is connected.\nIn addition, a foolproofing device on the lugs means that each unit can be correctly clipped into its mounting plate.\n\nRight hand window switch (grey connector)\nLeft hand window switch (green connector)\n\nCONNECTION:\nTrack | Allocation\n1 | Raise\n2 | Earth\n3 | + after ignition\n4 | + lighting\n5 | Lower",
+      "visual_description": "Three technical illustrations: top-left (99725R) shows the rear window switch mounting plate (A) fitted in the centre console behind the handbrake/seat adjuster area; top-right (98928-1R) shows the right-hand window switch (grey connector) with 5-pin connector (tracks 1 to 5) and 4 retaining lugs (B); bottom-right (98928-2R) shows the left-hand window switch (green connector) with 5-pin connector (tracks 1 to 5) and keyed lug geometry. Bottom-left shows the 5-track CONNECTION pinout table."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "PRG57.2, 98882R, 98882-1R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "door switch, courtesy light switch, door jamb, B-pillar, rubber seal, contacteur de porte, feuillure de porte, زرار الباب, حساس الباب, لمبة الصالون, قايم الباب, كاوتشة زرار الباب",
+      "page_number": 944,
+      "section_title": "LOWER INTERIOR ACCESSORIES - Door switch",
+      "transcribed_text": "LOWER INTERIOR ACCESSORIES\nDoor switch (84)\n\nREMOVAL\nRemove the rubber seal (A).\nRotate the reference mark (B) towards the rear of the vehicle, unclip the first lug, then rotate the mark downwards and remove the switch.",
+      "visual_description": "Three line drawings: top center (PRG57.2) shows an isometric view of the door switch assembly with its ribbed rubber boot and rear connector body; bottom-left (98882R) shows the door pillar near the door latch striker with the rubber seal (A) covering the switch; bottom-right (98882-1R) shows the same pillar area with the rubber seal removed, pointing to reference mark (B) on the switch body for rotating and unclipping."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "92101R",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "cigar lighter, cigarette lighter, bulb replacement, ashtray, pinout, allume-cigares, cendrier, ولاعة العربية, لمبة الولاعة, طفاية السجاير, فيشة الولاعة",
+      "page_number": 945,
+      "section_title": "LOWER INTERIOR ACCESSORIES - Cigar lighter",
+      "transcribed_text": "LOWER INTERIOR ACCESSORIES\nCigar lighter (84)\n\nREMOVAL\nIgnition off, remove the ashtray.\nRemove the ashtray mounting plate by slackening the two bolts.\nRemove the heating element of the cigar lighter.\nDisconnect the connector and the single filament.\nTo remove the body of the cigar lighter (1), push on the rear of the body whilst unclipping the two lugs (2).\nRemove the plastic lighting surround (3) by pushing on the back.\nNOTE: to remove the light bulb (4), remove the cigar lighter completely and unclip the screen (5) at (A) then remove the bulb.\n\nTrack | Allocation\n1 | Earth\n3 | + after ignition\n\nSingle filament : + lighting.",
+      "visual_description": "Technical line drawing (92101R) of the cigar lighter assembly with callouts: (1) cigar lighter body, (2) two retaining lugs, (3) plastic lighting surround ring, (4) light bulb inside the side illumination housing, (5) translucent bulb screen cover, and (A) unclipping point for screen (5). Below the instructions is a connection pinout table for tracks 1 and 3 plus the single filament lighting wire."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98923S, 98924R, 98932R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "lighting rheostat, dimmer, beam adjustment control, passenger compartment fuses, support plate, rhéostat d'éclairage, réglage faisceau, عتامة التابلوه, مفتاح إضاءة العدادات, ريوستات الإضاءة, علبة فيوزات الصالون, ضبط الفوانيس",
+      "page_number": 946,
+      "section_title": "LOWER INTERIOR ACCESSORIES - Lighting rheostat",
+      "transcribed_text": "LOWER INTERIOR ACCESSORIES\nLighting rheostat (84)\n\nREMOVAL - REFITTING\nDisconnect the battery.\nRemove the access cover of the passenger compartment fuses.\nSlacken the 2 mountings (F) of the beam adjustment control and lighting rheostat support plate.\nRemove the plate and disconnect the connectors (depending on equipment).\nUnclip the rheostat (C) from the support plate.",
+      "visual_description": "Three technical illustrations: top-left (98923S) shows the lower-left dashboard with the passenger compartment fuse box access cover below the headlamp beam adjustment and lighting rheostat thumbwheels; bottom-left (98924R) shows the fuse box cover removed, revealing the interior fuses and arrows pointing to the 2 mounting screws (F) of the support plate; top-right (98932R) shows the rear of the removed support plate with callout (C) identifying the lighting rheostat clipped next to the headlamp beam adjuster."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98917R, 98735R, 98848R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "clock, display unit, upper dashboard removal, loudspeaker grilles, montre, afficheur, planche de bord supérieure, ساعة التابلوه, شاشة الساعة, فك التابلوه العلوي, غطاء السماعات",
+      "page_number": 947,
+      "section_title": "LOWER INTERIOR ACCESSORIES - Clock",
+      "transcribed_text": "LOWER INTERIOR ACCESSORIES\nClock (84)\n\nREMOVAL - REFITTING\nDisconnect the battery.\nRemove:\n- the loud speaker grilles (on top of the dashboard),\n- the upper part of the dashboard.\nTo do this:\n  - slacken the 2 mountings (A),\n  - unclip the upper part on the front,\n  - lift it and remove it forwards.\n- the 3 mounting bolts (J) of the display unit and release it\n\nUnclip the clock module from the mounting (display unit).",
+      "visual_description": "Three technical illustrations: middle-left (98917R) shows the driver's side dashboard and steering wheel with callout A indicating the upper dashboard mounting bolt under the loudspeaker grille; bottom-left (98735R) shows the removed upper dashboard pad with arrows at the two outer mounting points and curved arrows showing lifting and pulling forward; top-right (98848R) shows the exposed central display unit housing with three arrows labeled J pointing to its 3 mounting bolts."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98920R, A1, A2, A3, B1, B2, B3",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "clock connector, display unit pinout, exterior temperature sensor, day night lighting, montre, afficheur, sonde température extérieure, brochage, فيشة الساعة, حساس حرارة الجو الخارجي, شاشة التابلوه, توصيلات الساعة",
+      "page_number": 948,
+      "section_title": "LOWER INTERIOR ACCESSORIES - Clock (Connection)",
+      "transcribed_text": "LOWER INTERIOR ACCESSORIES\nClock (84)\n\nCONNECTION (in more detail)\n\nTrack | Allocation\nA1 | Exterior temperature sensor\nA2 | + Day - night lighting through relay\nA3 | + lighting\nB1 | + before ignition\nB2 | Earth\nB3 | + Accessories",
+      "visual_description": "Technical line drawing (98920R) showing the rear view of the clock/display unit housing. On the left side is a 2-row, 6-pin connector labeled with rows B (left) and A (right) and pin positions 1 (top) to 3 (bottom), alongside larger central multi-pin display/radio connectors and a bulb socket. Below the drawing is the 6-track CONNECTION pinout allocation table (A1–A3, B1–B3)."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "Elé. 1294-01, XR25, Chapter 87",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "front wipers, automatic operation, intermittent wipe, connection unit, UCH, seized mechanism, Elé. 1294-01, XR25, essuie-glaces avant, fonctionnement automatique, مساحات أمامية, تشغيل أوتوماتيك للمساحات, زرجينة المساحات, وحدة التحكم, كشف أعطال XR25",
+      "page_number": 949,
+      "section_title": "WIPERS - Front wipers (Automatic Operation & Special Tooling)",
+      "transcribed_text": "WIPERS\nFront wipers (85)\n\nSPECIAL TOOLING REQUIRED\nElé. 1294-01 | Tool for removing wiper arm holders\n\nFRONT WIPERS AUTOMATIC OPERATION\nSpecial operating notes\n\nDuring normal use, the front wipers operate at intermittent, slow or high speed.\nUnder certain conditions and depending on the equipment of the vehicle, the connection unit will operate the front wipers.\nWhen driving, when a wiper speed is selected, stopping the vehicle will reduce the wiper speed to the next slowest speed:\n- from continuous high speed to continuous slow speed,\n- from continuous slow speed to intermittent wipe.\nWhen the vehicle starts to move, the wipe speed returns to the original speed.\n\nNOTE:\n- operating the stalk takes priority and therefore cancels the automatic operation,\n- automatic operation is not active if slow or fast speed is selected when the vehicle is stationary.\n\nSPECIAL NOTES:\n- if a large force is exerted on the wiper arm (e.g.: at high speed,...) when operating at high speed, the electronic connection unit automatically switches to the slow speed in order to improve wiping in certain climatic conditions,\n- if the wiper mechanism seizes (e.g.: frozen windscreen, ...) the system automatically cuts its supply.\n\nFault finding\nFor fault finding, refer to chapter 87 (fault finding using the XR25 and the connection unit).",
+      "visual_description": "Text-only specification page containing a boxed SPECIAL TOOLING REQUIRED table listing Elé. 1294-01 (Tool for removing wiper arm holders), followed by operating logic notes for front wiper automatic speed reduction and overload protection, plus fault-finding reference to Chapter 87 and XR25."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "Elé. 1294-01, Technical Note 2280, 98485-1R1, 98908R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front wiper motor, wiper mechanism removal, wiper arm torque, 2.2 daN.m, scuttle panel grille, park position, Elé. 1294-01, essuie-glace avant, moteur essuie-glace, tringlerie, couple de serrage, موتور المساحات, مقصات المساحات, أذرع المساحات, عزم ربط, هواية المساحات",
+      "page_number": 950,
+      "section_title": "WIPERS - Front wipers (Removing & Refitting Mechanism/Motor Assembly)",
+      "transcribed_text": "WIPERS\nFront wipers (85)\n\nREMOVING THE MECHANISM/MOTOR ASSEMBLY\n(not including removing the heating devices, see following pages depending on equipment)\n\nEnsure that the motor is in the park position.\nDisconnect the battery.\nNote the wiper arm park position.\nRemove:\n- the nut covers from the wiper arms,\n- the mounting nuts for the wiper arms (A).\nRemove the wiper arms from their pins using the special tool Elé. 1294-01 as stated in Technical Note 2280.\n\nOpen the bonnet.\nRemove:\n- the seal (B),\n- the three mounting bolts (A) of the two scuttle panel grilles,\n- the scuttle panel grilles towards the front to release them from the windscreen,\n- the two sealing plugs and nuts (C) from the wiper arm pins,\n- the two wiper mechanism mounting bolts (D) after having disconnected the motor.\n\nRemove the wiper motor/mechanism assembly.\n\nREFITTING\nReconnect the connector after having refitted the mechanism.\nCheck that the motor is in the park position before refitting the wiper arms.\nClean the splines on the wiper arm pins using a wire brush.\nRefit the wiper arms.\nFit new nuts and tighten to a torque of 2.2 daN.m (± 20 %) using a torque wrench.",
+      "visual_description": "Two technical line drawings of the front cowl/scuttle area: bottom-left (98485-1R1) shows the engine bay cowl seal (B) and scuttle panel grille mounting bolts (A) with the bonnet open; top-right (98908R) shows the scuttle cavity with grilles removed, indicating the two wiper arm pivot shaft sealing plugs and nuts (C) and the two wiper mechanism mounting bolts (D)."
+    }
+  ]
+}

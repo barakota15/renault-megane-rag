@@ -1,0 +1,117 @@
+{
+  "batch_id": "wf_19c_p0293_0302",
+  "chapter_or_system": "Fuel System",
+  "notes": "Visual agent ingestion: Fuel Tank, Fuel Pump & Level Sender (p.293-302)",
+  "pages": [
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "Mot. 1199, Mot. 1265, Mot. 1265-01, INTAIRCO, 333, 97163R2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "fuel tank, draining fuel tank, petrol, quick release union, Mot. 1265, Mot. 1265-01, Mot. 1199, INTAIRCO pneumatic pump, piston pump 333, réservoir à carburant, vidange réservoir, raccord rapide, تانك بنزين، تفريغ التانك، طلمبة بنزين، وصلة سريعة، الكنبة الخلفية",
+      "page_number": 293,
+      "section_title": "FUEL TANK - Fuel tank",
+      "transcribed_text": "EQUIPMENT REQUIRED:\n- INTAIRCO pneumatic pump for draining the fuel tank (petrol or diesel), (see EQUIPMENT 95 catalogue).\n- Piston pump 333 (for draining diesel fuel tank).\n\nSPECIAL TOOLING REQUIRED:\n- Mot. 1199: Exhaust pipe cutting tool\n- Mot. 1265 / Mot 1265-01: Pliers for removing quick release unions\n\nIMPORTANT :\nduring the complete removal and refitting operation, do not smoke and keep all heat sources away from the working area.\n\nDRAINING THE FUEL TANK (petrol version)\nRemove the plastic access cover (under the rear right hand seat).\nRemove the clip (if fitted).\nDisconnect the quick release union (1), Mot. 1265 (see below for details on fitting the pliers).\nFit a pipe onto outlet (A) long enough to empty into a container outside the vehicle.\nNote : the INTAIRCO pneumatic pump may also be used (see EQUIPMENT 95 catalogue) or piston pump 333. Refer to your After Sales Head Office for more details.",
+      "visual_description": "Overhead perspective technical drawing (ref. 97163R2) of the fuel tank pump and sender access hatch located under the rear right-hand seat, showing the top of the assembly with quick-release fuel union (1) and fuel outlet stub (A) where a drain hose is attached, along with directional alignment arrows on the top housing."
+    },
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "B, 98756R1, 99641S, 76003S, INTAIRCO, 333",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "fuel pump relay, engine connection unit, shunt tracks 3 and 5, 5 mm2 wire, draining fuel tank, diesel, INTAIRCO pneumatic pump, piston pump 333, relais pompe à carburant, boîtier interconnexion moteur, كتوت طلمبة البنزين، ريلي طلمبة، علبة فيوزات الحوض، تفريغ تانك، ديزل",
+      "page_number": 294,
+      "section_title": "FUEL TANK - Fuel tank",
+      "transcribed_text": "In the engine compartment, disconnect the fuel pump relay (identifiable as it has larger section wires , 5 mm², on tracks 3 and 5) located in the engine connection unit.\n\nB - Fuel relay\n\nShunt tracks 3 and 5 and allow the fuel to run out until it is only pumped out intermittently.\nDisconnect the shunt.\nReconnect the relay.\nDisconnect the battery.\n\nDRAINING THE FUEL TANK (diesel version)\nAs there is no electric fuel pump, a pump must be used to drain the fuel tank.\nUse for example:\n- the INTAIRCO pneumatic pump (see EQUIPMENT 95 catalogue),\n- piston pump 333. Refer to your After Sales Head Office for more details.",
+      "visual_description": "Three technical illustrations: (1) Top-left (ref. 98756R1): Engine bay view next to the coolant expansion tank (marked MAXI/MINI) showing the engine connection unit with arrow B pointing to the fuel pump relay; (2) Top-right (ref. 99641S): Boxed INTAIRCO pneumatic fuel draining pump with coiled hoses; (3) Bottom-right (ref. 76003S): Hand-operated piston pump 333 with reservoir and hose."
+    },
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "Mot. 1265, Mot. 1265-01, Mot. 1199, 97163R4, 99090R, 99091R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "removing fuel tank, electrical connector, quick release unions, silencer, Mot. 1199, heat shields, strut, handbrake adjuster, dimension X, dépose réservoir carburant, écran thermique, frein à main, فك تانك البنزين، فيشة الطلمبة، عازل حرارة، واير فرامل اليد، الشكمان",
+      "page_number": 295,
+      "section_title": "FUEL TANK - Fuel tank",
+      "transcribed_text": "REMOVING THE FUEL TANK (petrol or diesel versions)\nVehicle on a 2 post lift.\nDisconnect the electrical connector (2) and the quick release unions , Mot. 1265 or Mot. 1265-01 (see below for positioning the pliers).\nLift the vehicle.\nRemove the silencer, use the pipe cutting tool Mot. 1199 (see Exhaust section).\nRemove the heat shields (3) and (4) and the strut (5).\nMeasure dimension X before releasing the handbrake adjuster.\nSlacken the adjuster to release the left and right hand cables (release the plastic cable stop with care).",
+      "visual_description": "Three technical illustrations: (1) Left (ref. 97163R4): Overhead view of the fuel pump/sender unit in the tank opening with callout (2) pointing to the electrical connector; (2) Top-right (ref. 99090R): Underbody view showing heat shields (3) and (4) and underbody strut (5); (3) Bottom-right (ref. 99091R): Underbody handbrake cable adjuster assembly indicating dimension X to be measured before slackening the adjuster and releasing the left and right handbrake cables."
+    },
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "Mot. 1265, Mot. 1265-01, 99216S, 96420R2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "fuel tank filler neck, Mot. 1265, Mot. 1265-01, 8 mm pipe, 10 mm pipe, mounting bolts, brake pipes, O rings, quick release union, refitting, goulotte de remplissage, raccord rapide, ماسورة التفويل، تانك بنزين، زرادية وصلات سريعة، مسامير تثبيت التانك، مواسير الفرامل، أورينج",
+      "page_number": 296,
+      "section_title": "FUEL TANK - Fuel tank",
+      "transcribed_text": "Disconnect the pipes from the fuel tank filler neck using tool Mot. 1265.\nFit a jack under the fuel tank.\nRemove the 3 mounting bolts at the front of the fuel tank.\nSlacken the mounting bolts for the rear mounting sufficiently to allow the fuel tank to be released.\n\nIMPORTANT:\nwhen removing the fuel tank, release the brake pipes sufficiently to avoid deforming them.\n\nMot. 1265 : 8 mm diameter pipe.\nMot. 1265-01 : 10 mm diameter pipe (diesel fuel supply circuit).\n\nREFITTING\nRefitting is the reverse of removal.\nTake care not to compress the pipes (risk of a leak).\nFit the quick release unions by hand and ensure they click together correctly (two O rings ensure sealing).\nTake care to ensure the heat shields are correctly refitted.",
+      "visual_description": "Two technical illustrations: (1) Top-left (ref. 99216S): Underbody view of the fuel tank filler neck pipe connections and corrugated boot; (2) Top-right (ref. 96420R2): Detail diagram showing pliers Mot. 1265 or Mot. 1265-01 positioned on a quick-release pipe union collar with directional arrows indicating squeezing the handles and pulling the union axially off the fuel pipe."
+    },
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "DI1903, DI1904, DI1905, PRG19.3",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "filler neck, unleaded petrol, diesel, degassing, breather, canister, overfilling valve, pressure safety valve, restriction valve, rollover valve, goulotte remplissage, clapet anti-retournement, canister, زور تانك البنزين، فالف تهوية، كانيستر بخار البنزين، صمام أمان، تانك بنزين",
+      "page_number": 297,
+      "section_title": "FUEL TANK - Filler neck",
+      "transcribed_text": "UNLEADED PETROL / DIESEL\n\n1 - Filler neck outlet - fuel passage\n2 - Degassing when filling\n3 - Breather\n4 - Connection to canister (petrol vapour)\n\nA - Overfilling valve\nB - Excess - insufficient pressure safety valve\nC - Restriction valve\nD - Valve preventing leaks if the vehicle is turned over",
+      "visual_description": "Composite technical diagram consisting of an exploded/perspective overview of the fuel tank and filler neck assembly (ref. PRG19.3) linked by arrows to three cross-sectional drawings: (1) Top-left (ref. DI1903): Unleaded petrol filler neck cross-section showing fuel passage (1), degassing during filling (2), breather (3), canister vapour connection (4), overfilling valve (A), excess/insufficient pressure safety valve (B), and restriction valve (C); (2) Top-right (ref. DI1904): Diesel filler neck cross-section showing passages (1), (2), (3) and pressure safety valve (B); (3) Bottom-right (ref. DI1905): Cross-section of the anti-leak rollover valve (D) showing internal spring-loaded valve and breather passage (3)."
+    },
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "99212R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "filler neck, role of the valves, over-filling valve, pressure safety valve, restriction valve, unleaded fuel, canister, oxygen sensor, catalytic converter, breather, clapet surremplissage, mise à l'air libre, غطا التانك، بلف تهوية التانك، كانيستر، علبة البيئة، حساس الشكمان",
+      "page_number": 298,
+      "section_title": "FUEL TANK - Filler neck",
+      "transcribed_text": "ROLE OF THE VALVES\n\nA) Over-filling valve\nWhen the fuel filler cap is removed, the valve is closed, locking a volume of air in the breather chamber. This prevents fuel from entering this chamber.\nWhen the filler cap is replaced, the valve opens and the fuel tank breather is again connected to the canister.\n\nB) Excess - insufficient pressure safety valve\nIf the fuel vapour recirculation circuit is blocked, this valve prevents the fuel tank from excess pressure (the fuel tank would otherwise inflate) or insufficient pressure (as fuel is used, the fuel tank would be crushed).\n\nC) Restriction valve\nThis valve prevents leaded fuel from entering the fuel tank.\n\nD) Valve preventing leaks if the vehicle is turned over\nIf the vehicle is turned over, this valve prevents the fuel tank from emptying, either through the pipe to the canister or the breather pipe (Diesel).\n\nThe fuel tank has a sealed filler cap and a ventilation circuit.\nThe filler neck for unleaded fuel has:\n- an opening which is narrower and incompatible with a leaded fuel pump nozzle (lead would pollute the depollution system: the oxygen sensor and catalytic converter),\n- a valve blocking the filling opening (C) (to prevent fuel vapour evaporating or fuel coming out of the tank).\n\nRefitting the fuel filler cap releases the over-filling valve (A), allowing the tank to breathe through the breather.",
+      "visual_description": "Technical drawing (ref. 99212R) of the open fuel filler door and unleaded filler neck opening with the filler cap removed, showing callouts for the over-filling valve actuator (A) and the internal filling-opening restriction/flap valve (C)."
+    },
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "A1, B1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fuel gauge, gauge sender unit, resistance, ohms, terminals A1 and B1, float height H, petrol, diesel, jauge à carburant, résistance, flotteur, عوامة البنزين، مقاومة العوامة، قراءة العداد، أوم، طرف A1 B1",
+      "page_number": 299,
+      "section_title": "FUEL TANK - Gauge",
+      "transcribed_text": "For petrol engines, the pump and gauge sender unit are an inseparable assembly.\nFor diesel engines, there is no pump submerged in the fuel tank, there is only a gauge sender unit.\nFor removing the gauge sender unit refer to the section FUEL TANK \"Pump - sender unit\".\n\nChecking the gauge sender unit\n\nDisplay | Value between terminals A1 and B1 (in Ω)\n4/4 | 7 maximum\n3/4 | 54.5 ± 7\n1/2 | 98 ± 10\n1/4 | 155 ± 16\nMinimum | 300 ± 20\n\nEnsure the resistance varies by moving the float.\n\nDisplay | Height H (in mm)\n4/4 | 48\n3/4 | 90\n1/2 | 133\n1/4 | 147\nMinimum | 190\n\nMeasuring the height H\nWith the gauge sender unit removed, place it on a flat surface.\nH is the height measured between the float pin and the working surface.\n\nNOTE : these value are given for information only.",
+      "visual_description": "Specification and test page with two calibration tables for the fuel gauge sender unit: Table 1 lists resistance in Ohms between terminals A1 and B1 for gauge positions 4/4, 3/4, 1/2, 1/4, and Minimum; Table 2 lists float pin height H in millimeters for the same gauge positions. No drawings or wiring schematics."
+    },
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "Mot. 1264-01, Mot. 1265, Mot. 1265-01, 97163R5",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "fuel pump, sender unit, Mot. 1264-01, Mot. 1265, Mot. 1265-01, removal, rear bench seat, electrical connector, safety clips, ensemble pompe jauge, écrou de fixation, طلمبة البنزين، العوامة، فك الطلمبة، الكنبة الخلفية، مفتاح صامولة الطلمبة، فيشة الطلمبة",
+      "page_number": 300,
+      "section_title": "FUEL TANK - Pump and sender unit",
+      "transcribed_text": "SPECIAL TOOLING REQUIRED:\n- Mot. 1264-01: Wrench for removing the pump - sender unit nut.\n- Mot. 1265: Pliers for removing quick release unions (petrol engine)\n- Mot. 1265-01: Pliers for removing quick release unions (diesel engine)\n\nIMPORTANT :\nDuring all operations on the fuel tank or fuel supply circuit, it is vital to:\n- avoid smoking and keep all heat sources away from the working area,\n- take precautions against fuel splashes due to the residual pressure in the fuel pipes when they are removed.\n\nREMOVAL\nThe fuel tank does not need to be removed to remove the pump and sender unit assembly. It may be reached from inside the vehicle as follows :\n- disconnect the battery,\n- lift the rear bench seat,\n- remove the plastic cover,\n- disconnect the electrical connector (1),\n- remove the clips (2).",
+      "visual_description": "Technical drawing (ref. 97163R5) of the top of the fuel pump and sender unit accessed through the circular floor opening under the rear bench seat, with callouts: electrical connector (1), clips (2), fuel supply pipe (3), fuel return pipe (4), locking mounting nut (5), alignment arrow (F) on the unit/tank rim, and arrow (B) next to the return union."
+    },
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "Mot. 1265, Mot. 1265-01, Mot. 1264-01, 96420R1, 99367S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "fuel supply pipe, green quick release union, fuel return pipe, red quick release union, mounting nut, Mot. 1264-01, Mot. 1265, Mot. 1265-01, pompe jauge carburant, raccord vert, raccord rouge, صامولة طلمبة البنزين، خط الإمداد الأخضر، خط الراجع الأحمر، مفتاح فك الطلمبة",
+      "page_number": 301,
+      "section_title": "FUEL TANK - Pump and sender unit",
+      "transcribed_text": "Use pliers Mot. 1265 (petrol engine) or Mot. 1265-01 (diesel engine) to disconnect:\n- the fuel supply pipe (3) (marked by a green quick release union),\n- the fuel return pipe (4) (marked by a red quick release union and an arrow (B)).\n\nRemove the mounting nut (5) using tool Mot. 1264-01 (release the nut, remove the tool then slacken the nut by hand and remove it).\nRemove the pump and sender unit assembly.\n\nNOTE : if several hours may elapse between removing and refitting the pump and sender unit assembly, refit the nut to the fuel tank to prevent it from distorting.",
+      "visual_description": "Two illustrations: (1) Bottom-left (ref. 96420R1): Detail drawing showing pliers Mot. 1265 releasing a quick-release union on a fuel pipe with arrows indicating squeezing the handles and pulling the union axially; (2) Top-right (ref. 99367S): Perspective drawing of special wrench Mot. 1264-01 (cupped three-prong spanner with top square drive) used to unscrew the fuel pump and sender unit locking nut (5)."
+    },
+    {
+      "chapter_or_system": "Fuel System",
+      "component_codes": "Mot. 1265, Mot. 1265-01, A1, A2, B1, B2, C1, C2",
+      "has_illustration": false,
+      "has_wiring_diagram": true,
+      "keywords": "refitting, seal, arrow F, torque 3.5 daN.m, connector tracks, pinout, A1, A2, B1, B2, C1, C2, earth, low fuel warning light, gauge, pump, couple de serrage, affectation des voies, عزم ربط، 3.5 daN.m، جوان الطلمبة، فيشة طلمبة البنزين، بنات الفيشة، أرضي، لمبة الاحتياطي، العوامة، الطلمبة",
+      "page_number": 302,
+      "section_title": "FUEL TANK - Pump and sender unit",
+      "transcribed_text": "REFITTING\nCheck the seal is not damaged and renew it if necessary.\nFirst fit the seal on the fuel tank before refitting the assembly.\nPosition the pump and sender unit assembly (arrow (F) should be aligned with the longitudinal axis of the vehicle, pointing backwards).\nFit the nut and tighten it to a torque of 3.5 daN.m.\nClip the fuel pipes back together (tools Mot. 1265 or Mot. 1265-01 do not need to be used).\nRefit the safety clips (2).\nReconnect the electrical connector .\nRefit the plastic cover.\n\nALLOCATION OF CONNECTOR TRACKS\n\nTRACK | ALLOCATION\nA1 | Earth\nA2 | Low fuel warning light\nB1 | Gauge information to instrument panel\nB2 | Not used\nC1 | Pump\nC2 | Pump",
+      "visual_description": "Refitting procedure text and a 6-row connector pinout table (\"ALLOCATION OF CONNECTOR TRACKS\") mapping tracks A1, A2, B1, B2, C1, and C2 of the fuel pump/sender electrical connector to Earth, Low fuel warning light, Gauge information to instrument panel, Not used, Pump, and Pump. No mechanical drawings or schematics."
+    }
+  ]
+}

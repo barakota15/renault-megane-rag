@@ -1,0 +1,84 @@
+{
+  "batch_id": "wf_80_81_p0736_0742",
+  "chapter_or_system": "Electrical / Lighting",
+  "notes": "Visual agent ingestion: Battery, Headlights, Rear & Interior Lighting (p.736-742)",
+  "pages": [
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "81, 99294R, 99295R, A, B, C, D, E, F",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "courtesy light, central courtesy light, map reading light, interior lighting, 1st fitting, 2nd fitting, removal, connector, plafonnier central, lecteur de carte, éclairage intérieur, dépose, لمبة صالون، إضاءة داخلية، لمبة قراءة، سقف، فيشة، فك",
+      "page_number": 736,
+      "section_title": "REAR AND INTERIOR LIGHTING - Courtesy light (Central courtesy light / Map reading light)",
+      "transcribed_text": "REAR AND INTERIOR LIGHTING\nCourtesy light\n81\n\nCENTRAL COURTESY LIGHT\n1st fitting\nREMOVAL\nUnclip the mounting for the lenses.\nPress tabs (E) to release the courtesy light and disconnect the connector (F).\n\n2nd fitting\nREMOVAL\nUnclip the lens mounting and the switch by sliding a small screwdriver in at lug (A) to press tab (B).\n\nMAP READING LIGHT\nREMOVAL\nUnclip the map reading light mounting and the switch by sliding a small screwdriver in at lug (C) to press tab (D).",
+      "visual_description": "Four illustrations showing courtesy light and map reading light removal above the interior rear-view mirror:\n- 99294R (top left): Line drawing of the 1st fitting central courtesy light assembly mounted in the headliner between the sun visors above the rear-view mirror, with the lens mounting unclipped and arrows pointing to release tabs (E) on the left and right sides.\n- 99295R (bottom left): Line drawing showing the 1st fitting central courtesy light released from the headliner, hanging down by its wiring harness with multi-pin connector (F) indicated.\n- Top right halftone diagram: 2nd fitting central courtesy light mounted above the rear-view mirror, showing lug/slot (C) and an inset close-up of internal release tab (B) depressed by a small screwdriver.\n- Bottom right halftone diagram: Map reading light mounted alongside the central courtesy light above the rear-view mirror, showing lug (A) and release tab (D)."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "81, 99298R, L, M",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear courtesy light, interior lighting, removal, tabs, notch, connector, plafonnier arrière, éclairage intérieur, dépose, لمبة صالون خلفية، إضاءة خلفية، سقف، فيشة، فك",
+      "page_number": 737,
+      "section_title": "REAR AND INTERIOR LIGHTING - Courtesy light (Rear courtesy light)",
+      "transcribed_text": "REAR AND INTERIOR LIGHTING\nCourtesy light\n81\n\nREAR COURTESY LIGHT\nREMOVAL\nTo release the rear courtesy light, press tabs (L) by sliding a small screwdriver in at the special lugs.\nNow release notch (M) at the front of the courtesy light and disconnect the connector.",
+      "visual_description": "One isometric line drawing (99298R) showing the rear courtesy light assembly from above/side:\n- Reveals the internal festoon bulb behind the housing window and the 3-terminal electrical connector socket on top of the unit.\n- Callout (L) points to the spring release tab/lug at the rear edge of the housing.\n- Callout (M) points to the retaining notch at the front edge of the courtesy light housing."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "81, 96926S, 96926-1R, 99293S, A, B, C, 1-6",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "roof console, infrared receiver, ultrasound detector, central door locking, connector B, pinout, tracks 1-6, earth, console de pavillon, récepteur infrarouge, condamnation des portes, connecteur, كونسول سقف، رسيفر سنتر لوك، إنذار، فيشة، بنات، أرضي، فك",
+      "page_number": 738,
+      "section_title": "REAR AND INTERIOR LIGHTING - Courtesy light (Roof console)",
+      "transcribed_text": "REAR AND INTERIOR LIGHTING\nCourtesy light\n81\n\nROOF CONSOLE\nREMOVAL\nUnclip the roof console plastic cover, by moving it forwards, which mounts the infrared receiver (if the vehicle is fitted with central door locking) to release the three notches (A).\nDisconnect the connector (B) if necessary and remove the cover.\nRemove the 2 bolts (C) and release the roof console towards the front of the vehicle.\nDisconnect the various connectors.\n\nCONNECTIONS FOR CONNECTOR (B)\n(all possible connections)\nTrack | Allocation\n1 | Ultrasound detector information\n2 | Ultrasound feed\n3 | Earth\n4 | Infrared receiver return\n5 | Infrared receiver feed\n6 | Not used",
+      "visual_description": "Three line drawings and one 6-track connector pinout table:\n- 96926S (top left): Roof console with twin reading lights and dark infrared receiver dome above the rear-view mirror; two bold arrows indicate sliding the infrared receiver plastic cover forward to unclip it.\n- 99293S (bottom left): Alternative roof console style with central courtesy light, map reading light, and infrared receiver above the rear-view mirror.\n- 96926-1R (top right): Roof console with the infrared receiver plastic cover removed, showing three retaining notches (A), two mounting bolts (C), and 6-pin connector (B) with pins 1 through 6 labeled.\n- Pinout table (bottom right): Lists tracks 1 to 6 for Connector (B) covering ultrasound detector information, ultrasound feed, earth, infrared receiver return, infrared receiver feed, and track 6 not used."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "81, ALIM UC BIC, MEMO INJECT",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fuse box, passenger compartment, fuses, ratings, ABS, headlight, side light, fog light, cooling fan, interior lighting, immobiliser, UC BIC, injection, boîte à fusibles habitacle, فيوزات، علبة فيوزات الصالون، إيموبلايزر، فوانيس، ABS، مروحة، حقن",
+      "page_number": 739,
+      "section_title": "REAR AND INTERIOR LIGHTING - Fuses (Fuse box passenger compartment side)",
+      "transcribed_text": "REAR AND INTERIOR LIGHTING\nFuses\n81\n\nFUSE BOX (passenger compartment side)\nThis fuse box is located in the passenger compartment on the driver's side.\nAllocation of fuses (depending on equipment level)\n\nSymbol | Rating | Allocation\n[Heated rear screen] | 25 | Heated rear screen\n[Horn] | 15 | Horn\n[ABS] | 5 | Anti-lock braking system (ABS)\n[Left side light] | 7,5 | Left hand side light / glovebox\n[Right side light] | 7,5 | Right hand side light / instrument panel\n[Rear fog light] | 5 | Rear fog light\n[Right main beam] | 10 | Right hand main beam headlight\n[Left main beam] | 10 | Left hand main beam headlight\n[Right dipped beam] | 10 | Right hand dipped beam headlight / headlight adjustment\n[Left dipped beam] | 10 | Left hand dipped beam headlight/ headlight adjustment\n[Dual headlight] | 20 | Dual headlight fuse *\n[Instrument/stop/airbag] | 15 | Instrument panel/ stop lights / memorised seat position / airbag / pretensioners\n[Cigar lighter] | 15 | Cigar lighter / radio / illumination of controls\n[Circle] | - | Not used\n[Blower/heating] | 20 | Heating\n[Cooling fan] | 20 | Cooling fan\n[Headlight washers] | 10 | Headlight washers\n[Interior light] | 15 | Interior and luggage compartment lighting\n[Clock] | 15 | Clock/ instrument panel lighting / radio / memorised seat position\n[ALIM UC BIC] | 5 | Connection unit/ remote control/ alarm / engine immobiliser system\n[MEMO INJECT] | 5 | Injection\n\n*ATTENTION : do not fit if the vehicle is only fitted with single headlights (the lens unit will be damaged by the heat from the bulb when dipped or main beam headlights are switched on).",
+      "visual_description": "Full-page fuse allocation table for the passenger compartment fuse box (driver's side), featuring three columns: fuse symbol pictogram, amperage rating (5A to 25A), and circuit allocation, followed by a bottom warning note regarding the 20A dual headlight fuse. No mechanical drawings or wiring schematics are present."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "81, COUPE CONSO, COA",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fuse box, passenger compartment, fuses, flasher unit, sunroof, electric windows, windscreen wipers, central door locking, front fog lights, reversing lights, coupe conso, boîte à fusibles habitacle, فيوزات، علبة فيوزات الصالون، سنتر لوك، زجاج كهرباء، مساحات، شبورة، مارشيدير",
+      "page_number": 740,
+      "section_title": "REAR AND INTERIOR LIGHTING - Fuses (Allocation of fuses continued)",
+      "transcribed_text": "REAR AND INTERIOR LIGHTING\nFuses\n81\n\nAllocation of fuses (depending on equipment level ) (continued)\n\nSymbol | Rating | Allocation\n[Flasher] | 15 | Flasher unit\n[Electric seat] | 20 | Electric seat adjustment\n[Sunroof] | 20 | Sunroof\n[Electric windows] | 25 | Electric windows\n[Windscreen wipers] | 15 | Windscreen wipers\n[Heated seats] | 15 | Heated seats\n[Seat memory M] | 25 | Driver's seat position memory\n[Heated mirrors] | 7,5 | Heated external rear view mirrors\n[Central locking] | 20 | Central door locking\n[Front fog lights] | 15 | Front fog lights\n[COUPE CONSO] | 30 | Consumer cut-out\n[Reversing / rear wiper] | 15 | Reversing lights/ rear screen wiper/ rear screen washer/ heated windscreen\n[Key/immobiliser symbol] | - | Not used\n[COA] | - | Not used\n\nNOTE : to determine the exact position of the fuses, refer to the vehicle label or the Wiring Diagram Technical Note.",
+      "visual_description": "Continuation table of passenger compartment fuse allocations with three columns (Symbol pictogram, Rating in amperes 7.5A–30A, and Allocation), plus a note at the bottom directing technicians to the vehicle label or Wiring Diagram Technical Note for exact fuse positions. No mechanical drawings or wiring schematics are present."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "81, 98854S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "fuse relay unit, engine side, scuttle panel, battery end, maxi fuses, petrol injection, air conditioning, connection unit feed, ignition switch, boîtier fusibles relais moteur, فيوزات الموتور، فيوزات رئيسية، حوض المساحات، بطارية، حقن، تكييف، كونتاكت",
+      "page_number": 741,
+      "section_title": "REAR AND INTERIOR LIGHTING - Fuses (Fuse / relay unit engine side, scuttle panel)",
+      "transcribed_text": "REAR AND INTERIOR LIGHTING\nFuses\n81\n\nFUSE / RELAY UNIT (engine side)\n• Unit located in the scuttle panel, battery end.\n\nAllocation of fuses (depending on equipment level)\n\nBase colour | Rating | Allocation\nBrown | 30/70 | Petrol injection (30A) / diesel preheating (70A)\nBlack | 40 | Air conditioning\nGreen | 60 | Connection unit feed\nOrange | 60 | Connection unit feed and lights / wipers stalks\nOrange | 60 | Ignition switch and lights / wipers stalks and wiper motor",
+      "visual_description": "Line drawing (98854S) of the engine bay scuttle panel at the battery end (adjacent to the suspension strut top mount and windscreen wiper cowl), showing the engine-side fuse/relay unit recessed inside the scuttle compartment with wiring harnesses routed into it. Below the drawing is a table listing maxi-fuse base colours (Brown, Black, Green, Orange), ratings (30/70A, 40A, 60A), and allocations."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "81, 99597R, 1, 2, 3, 4, 5, 6, 7, 8",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "fuse relay unit, engine compartment, left hand side, cooling fan, alternator regulator, speed sensor, injection pump relay, automatic transmission, DP0, reversing lights, boîtier fusibles moteur, فيوزات الحوض، مروحة تبريد، فتيس أوتوماتيك، مارشيدير، طرمبة بنزين، حساس سرعة",
+      "page_number": 742,
+      "section_title": "REAR AND INTERIOR LIGHTING - Fuses (Fuse / relay unit engine side, left hand side)",
+      "transcribed_text": "REAR AND INTERIOR LIGHTING\nFuses\n81\n\nFUSE / RELAY UNIT (engine side) (continued)\n• Unit located on left hand side of engine compartment\n\nAllocation of fuses (depending on equipment)\n\nReference | Rating | Allocation\n1 | - | Not used\n2 | 40 | Air conditioning fan (vehicle with air conditioning)\n3 | - | Not used\n4 | 7,5 | + after ignition alternator regulator/ speed sensor\n5 | 25 | 180 Watt cooling fan (vehicle without air conditioning)\n6 | 7,5 | + after ignition injection pump relay/ injection computer\n7 | 5 / 2 | + after ignition automatic transmission/ + after ignition automatic clutch relay\n8 | 5 / 30 | Reversing lights (automatic transmission) / automatic clutch pump assembly",
+      "visual_description": "Line drawing (99597R) of the fuse and relay unit located on the left-hand side of the engine compartment (next to the coolant expansion tank and left strut mount) with its cover removed, showing multiple relays and numbered fuse slots 1, 2, 3, 4, 5, 6, and 7-8, with wiring bundles entering from below. Below is an allocation table mapping references 1–8 to their ampere ratings and electrical circuits."
+    }
+  ]
+}

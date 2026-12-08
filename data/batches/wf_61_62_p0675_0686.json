@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_61_62_p0675_0686",
+  "chapter_or_system": "HVAC / Air Conditioning",
+  "notes": "Visual agent ingestion: Heating & Air Conditioning (HVAC / Compressor / Blower) (p.675-686)",
+  "pages": [
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 1, Chart 1A, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, air distribution fault, cable controlled flaps, non-regulated air conditioning, control cable, gears, lever, ventilation ducts, vents, front door ducts, control panel, air distribution unit, climatisation, répartition d'air, commande par câble, volet de répartition, تكييف, توزيع الهواء, كابل التحكم, بوابات الهواء, لوحة التحكم, هواء الصالون",
+      "page_number": 675,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 1: AIR DISTRIBUTION FAULT",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 1 | AIR DISTRIBUTION FAULT\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Cable controlled flaps. Non-regulated air conditioning.\n\n1. Set the fan to maximum, the temperature control to maximum hot or maximum cold, then move the air distribution control and check the selection agrees with the air blown out. Is this correct?\n- yes -> The air distribution is correct. Explain the operation of the system to the customer if necessary.\n- no -> Visually check on the right hand side of the air distribution unit that moving the knob actually moves the gears and the lever (black gears). Is there movement? (Also linked from Chart 1A)\n  - yes -> Check the adjustment of the air distribution flap control cable. Note: adjust on the right hand side of the air distribution unit.\n    -> If there is a ventilation fault, check the ventilation ducts, the vents, the seals on the front door ducts. Repair if necessary. Does the fault persist?\n    -> Remove the air distribution unit and check the air distribution flaps. Repair or replace the unit.\n  - no -> Check the connection of the cable to the air distribution unit and the control panel and also check the condition of the cable and its mountings. Is this correct?\n    - no -> Replace the control cable or repair the cable connection (clip) or replace the faulty component (control panel or air distribution unit).\n    - yes -> A\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page (Chapter 62, Chart 1, ref e64640.1). Contains a shaded NOTE box at the top, a branching rectangular box flowchart with 'yes'/'no' decision arrows leading to repair actions or Chart 1A/continuation node A, and a shaded AFTER REPAIR box at the bottom. No mechanical illustrations or wiring diagrams are shown."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 1, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, air distribution fault, moving parts, gears, levers, gear adjustment, air distribution flaps, control panel, air distribution unit, climatisation, répartition d'air, tringlerie, engrenages, تكييف, توزيع الهواء, تروس, أذرع, بوابات التوزيع, وحدة توزيع الهواء",
+      "page_number": 676,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 1 CONT",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 1 CONT\n\n(From A) -> Check the condition of moving parts on the air distribution unit and the control panel (gears, levers, gear adjustment...). Is this correct?\n- no -> Repair if possible otherwise replace the air distribution unit or the control panel.\n- yes -> Remove the air distribution unit and check the air distribution flaps. Repair or replace the assembly.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Continuation diagnostic flowchart page (Chapter 62, Chart 1 CONT, ref e64640.1). Starts from circular node A with two rectangular flowchart steps and 'yes'/'no' branches, followed by large blank space and the shaded AFTER REPAIR box at the bottom. No mechanical illustrations or wiring diagrams are shown."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 2, Chart 9, Chart 1, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, air flow fault, passenger compartment fan, blower, air inlet circuit, scuttle panel grille, particle filter, cabin filter, rain guard, air extraction circuit, air distribution, heater radiator, heater matrix, climatisation, débit d'air, pulseur d'air, filtre à particules, filtre habitacle, radiateur de chauffage, تكييف, ضعف دفع الهواء, مروحة الصالون, فلتر التكييف, فلتر المقصورة, سربنتينة السخن, تدفق الهواء",
+      "page_number": 677,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 2: AIR FLOW FAULT",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 2 | AIR FLOW FAULT\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\n1. Does the passenger compartment fan operate?\n- no -> See Chart 9\n- yes -> Check the air inlet circuit, scuttle panel grille, particle filter, rain guard. Is this correct?\n  - no -> Repair or clean or replace the particle filter.\n  - yes -> Check the air extraction circuit is not blocked. Repair if necessary. Does the fault persist?\n    - no -> End of fault finding\n    - yes -> Is there a fault with air distribution in the passenger compartment?\n      - yes -> See Chart 1\n      - no -> Remove the heater radiator. Is it blocked? Clean or replace the heater radiator (only for vehicles which have been driven without a particle filter).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page (Chapter 62, Chart 2, ref e64640.1). Includes a shaded NOTE banner, five sequential decision boxes with 'yes'/'no' branches referencing Chart 9, Chart 1, and End of fault finding, and a shaded AFTER REPAIR banner at the bottom. No mechanical drawings or wiring schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 3, Chart 1A, Chart 1, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, lack of heating efficiency, road test, mixing flap, control cable, black gears, cooling system, bleed, air distribution unit, climatisation, manque d'efficacité chauffage, volet de mixage, câble de commande, circuit de refroidissement, purge, ضعف التدفئة, السخن ضعيف, بوابة الخلط, دورة التبريد, أخذ هواء, تكييف سخن",
+      "page_number": 678,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 3: LACK OF HEATING EFFICIENCY",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 3 | LACK OF HEATING EFFICIENCY\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\n1. Carry out a road test to confirm the customer complaint. Is the test satisfactory?\n- yes -> Advise the customer how to get the best from the heating system (eg.: do not set the fan to maximum when starting the engine from cold, rather, increase it progressively).\n- no -> Visually check that moving the control causes the mixing flap to move. Does the flap move?\n  - no -> See Chart 1A (in Chart 1).\n  - yes -> Visually check that the flap moves as far as it should. Does it move correctly?\n    - no -> Adjust the control cable (cable operating the black gears on the right hand side of the air distribution unit).\n    - yes -> Check:\n      - the cooling system (correctly filled and bled),\n      - the condition of the system (pipes, connections, conformity of the circuit...).\n      Repair if necessary. Does the fault persist?\n      - no -> End of fault finding.\n      - yes -> A\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page (Chapter 62, Chart 3, ref e64640.1). Features a shaded NOTE box, four decision blocks with 'yes'/'no' arrows leading to customer advice, Chart 1A, End of fault finding, or continuation node A, and a shaded AFTER REPAIR box at the bottom. No mechanical drawings or wiring schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 3, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, lack of heating efficiency, engine thermostat, stuck open, cold air leak, seals, cable guides, particle filter, heater radiator, blocked radiator, climatisation, thermostat, calorstat, fuite d'air froid, filtre à particules, radiateur de chauffage, ضعف السخن, ثيرموستات, كوعة المياه, تسريب هواء بارد, سربنتينة السخن, فلتر التكييف",
+      "page_number": 679,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 3 CONT",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 3 CONT\n\n(From A) -> Engine cold, remove the engine thermostat and check it has not stuck in the open position. Is it correct?\n- no -> Replace the thermostat\n- yes -> Check there is no unwanted cold air entering the passenger compartment (seals, cable guides...). Repair if necessary. Does the fault persist?\n  - no -> End of fault finding\n  - yes -> Check the air inlets (particle filter) and outlets. If inlets or outlets are partially blocked, the flow of heating air in the passenger compartment is reduced. Repair if necessary. Does the fault persist?\n    - no -> End of fault finding\n    - yes -> Remove the heater radiator. Is it blocked? Clean or replace the heater radiator (only for vehicles which have been driven without a particle filter).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Continuation diagnostic flowchart page (Chapter 62, Chart 3 CONT, ref e64640.1). Continues from circular node A through four sequential checks (thermostat, cold air leaks, air inlets/outlets, heater radiator) with 'yes'/'no' branches and ends with the shaded AFTER REPAIR banner. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 4, Chart 2, Chart 1A, Chart 1, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, no heating, air flow fault, cooling system level, de-prime, mixing flap, oil cooler, water cooler, air cooler, heater radiator, climatisation, pas de chauffage, niveau liquide de refroidissement, volet de mixage, radiateur de chauffage, مفيش سخن, السخن مش شغال, مستوى مياه التبريد, بوابة الخلط, سربنتينة السخن, تكييف",
+      "page_number": 680,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 4: NO HEATING",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 4 | NO HEATING\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\n1. Is there an air flow fault?\n- yes -> See Chart 2\n- no -> Check the cooling system level. Note: if the level is too low the circuit may de-prime when driving under low load conditions and at idle speed. Repair if necessary. Does the fault persist?\n  - no -> End of fault finding\n  - yes -> Visually check that moving the control causes the mixing flap to move. Does the flap move?\n    - no -> See Chart 1A in Chart 1\n    - yes -> Check the cooling system. Note: fitting an oil, water or air cooler which is not approved by the Technical Department and is incorrectly connected could reduce or even prevent the flow of water in the heater radiator. Repair the cooling system if necessary. Does the fault persist?\n      - no -> End of fault finding\n      - yes -> Remove the heater radiator. Is it blocked? Clean or replace the heater radiator (only for vehicles which have been driven without a particle filter).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page (Chapter 62, Chart 4, ref e64640.1). Contains a shaded NOTE header, five vertically stacked decision blocks with 'yes'/'no' branches pointing to Chart 2, Chart 1A, End of fault finding, and heater radiator inspection, plus the shaded AFTER REPAIR footer. No mechanical illustrations or wiring schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 5, Chart 1A, Chart 1, Chart 11, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, too much heating, mixing flap, control cable, air distribution unit, recycling flap, recirculation flap, engine thermostat, climatisation, trop de chauffage, volet de mixage, volet de recyclage, thermostat, السخن شغال على طول, حرارة زيادة, بوابة الخلط, بوابة تدوير الهواء, ثيرموستات, كابل التكييف",
+      "page_number": 681,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 5: TOO MUCH HEATING",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 5 | TOO MUCH HEATING\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\n1. Visually check that moving the control causes the mixing flap to move. Does the flap move?\n- no -> See Chart 1A in Chart 1.\n- yes -> Check that the mixing flap moves as far as it should. Does it move correctly?\n  - no -> Adjust the cable (on the right hand side of the air distribution unit).\n  - yes -> Check the operation of the recycling flap. It is jammed in the recycling position?\n    - yes -> See Chart 11\n    - no -> Check the operation of the engine thermostat. Replace the thermostat if necessary.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page (Chapter 62, Chart 5, ref e64640.1). Shows a shaded NOTE box, four decision/action boxes with 'yes'/'no' arrows referencing Chart 1A and Chart 11, and a shaded AFTER REPAIR box at the bottom. No mechanical illustrations or wiring schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 6, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, insufficient heat, rear seats, central console, air outlets, carpet, air distribution unit, heating duct, sealing, climatisation, chauffage insuffisant places arrière, console centrale, conduit de chauffage, ضعف السخن الخلفي, الكونسول الوسطي, فتحات هواء الخلفية, مواسير الهواء, وحدة توزيع الهواء",
+      "page_number": 682,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 6: INSUFFICIENT HEAT TO THE REAR SEATS",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 6 | INSUFFICIENT HEAT TO THE REAR SEATS\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\n1. Check if the air outlets at the rear of the central console are blocked (carpet...). Are they correct?\n- no -> Clear the air outlets\n- yes -> Remove the central console and check that the sealing and connection between the air distribution unit and the heating duct to the rear seats are correct. Repair if necessary.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page (Chapter 62, Chart 6, ref e64640.1). Displays a shaded NOTE header, a short two-step flowchart checking rear central console outlets and rear heating duct sealing, large blank area below, and the shaded AFTER REPAIR footer. No mechanical illustrations or wiring schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 7, Chart 1, Chart 2, Chart 3, Chart 11, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, demisting, de-icing, greasy window, air extraction outlets, passenger compartment leak, humidity, air distribution, air flow, heating efficiency, recycling flap, climatisation, désembuage, dégivrage, entrée d'eau, humidité, volet de recyclage, إزالة الشبورة, إزالة الصقيع, تسريب مياه للصالون, رطوبة, شبورة الزجاج, بوابة تدوير الهواء",
+      "page_number": 683,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 7: LACK OF DEMISTING - DE-ICING EFFICIENCY",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 7 | LACK OF DEMISTING - DE-ICING EFFICIENCY\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Also check the windows are clean inside (a greasy window reduces de-icing efficiency). Non-regulated air conditioning.\n\n1. Check the air extraction outlets are not blocked. Repair if necessary. Does the fault persist?\n- no -> End of fault finding\n- yes -> Ensure there are no leaks into the passenger compartment which increases humidity greatly and reduces de-icing efficiency. Note: if there is a leak, after driving and then leaving the vehicle for several hours, a film of water should be noticed on the inside of the windows. Locate the leak and repair. Does the fault persist?\n  - no -> End of fault finding\n  - yes -> Is there an air distribution fault?\n    - yes -> See Chart 1\n    - no -> Is there an air flow fault?\n      - yes -> See Chart 2\n      - no -> Is there a heating efficiency fault?\n        - yes -> See Chart 3\n        - no -> Check the recycling flap is not jammed in the recycling position (see Chart 11). Repair if necessary.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page (Chapter 62, Chart 7, ref e64640.1). Includes a shaded NOTE banner, six stacked diagnostic steps with 'yes'/'no' branches directing to Chart 1, Chart 2, Chart 3, and Chart 11, and a shaded AFTER REPAIR footer. No mechanical illustrations or wiring schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 8, Chart 2, Chart 1, ITG, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, ventilation efficiency, air flow, air distribution, mixing flap, grey gears, central vents, temperature test, 90 km/h, 56 mph, 2°C, heating casing seal, bonnet plugs, ITG, climatisation, efficacité ventilation, volet de mixage, aérateurs centraux, joint boîtier chauffage, ضعف التهوية, بوابة الخلط, تروس رمادي, كاوتشة علبة التكييف, حرارة الهواء, هوايات الوسط",
+      "page_number": 684,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 8: LACK OF VENTILATION EFFICIENCY",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 8 | LACK OF VENTILATION EFFICIENCY\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\n1. Is there an air flow fault?\n- yes -> See Chart 2.\n- no -> Is there an air distribution fault?\n  - yes -> See Chart 1.\n  - no -> Check that the mixing flap moves as far as it should (grey gears on the right hand side of the air distribution unit). Is this correct?\n    - no -> Adjust the cable (on the right hand side of the air distribution unit).\n    - yes -> Check that the temperature of the air at the vents when driving (56 mph, 90 km/h) is not more than 2°C higher than the external air temperature.\n      Test conditions:\n      - mixing flap set to maximum cold,\n      - air distribution: vents,\n      - passenger compartment fan on minimum,\n      - temperature measured at central vents.\n      Is this correct?\n      - no -> Check:\n        - the seal between the heating casing and the engine compartment,\n        - bonnet plugs.\n        Look for anything which could cause the air to be heated.\n      - yes -> STOP (Report the fault to ITG).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page (Chapter 62, Chart 8, ref e64640.1). Consists of a shaded NOTE box, four decision blocks with 'yes'/'no' branches referencing Chart 2, Chart 1, vent temperature test conditions (56 mph / 90 km/h, <= 2°C rise), engine compartment seal check, and STOP (Report the fault to ITG), plus the shaded AFTER REPAIR box. No mechanical illustrations or wiring schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 9, A3, A4, B2, B7, A5, A7, A1, B4, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, ventilation fan, blower motor, 40 A fuse, 20 A fuse, passenger compartment connection unit, control panel connector, power module connector, evaporator unit, voltage test, earth, A3, A4, B2, B7, A5, A7, A1, B4, climatisation, pulseur d'air, fusibles, module de puissance, boîtier évaporateur, مروحة التكييف لا تعمل, بلور التكييف, فيوز 40 أمبير, فيوز 20 أمبير, مقاومة المروحة, موديول المروحة, فيشة لوحة التكييف, علبة فيوزات الصالون",
+      "page_number": 685,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 9: THE PASSENGER COMPARTMENT VENTILATION FAN DOES NOT OPERATE",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 9 | THE PASSENGER COMPARTMENT VENTILATION FAN DOES NOT OPERATE\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\n1. Check the 40 A and 20 A fan feed fuses which are located in the passenger compartment connection unit. Are they correct?\n- no -> Replace the fuse\n- yes -> Ignition on, check on the air conditioning control panel connector (do not disconnect) for:\n  + 12 V -> A3\n  + 12 V -> A4\n  + 12 V -> B2\n  earth -> B7\n  Repair if necessary. Does the fault persist?\n  - no -> End of fault finding.\n  - yes -> Under the same conditions, check the voltage between A5 and A7.\n    12 V -> fan position 0, decreases regularly\n    0 V -> fan position 6\n    Is this correct?\n    - no -> Replace the control panel\n    - yes -> Check the information is arriving at terminals A1 and B4 of the power module connector (in the evaporator unit). Is this correct?\n      - no -> Repair the wiring\n      - yes -> A\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Diagnostic electrical fault-finding flowchart page (Chapter 62, Chart 9, ref e64640.1). Contains a shaded NOTE banner, four decision blocks detailing fuse checks (40 A, 20 A), back-probing tests on the AC control panel connector (pins A3, A4, B2, B7, A5, A7) and power module connector (pins A1, B4), ending at circular continuation node A above the shaded AFTER REPAIR footer. No wiring schematic or mechanical illustration is drawn."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "62, Chart 9, B9, B8, B2, track 30, track 85, track 86, track 87, e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, ventilation fan, blower motor, control panel connector, power module connector, evaporator unit, fan assembly relay, grey unit, track 30, track 85, track 86, track 87, B9, B8, B2, +12V, earth, climatisation, pulseur d'air, relais groupe motoventilateur, module de puissance, مروحة التكييف, بلور التكييف, كتاوت المروحة, ريليه التكييف, موديول المروحة, قياس فولت, فيشة لوحة التكييف",
+      "page_number": 686,
+      "section_title": "AIR CONDITIONING - Fault finding - Fault charts - Chart 9 CONT 1",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\n62\n\nChart 9 CONT 1\n\n(From A) -> Ignition on, check on the air conditioning control panel connector for:\n+ 12 V -> B9\n+ 12 V -> B8 fan position 6\nIs this correct?\n- no -> Replace the control panel\n- yes -> Check on the power module connector (in the evaporator unit) for:\n  + 12 V -> B2\n  Is this correct?\n  - no -> Repair the wiring\n  - yes -> Check on the fan assembly relay (grey unit next to evaporator unit) for:\n    + 12 V -> track 30\n    earth -> track 85\n    + 12 V -> track 86 fan position 6\n    Is this correct?\n    - no -> Repair the wiring\n    - yes -> Check on this relay, fan position 6, for + 12 V on track 87. Is this correct?\n      - no -> Replace the relay\n      - yes -> Remove the evaporator unit and supply the fan assembly with 0 V and + 12 V. Does the fan assembly operate?\n        - no -> Replace the fan assembly\n        - yes -> A\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\ne64640.1",
+      "visual_description": "Continuation diagnostic electrical flowchart page (Chapter 62, Chart 9 CONT 1, ref e64640.1). Starts at circular node A and proceeds through five voltage/wiring test blocks covering the AC control panel connector (B9, B8), power module connector (B2), and grey fan assembly relay (tracks 30, 85, 86, 87), plus direct 0 V / +12 V fan assembly bench test, ending at circular node A above the shaded AFTER REPAIR banner. No wiring schematic or mechanical illustration is drawn."
+    }
+  ]
+}

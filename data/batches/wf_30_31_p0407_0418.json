@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_30_31_p0407_0418",
+  "chapter_or_system": "Suspension / Axles",
+  "notes": "Visual agent ingestion: Chassis General & Front Axle (Subframe, Wishbones, Struts) (p.407-418)",
+  "pages": [
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "91563S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "braking circuits, X braking, load sensitive braking compensator, diagonal split, brake pipes, freinage en X, compensateur asservi à la charge, دائرة فرامل، فرامل X، بلانس فرامل خلفي، مواسير فرامل",
+      "page_number": 407,
+      "section_title": "GENERAL - General diagram of braking circuits",
+      "transcribed_text": "GENERAL\nGeneral diagram of braking circuits\n30\n\nNOTE : the diagram below shows the general principle ; in no case should it be taken as reference for the circuit connections and allocations. When replacing one of the components of the brake circuit on a vehicle, always mark the pipes before removing them so that they can be connected back in their original positions.\n\n\"X\" BRAKING\nwith load sensitive braking compensator\n[Diagram ref: 91563S]",
+      "visual_description": "Boxed schematic diagram (91563S) showing a top-down layout of four wheels and brake cylinders/calipers connected in a diagonal (\"X\") split dual braking circuit routed through a rear load-sensitive braking compensator with a tension spring and lever arm. A solid line connects the front-right brake to the compensator and exits to the rear-left brake; a dashed line connects the front-left brake to the compensator and exits to the rear-right brake."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "DI3001, DI3002",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, tightening torques, daN.m, MacPherson strut, hub nut, wheel bolt, ball joint, steering knuckle, ABS sensor, brake disc screw, train avant, couples de serrage, rotule, أمورتيسير أمامي، عزم ربط، صرة عجل، بيضة مقص، حساس ABS، تيش دريكسيون",
+      "page_number": 408,
+      "section_title": "FRONT AXLE / GENERAL - Tightening torques (in daN.m)",
+      "transcribed_text": "FRONT AXLE\nGENERAL\nTightening torques (in daN.m)\n30\n\n[Safety-critical triangle symbol]\n\nDiagram DI3001 (Front axle / strut / knuckle / hub / driveshaft / wishbone):\n- Upper strut top mount bolts (to body): 2,9 daN.m\n- Upper shock absorber piston rod nut: 6 daN.m\n- Strut-to-stub-axle / steering knuckle clamp bolts (2 bolts): 17★ daN.m\n- Brake splash shield / upper inner knuckle screw: 0,7 daN.m\n- Brake disc retaining screw: 1,4 daN.m\n- Driveshaft / hub nut: 25 daN.m\n- Wheel bolt: 9 daN.m\n- Lower ball joint pinch bolt: 6 daN.m\n- Tie rod end ball joint nut: 3,5 daN.m\n- Track rod / steering tie rod clamp or lock bolt: 1,7 daN.m\n\nDiagram DI3002 (For vehicles fitted with an ABS system):\n- ABS wheel speed sensor retaining bolt: 1 daN.m\n\n★ Fitting direction must be observed (head of bolt on brake caliper side).",
+      "visual_description": "Sectional technical drawing DI3001 of the front suspension and drive assembly showing the coil spring and MacPherson strut top mount, steering knuckle/stub axle, wheel hub and double-row bearing, brake disc, outer CV joint/driveshaft, lower wishbone with ball joint, and steering tie-rod end with torque callouts in daN.m (2,9; 6; 17★; 0,7; 1,4; 25; 9; 6; 3,5; 1,7). A separate cutaway detail DI3002 on the right (\"For vehicles fitted with an ABS system\") shows the ABS wheel speed sensor mounted to the knuckle with a 1 daN.m bolt torque callout. An inverted triangle inside a circle appears at top left."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "DI3003, DI3004",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "tubular rear axle, tightening torques, daN.m, trailing arm, rear hub nut, stub axle, shock absorber bolt, brake backing plate, train arrière tubulaire, couples de serrage, عفشة خلفية، عزم ربط، صرة خلفية، مساعد خلفي، طبلة فرامل",
+      "page_number": 409,
+      "section_title": "TUBULAR REAR AXLE / GENERAL - Tightening torques (in daN.m)",
+      "transcribed_text": "TUBULAR REAR AXLE\nGENERAL\nTightening torques (in daN.m)\n30\n\n[Safety-critical triangle symbol]\n\nDiagram DI3004 (Rear axle body mounting bracket):\n- Rear axle mounting pivot / bracket bolts (2 bolts): 10 daN.m\n- Outer bracket / shield retaining bolt: 0,7 daN.m\n\nDiagram DI3003 (Tubular rear axle trailing arm, hub and drum brake):\n- Rear trailing arm / brake line bracket bolts (2 bolts): 6,5 daN.m\n- Wheel bolt: 9 daN.m\n- Rear hub / stub axle nut: 17,5 daN.m\n- Stub axle / brake backing plate mounting bolts: 4,5 daN.m\n- Lower rear shock absorber mounting bolt: 13,5 daN.m",
+      "visual_description": "Two sectional technical diagrams for the tubular rear axle with an inverted-triangle safety symbol at top left. Top-right drawing DI3004 shows the rear axle body mounting bracket with two long horizontal bolts labeled 10 daN.m and a small outer screw labeled 0,7 daN.m. Bottom-left drawing DI3003 shows the tubular beam cross-section, trailing arm, brake line routing with two 6,5 daN.m bolts, rear drum brake and wheel hub bearing assembly with torque callouts: 9 (wheel bolt), 17,5 (hub nut), 4,5 (stub axle/backing plate bolts), and 13,5 (lower shock absorber bolt)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "DI3005, DI3006",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "4 bar rear axle, tightening torques, daN.m, torsion bar axle, trailing arm, rear hub nut, stub axle, shock absorber bolt, train arrière 4 barres, عفشة خلفية 4 بار، عزم ربط، صرة خلفية، مساعد خلفي، بارات تورشن",
+      "page_number": 410,
+      "section_title": "4 BAR REAR AXLE / GENERAL - Tightening torques (in daN.m)",
+      "transcribed_text": "4 BAR REAR AXLE\nGENERAL\nTightening torques (in daN.m)\n30\n\n[Safety-critical triangle symbol]\n\nDiagram DI3005 (4-bar rear axle body mounting bracket):\n- Rear axle mounting pivot / bracket bolts (2 bolts): 10 daN.m\n- Outer bracket / shield retaining bolt: 0,7 daN.m\n\nDiagram DI3006 (4-bar rear axle trailing arm, hub and drum brake):\n- Wheel bolt: 9 daN.m\n- Rear hub / stub axle nut: 17,5 daN.m\n- Stub axle / brake backing plate mounting bolts: 4,5 daN.m\n- Lower rear shock absorber mounting bolt: 13,5 daN.m",
+      "visual_description": "Two sectional technical diagrams for the 4-bar rear axle with an inverted-triangle safety symbol at top left. Top-right drawing DI3005 shows the rear axle mounting bracket and suspension link area with two horizontal bolts labeled 10 daN.m and an outer screw labeled 0,7 daN.m. Bottom-left drawing DI3006 shows the 4-bar rear axle cross-section, trailing arm, rear drum/hub bearing assembly, and lower shock mount with torque callouts: 9 (wheel bolt), 17,5 (hub nut), 4,5 (stub axle/backing plate bolts), and 13,5 (lower shock absorber bolt)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "M10x100, M12x100",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "tightening torques, brake pipes, bleed screw, front caliper hoses, rear arm hoses, master cylinder outlets, compensator inlet, compensator outlets, ABS hydraulic assembly, M10x100, M12x100, vis de purge, flexibles de frein, maître-cylindre, عزم ربط، مسمار هوا، خراطيم فرامل، ماستر عمومي، بلانس فرامل، وحدة ABS",
+      "page_number": 411,
+      "section_title": "GENERAL - Tightening torques (in daN.m)",
+      "transcribed_text": "GENERAL\nTightening torques (in daN.m)\n30\n\n[Safety-critical triangle symbol]\n\nDIMENSIONS | TIGHTENING TORQUES\nBleed screw | - | 0.5 to 0.8\nHoses for front calipers | M 10 × 100 | 1.3\nHoses on rear arm | M 10 × 100 | 1.3\nRear cylinder supply | M 10 × 100 | 1.3\nMaster cylinder outlets | M 10 × 100 | 1.3\nCompensator inlet | M 12 × 100 | 1.3\nCompensator outlets | M 10 × 100 | 1.3\nABS hydraulic assembly inlets and outlets | M 10 × 100, M12 × 100 | 1.3",
+      "visual_description": "Specification table listing hydraulic brake thread dimensions and tightening torques (in daN.m) for bleed screws, brake hoses, rear cylinder supply, master cylinder outlets, compensator inlet/outlets, and ABS hydraulic assembly inlets/outlets, with an inverted-triangle safety symbol at top left."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "98336R, 98762R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "measuring points, underbody heights, ride height, H1, H2, H4, H5, suspension arm axis, hauteurs sous caisse, points de mesure, ارتفاع العربية، خلوص أرضي، نقاط قياس العفشة، مقص خلفي",
+      "page_number": 412,
+      "section_title": "GENERAL - Measuring points",
+      "transcribed_text": "GENERAL\nMeasuring points\n30\n\n[Diagram 98336R: H1, H2, H5, H4]\nDimension H5 is taken from the suspension arm axis.\n[Diagram 98762R: H5]",
+      "visual_description": "Top diagram (98336R) shows a side profile of a 5-door Mégane I hatchback above a ground datum line with vertical double-headed arrows marking front ride height measuring points H1 and H2, and rear measuring points H5 and H4. Bottom-right detail drawing (98762R) shows a rear wheel arch cutaway with the rear shock absorber, brake drum, and trailing arm, illustrating dimension H5 measured vertically from the ground to the suspension arm pivot axis."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Loctite FRENBLOC, Loctite SCELBLOC, SAE 80W",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "underbody heights, ride height measurement, H1, H2, H4, H5, consumables, Loctite FRENBLOC, Loctite SCELBLOC, SAE 80W oil, axial ball joint threads, rear brake backing plate, stub axle, hauteurs sous caisse, ingrédients, ارتفاع الشاسيه، لوك تايت، زيت 80W، أكس خلفى، صرة خلفية",
+      "page_number": 413,
+      "section_title": "GENERAL - Uderbody heights / Consumables",
+      "transcribed_text": "GENERAL\nUderbody heights / Consumables\n30\n\nUnderbody heights are measured with the vehicle unladen on a flat surface (preferably on a 4 post lift) :\n– fuel tank full,\n– correct tyre inflation pressures.\n\nH1 and H4 : wheel axis to ground\nH2 : front side member to ground in the wheel axis\nH5 : suspension bar axis to ground\n\nMeasure the dimensions:\nH1 and H2 at the front\nH4 and H5 at the rear\nand subtract.\n\nSee the values given in the section on values and adjustments.\n\nConsumables\n\nTYPE | QUANTITY | COMPONENTS\nLoctite FRENBLOC | 1 to 2 drops | Axial ball joint threads, Rear brake backing plate mounting bolt\nLoctite SCELBLOC | 5 to 6 drops | Stub axle\nSAE 80W oil | Coat | Rear stub axle",
+      "visual_description": "Text procedures for measuring unladen vehicle underbody ride heights (H1, H2, H4, H5) followed by a three-column Consumables table specifying Loctite FRENBLOC, Loctite SCELBLOC, and SAE 80W oil with quantities and target components."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "SAE J 1703, DOT 3, DOT 4",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "parts to be renewed, single-use parts, axial ball joint stop, hub bearing, driveshaft gaiter, Girling caliper guide bolts, stub axle lock nut, brake fluid, SAE J 1703, DOT 3, DOT 4, liquide de frein, pièces à remplacer, قطع غيار تتغير عند الفك، زيت فرامل، DOT 3، DOT 4، بلية عجل، كاوتشة كوبلن",
+      "page_number": 414,
+      "section_title": "GENERAL - Parts to be renewed when they are removed / Brake fluid",
+      "transcribed_text": "GENERAL\nParts to be renewed when they are removed / Brake fluid\n30\n\n– Axial ball joint stop.\n– Balance weight hook.\n– Hub bearing.\n– Driveshaft bearing gaiter.\n– Girling caliper guide bolts\n– Stub axle lock nut.\n– Mounting bolts for:\n  • steering rack,\n  • front axle assembly mounting,\n  • rear axle assembly.\n\nBrake fluid\n\nBRAKE FLUID RENEWAL FREQUENCY\n\nBraking technology, in particular for disc brakes (hollow pistons which transmit little heat, low volume of fluid in the cylinder, sliding calipers avoiding the need for a fluid reservoir in the least cooled area of the wheel), has allowed us to avoid the risk of vapour lock as far as possible, even if the brakes are used intensively (in mountainous areas).\n\nModern brake fluids still degrade slightly during the first few months of use due to a small uptake of humidity (refer to vehicle's Warranty and Servicing Handbook for fluid replacement frequency).\n\nTopping up the level:\nWear of the brake pads and shoes will cause a gradual drop in the fluid level in the reservoir. This drop should not be compensated for since the level will rise again when the pads are changed. The level should not however be allowed to fall below the minimum mark.\n\nApproved brake fluids:\nMixing two incompatible brake fluids in the circuit will cause a risk of major leaks, mainly due to deterioration of the cups. To avoid such risks, it is important to use only those brake fluids which have been tested and approved by our Technical Department and which conform to standard SAE J 1703 dot 3 or dot 4.",
+      "visual_description": "Text-only page listing single-use suspension and braking parts that must be replaced upon removal, followed by brake fluid renewal frequency, reservoir level top-up cautions, and approved brake fluid standards (SAE J 1703 DOT 3 or DOT 4)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "78491R, 74384S1, 74385S1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "brake unions, metric thread, 11 mm, 12 mm, brake pipes, rear torsion bar marking, left hand bar, right hand bar, 2 marks, 3 marks, raccords de frein, barre de torsion, مواسير فرامل، صامولة 11، صامولة 12، بارات تورشن خلفية، علامات بارة التورشن",
+      "page_number": 415,
+      "section_title": "GENERAL - Brake unions and pipes / Rear torsion bar marking",
+      "transcribed_text": "GENERAL\nBrake unions and pipes / Rear torsion bar marking\n30\n\n[Safety-critical triangle symbol]\n\nThe connection of the pipes between the master cylinder, calipers, compensator and the hydraulic assembly is made using threaded unions with a METRIC THREAD.\nConsequently, only parts specified in the Parts Catalogue for this vehicle should be used.\n\nIdentification of parts\n– SHAPE of the ends of PIPES in steel or copper (A),\n– SHAPE of the THREADED LOCATIONS on components (B),\n– pipe UNIONS coloured GREEN or BLACK: HEXAGONAL OUTSIDE 11 mm or 12 mm (C).\n[Diagram ref: 78491R: A, B, C]\n\nRear torsion bar marking\n\nSince the torsion direction under load is inverted, the left and right hand bars are marked by a stamped mark on the end.\n\nLEFT HAND BAR: 2 marks [Diagram ref: 74384S1]\nRIGHT HAND BAR: 3 marks [Diagram ref: 74385S1]",
+      "visual_description": "Top-right box (78491R) contains three cross-section drawings: A (flared steel/copper brake pipe end), B (component threaded port profile), and C (metric threaded pipe union nut). Below the divider, two perspective views of splined torsion bar ends illustrate identification punch marks: LEFT HAND BAR (74384S1) with 2 opposed arrow-shaped marks, and RIGHT HAND BAR (74385S1) with 3 arrow-shaped marks spaced around the end face. An inverted triangle inside a circle appears at top left."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "BA0A, BA0E, BA0F, BA0G, BA0L, BA0U",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "front anti-roll bar, rear anti-roll bar, rear suspension bar, diameter, splines, tubular rear axle, 4 bar rear axle, BA0A, BA0E, BA0F, BA0G, BA0L, BA0U, barre anti-roulis, barre de suspension, بارة ميزان أمامي، بارة ميزان خلفي، بارات تورشن، عدد السنون، القطر",
+      "page_number": 416,
+      "section_title": "GENERAL - Specifications for: the front anti-roll bars / the rear anti-roll bar / the rear suspension bars",
+      "transcribed_text": "GENERAL\nSpecifications for: the front anti-roll bars / the rear anti-roll bar / the rear suspension bars\n30\n\nFront anti-roll bars:\nVehicle types: BA0A/BA0E, BA0F/BA0G, BA0L/BA0U\nDIAMETER: 23 mm\n\nSpecifications for the rear anti-roll bars\nVehicle types | TUBULAR REAR AXLE: BA0E, BA0L | TUBULAR REAR AXLE: BA0A, BA0F, BA0U | 4 BAR REAR AXLE: BA0G\nDiameter | 15.5 mm | 18 mm | 23.15 mm\nNumber of splines, bearing side | - | - | 31\nNumber of splines, shackle side | - | - | 30\n\nSpecifications for the rear suspension bars\nVehicle types | TUBULAR REAR AXLE: BA0A / BA0E, BA0F / BA0L, BA0E | 4 BAR REAR AXLE: BA0G\nDiameter | 20.5 mm | 23.8 mm\nNumber of splines, bearing side | 25 | 27\nNumber of splines, shackle side | 24 | 26",
+      "visual_description": "Three specification tables listing diameters and spline counts (bearing side and shackle side) by Renault Mégane vehicle type (BA0A, BA0E, BA0F, BA0G, BA0L, BA0U) and rear axle design (tubular vs. 4-bar) for front anti-roll bars, rear anti-roll bars, and rear suspension bars."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "influence of angles, wheel alignment, camber, castor, steering height, parallelism, toe-in, toe-out, tyre wear, course holding, carrossage, chasse, parallélisme, زوايا عجل، كامبر، كاستر، توازي، حدفة، تآكل كاوتش",
+      "page_number": 417,
+      "section_title": "GENERAL - Influence of angles",
+      "transcribed_text": "GENERAL\nInfluence of angles\n30\n\nInfluence of various angles on course holding and tyre wear.\n\nCAMBER\nComparison of left hand and right hand angles is important. If there is a difference between the two sides of more than one degree, course holding will be affected, which must be corrected at the steering wheel, causing abnormal tyre wear.\nThis angle is generally small: approximately 1°.\n\nCASTOR\nComparison of left hand and right hand angles is important. If there is a difference between the two sides of more than one degree, course holding will be affected, which must be corrected at the steering wheel, causing abnormal tyre wear.\nThis is characterised by pulling at a stable speed towards the side where the angle is smaller.\n\nSTEERING HEIGHT\nThis angle affects the variation in parallelism when the suspension system moves.\nVariations in parallelism between the right hand and left hand wheels will cause (without the steering wheel being moved) :\n- pulling to one side on acceleration,\n- pulling to the other side on braking,\n- changes in course holding on poor road surfaces.\n\nPARALLELISM\nThis adjustment has no affect on the vehicle behaviour.\nIt should be noted:\n- that excessive toe-out will cause symmetrical wear on the inside edges of the tyres on both wheels\n- that excessive toe-in will cause symmetrical wear on the outside edges of the tyres on both wheels",
+      "visual_description": "Text-only diagnostic reference page explaining how camber, castor, steering height, and parallelism (toe-in / toe-out) affect vehicle course holding, pulling under acceleration/braking, and tyre wear patterns."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "95671R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "checking angles, wheel alignment, preliminary checks, wheel run-out, 1.2 mm, steering centre point, track rod end, parallelism, symmetry X, contrôle des angles, point milieu direction, rotule de direction, ضبط زوايا، فحص أولي، سنترة الدريكسيون، تيش دريكسيون، بيضة دريكسيون",
+      "page_number": 418,
+      "section_title": "GENERAL - Principle for checking angles",
+      "transcribed_text": "GENERAL\nPrinciple for checking angles\n30\n\nPRELIMINARY CHECKS\nBefore checking the axle assembly angles, the following points must be checked and repaired if necessary:\n– symmetry of tyres on the same axle:\n  • dimensions,\n  • pressures,\n  • degree of wear.\n– articulation :\n  • condition of rubber bushes and bearings,\n  • ball joint play,\n  • bearing play.\n– wheel run-out: it should not exceed 1.2 mm (compensated for by measuring equipment).\n– symmetry of underbody heights (condition of the suspension).\n\nDETERMINATION OF THE STEERING CENTRE POINT\nChecking and adjusting the front axle assembly requires the steering to be centred to avoid pulling faults.\n• Remove the keys from the vehicle ignition.\n• Set the wheels straight.\n• Lock the steering: this gives the steering \"centre point\".\n\nIn this position, fit the measuring equipment and proceed with the test.\nWhen adjusting parallelism, ensure the symmetry of the track rod end lengths X is observed.\n[Diagram ref: 95671R: X]",
+      "visual_description": "Two-column procedure page with a boxed illustration (95671R) on the right showing a steering track rod / tie rod end assembly, clamp bolt, and threaded axial rod with dimension X marked between the inner shoulder of the axial rod and the tie-rod end sleeve."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_61_62_p0639_0650",
+  "chapter_or_system": "HVAC / Air Conditioning",
+  "notes": "Visual agent ingestion: Heating & Air Conditioning (HVAC / Compressor / Blower) (p.639-650)",
+  "pages": [
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, Chart 6, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, rear seats, central console, air outlets, air distribution unit, heating duct, fault finding, chart 6, chauffage, places arrière, console centrale, conduit de chauffage, تكييف، تدفئة، دفاية، كونسول وسطي، هوايات خلفية، دكت هواء، تشخيص أعطال",
+      "page_number": 639,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 6 - INSUFFICIENT HEAT TO THE REAR SEATS",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nChart 6: INSUFFICIENT HEAT TO THE REAR SEATS\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly.\n\nDiagnostic Flowchart:\n1. Check if the air outlets at the rear of the central console are blocked (carpet...). Are they correct?\n- no -> Clear the air outlets\n- yes -> Remove the central console and check that the sealing and connection between the air distribution unit and the heating duct to the rear seats are correct. Repair if necessary.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart (Chart 6) for insufficient heat to the rear seats in Section 61 (HEATING). Contains a NOTE header box, a two-step decision flowchart branching on \"yes\" and \"no\" for checking rear central console air outlets for obstructions (carpet) and inspecting the seal/connection between the air distribution unit and rear-seat heating duct after central console removal, and an AFTER REPAIR verification box at the bottom. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, Chart 7, Chart 1, Chart 2, Chart 3, Chart 11, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, demisting, de-icing, air extraction outlets, humidity, water leak, air distribution, air flow, recycling flap, chart 7, désembuage, dégivrage, volet de recyclage, تدفئة، إزالة الضباب، تسريب مياه، رطوبة، بوابة إعادة التدوير، هواية، تشخيص أعطال",
+      "page_number": 640,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 7 - LACK OF DEMISTING - DE-ICING EFFICIENCY",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nChart 7: LACK OF DEMISTING - DE-ICING EFFICIENCY\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly. Also check the windows are clean inside (a greasy window reduces de-icing efficiency).\n\nDiagnostic Flowchart:\n1. Check the air extraction outlets are not blocked. Repair if necessary. Does the fault persist?\n- no -> End of fault finding\n- yes ->\n2. Ensure there are no leaks into the passenger compartment which increases humidity greatly and reduces de-icing efficiency.\nNote : If there is a leak, after driving and then leaving the vehicle for several hours, a film of water should be noticed on the inside of the windows. Locate the leak and repair. Does the fault persist?\n- no -> End of fault finding\n- yes ->\n3. Is there an air distribution fault?\n- yes -> See Chart 1\n- no ->\n4. Is there an air flow fault?\n- yes -> See Chart 2\n- no ->\n5. Is there a heating efficiency fault?\n- yes -> See Chart 3\n- no -> Check the recycling flap is not jammed in the recycling position (see Chart 11). Repair if necessary.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart (Chart 7) for lack of demisting / de-icing efficiency in Section 61 (HEATING). Displays a NOTE box, sequential decision boxes checking air extraction outlets, passenger compartment water leaks/humidity, cross-references to Chart 1 (air distribution), Chart 2 (air flow), Chart 3 (heating efficiency), and Chart 11 (recycling flap jammed), ending with an AFTER REPAIR verification box. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, Chart 8, Chart 1, Chart 2, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, ventilation efficiency, mixing flap, grey gears, air distribution unit, cable adjustment, central vents, temperature test, 90 km/h, 56 mph, 2°C, bonnet plugs, heating casing seal, chart 8, ventilation, volet de mixage, تدفئة، تهوية، بوابة الخلط، تروس رمادية، ضبط واير، فحص حرارة، تشخيص أعطال",
+      "page_number": 641,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 8 - LACK OF VENTILATION EFFICIENCY",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nChart 8: LACK OF VENTILATION EFFICIENCY\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly\n\nDiagnostic Flowchart:\n1. Is there an air flow fault?\n- yes -> See Chart 2.\n- no ->\n2. Is there an air distribution fault?\n- yes -> See Chart 1.\n- no ->\n3. Check that the mixing flap moves as far as it should (grey gears on the right hand side of the air distribution unit). Is this correct?\n- no -> Adjust the cable (on the right hand side of the air distribution unit).\n- yes ->\n4. Check that the temperature of the air at the vents when driving ( 56 mph, 90 km/h) is not more than 2°C higher than the external air temperature.\nTest conditions:\n- mixing flap set to maximum cold,\n- air distribution: vents,\n- passenger compartment fan on minimum,\n- temperature measured at central vents.\nIs this correct?\n- no -> Check:\n- the seal between the heating casing and the engine compartment,\n- bonnet plugs.\nLook for anything which could cause the air to be heated.\n- yes -> STOP (Report the fault to your local After Sales Head Office Technical Services Department).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart (Chart 8) for lack of ventilation efficiency in Section 61 (HEATING). Lists branches referencing Chart 2 and Chart 1, inspection of the mixing flap travel (grey gears on the RH side of the air distribution unit), cable adjustment, and a road-test vent temperature specification (driving at 56 mph / 90 km/h, vent air <= 2°C above ambient), plus checks for the heating casing-to-engine-compartment seal and bonnet plugs. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, Chart 9, C1, C4, A1, A2, C3, A3, A4, B1, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, ventilation fan, blower motor, resistance unit, resistor pack, fan fuses, control panel, 12V, continuity, C1, C4, A1, A2, C3, A3, A4, B1, chart 9, ventilateur habitacle, résistance, بلاور، مروحة التكييف، مقاومة المروحة، فيوز، لوحة التحكم، فيشة، تشخيص أعطال",
+      "page_number": 642,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 9 - THE PASSENGER COMPARTMENT VENTILATION FAN DOES NOT OPERATE",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nChart 9: THE PASSENGER COMPARTMENT VENTILATION FAN DOES NOT OPERATE\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly\n\nDiagnostic Flowchart:\n1. Check the fan fuses. Are they correct?\n- no -> Circle A (continues on Chart 9 CONT 1)\n- yes ->\n2. Disconnect the input connector to the resistance unit and check, ignition on:\nPassenger fan speed setting:\n1 -> + 12 V on C1\n2 -> + 12 V on C4\n3 -> + 12 V on A1 and A2\n4 -> + 12 V on C3 and A3\nIs this correct?\n- no -> Check the insulation and continuity of the wiring. Repair if necessary. Does the fault persist?\n  -> yes -> Ignition on, check for 12 V on tracks A4-A3-B1 on the control panel. Repair if necessary. Does the fault persist?\n    -> yes -> Replace the control panel.\n- yes ->\n3. Reconnect the input connector and disconnect the output connector from the resistance unit. Test on the resistance unit output. Ignition on, check with the control knob set to positions 1-2-3-4 in turn, for a voltage on the resistance unit output. Is this correct?\n- no -> Circle B (continues on Chart 9 CONT 3)\n- yes ->\n4. Remove the intermediate unit. Ignition on, check with the control knob on position 4, for 12 V on the fan connector. Is this correct?\n- no -> Replace the wire from the resistance unit.\n- yes -> Check if the fan is jammed. Repair or replace the fan unit.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart (Chart 9) for an inoperative passenger compartment ventilation fan in Section 61 (HEATING). Details fan fuse check (branching to A), resistance unit input connector voltage checks across fan speeds 1-4 (pins C1, C4, A1, A2, C3, A3), control panel track checks (A4-A3-B1), resistance unit output voltage test (branching to B), intermediate unit removal, and fan connector 12V check on speed 4. No mechanical illustrations or wiring schematic drawings."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, Chart 9 CONT 1, A3, A4, B1, C1, C4, A1, A2, C3, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, ventilation fan, blower, fuse blows, resistance unit, control panel, terminals A3-A4-B1, C1, C4, A1, A2, C3, A3, chart 9, ventilateur, fusible, بلاور، مروحة التكييف، فيوز بيضرب، مقاومة المروحة، لوحة التحكم، تشخيص أعطال",
+      "page_number": 643,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 9 CONT 1",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nChart 9 CONT 1\n\nContinues from A (and shows continuation marker B -> at top right):\n1. From A: Does the fuse blow again when the fan is tested?\n- no -> End of fault finding\n- yes ->\n2. Check the insulation and continuity of the wire from the control panel. Repair if necessary. Does the fault persist?\n- no -> End of fault finding\n- yes ->\n3. Disconnect the resistance unit input connector. Ignition on, check for 12 V on terminals A3-A4 and B1 on the control panel. Repair if necessary. Does the fault persist?\n- no -> End of fault finding\n- yes ->\n4. With the resistance unit input connector still disconnected, ignition on, check on this connector :\nPassenger fan speed setting:\n1 -> + 12 V on C1\n2 -> + 12 V on C4\n3 -> + 12 V on A1 and A2\n4 -> + 12 V on C3 and A3\nIs this correct?\n- no -> Replace the control panel\n- yes -> Circle C (continues on Chart 9 CONT 2)\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Continuation flowchart (Chart 9 CONT 1) from marker A in Section 61 (HEATING). Traces blown-fuse diagnostics on the ventilation fan circuit: testing if the fuse blows again, checking wiring insulation/continuity from the control panel, checking 12 V on control panel terminals A3-A4 and B1, and verifying +12 V outputs on the disconnected resistance unit input connector for speeds 1-4 (pins C1, C4, A1/A2, C3/A3) before branching to marker C. Also shows continuation pointer B at top right. No mechanical illustrations or wiring schematic drawings."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, Chart 9 CONT 2, A3, C3, C1, C4, A2, A1, B4, B3, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, ventilation fan, blower, resistance unit, continuity test, output connector, 12V, earth, A3, C3, C1, C4, A2, A1, B4, B3, chart 9, résistance chauffage, بلاور، مروحة التكييف، مقاومة البلاور، قياس أوم، فيشة، أرضي، تشخيص أعطال",
+      "page_number": 644,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 9 CONT 2",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nChart 9 CONT 2\n\nContinues from C (and shows continuation marker B -> at top right):\n1. From C: Disconnect the connectors from the resistance unit. Check, on the resistance unit, the continuity between:\ninput A3  output 2  resistance = 0\n      C3         2  resistance ≠ 0\n      C1         2  resistance ≠ 0\n      C4         2  resistance ≠ 0\n      A2         2  resistance ≠ 0\n      A1         2  resistance ≠ 0\n      B4         1  resistance = 0\n      B3         1  resistance = 0\nReplace the resistance unit if necessary.\n\n2. Disconnect the resistance unit output connector and supply :\n2  + 12 V\n1  earth\nDoes the fan operate?\n- yes -> Reconnect the connectors and test. Does the fuse blow? -> yes -> Replace the fan unit.\n- no -> Check the insulation and continuity of the wire to the fan unit. Repair if necessary. Does the fault persist?\n  - no -> End of fault finding\n  - yes -> Replace the fan unit.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Continuation flowchart (Chart 9 CONT 2) from marker C in Section 61 (HEATING). Contains a resistance/continuity specification table for the blower resistance unit between input pins (A3, C3, C1, C4, A2, A1, B4, B3) and output pins (1, 2), followed by a direct 12 V / earth supply test on the resistance unit output connector (pin 2: +12 V, pin 1: earth) to isolate wiring versus fan unit failure. Also shows continuation pointer B at top right. No mechanical illustrations or wiring schematic drawings."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, Chart 9 CONT 3, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, ventilation fan, blower, resistance unit, output connector, 12V, earth, wiring continuity, chart 9, ventilateur, résistance, بلاور، مروحة التكييف، مقاومة البلاور، فيشة، أرضي، ضفيرة، تشخيص أعطال",
+      "page_number": 645,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 9 CONT 3",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nChart 9 CONT 3\n\nContinues from B:\n1. Replace the resistance unit. Disconnect the output connector from the resistance unit and supply:\n2  + 12 V\n1  earth\nDoes the fan operate?\n- no -> Check the insulation and continuity of the wiring. Repair if necessary. Does the fault persist?\n  - yes -> Replace the fan unit.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Continuation flowchart (Chart 9 CONT 3) from marker B in Section 61 (HEATING). Instructs replacing the resistance unit, disconnecting its output connector, applying +12 V to pin 2 and earth to pin 1 to test fan operation, and checking wiring insulation/continuity or replacing the fan unit if the fan still does not run. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, Chart 10, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, controls stiff, control cable, kinking, plastic clips, control knob, flap control, air distribution unit, air mixing, chart 10, câbles de commande, commande dure, تكييف، تدفئة، بكر التحكم ثقيل، واير التكييف، كلبسات بلاستيك، بوابة توزيع الهواء، تشخيص أعطال",
+      "page_number": 646,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 10 - CONTROLS STIFF / Passenger compartment faults",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nChart 10: CONTROLS STIFF - Passenger compartment faults\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly\n\nDiagnostic Flowchart:\n1. Check the routing of the control cable, remove any restrictions:\n- kinking,\n- cable restricted by plastic clips.\nReplace the cable if necessary. Does the fault persist?\n- no -> End of fault finding\n- yes ->\n2. Release the cable from the side of the assembly and check the stiffness of each component by hand - control knob and flap control on the air distribution unit (air mixing or distribution). Is this correct?\n- no -> Replace the control panel or repair the moving parts of the flap or replace the air distribution unit.\n- yes -> Replace the flap control cable.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart (Chart 10) for stiff heating controls / passenger compartment faults in Section 61 (HEATING). Checks control cable routing for kinking or restriction by plastic clips, then disconnects the cable to isolate stiffness between the control knob, the air distribution/mixing flap mechanism, and the flap control cable itself. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, CHART 11, A1, A3, B1, B3, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, recycling flap, recirculation flap, recycling motor, wiper motor, intermediate unit, A1, A3, B1, B3, 12V, earth, control panel, chart 11, volet de recyclage, moteur recyclage, تكييف، تدفئة، بوابة إعادة التدوير، موتور الهواية، موتور المساحات، فيشة، أرضي، تشخيص أعطال",
+      "page_number": 647,
+      "section_title": "HEATING - Fault finding - Fault charts: CHART 11 - THE RECYCLING FLAP DOES NOT OPERATE",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nCHART 11: THE RECYCLING FLAP DOES NOT OPERATE\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly\n\nDiagnostic Flowchart:\n1. Check the fuses. Repair if necessary. Is this correct?\n- yes ->\n2. Ignition on, check on the recycling motor connector (near to wiper motor) :\n- air recycling requested:\n  A1  + 12 V\n  A3  earth\n  B3  0 V\n- air recycling not requested:\n  A1  + 12 V\n  A3  earth\n  B3  + 12 V\nIs this correct?\n- no -> Check the insulation and the continuity of the line. Repair if necessary. Does the fault persist?\n  -> yes -> Replace the control panel\n- yes ->\n3. Remove the intermediate unit, check on the recycling motor connector (near to recycling motor), ignition on:\n- air recycling requested:\n  A1  + 12 V\n  A3  earth\n  B1  + 12 V\n  B3  0 V\n- air recycling not requested:\n  A1  + 12 V\n  A3  earth\n  B1  + 12 V\n  B3  + 12 V\nIs this correct?\n- no -> Repair the wiring\n- yes -> Circle A (continues on CHART 11 CONT)\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart (CHART 11) for an inoperative recycling (recirculation) flap in Section 61 (HEATING). Details fuse check, voltage measurements on the recycling motor connector near the wiper motor (pins A1, A3, B3 with air recycling requested vs not requested), and voltage measurements on the connector near the recycling motor after removing the intermediate unit (pins A1, A3, B1, B3), branching to marker A. No mechanical illustrations or wiring schematic drawings."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, CHART 11 CONT, S64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "heating, recycling flap, recirculation flap, flap control gears, recycling flap motor, chart 11, volet de recyclage, pignons de commande, تكييف، تدفئة، بوابة إعادة التدوير، تروس البوابة، موتور إعادة التدوير، تشخيص أعطال",
+      "page_number": 648,
+      "section_title": "HEATING - Fault finding - Fault charts: CHART 11 CONT",
+      "transcribed_text": "HEATING - Fault finding - Fault charts (Section 61)\nCHART 11 CONT\n\nContinues from A:\n1. Check the flap control gears are in good condition and the flap is not jammed. Repair if necessary. Does the fault persist?\n- no -> End of fault finding\n- yes -> Replace the recycling flap motor\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nRef: S64640.1",
+      "visual_description": "Continuation flowchart (CHART 11 CONT) from marker A in Section 61 (HEATING). Instructs inspecting the recycling flap control gears and checking for a jammed flap before replacing the recycling flap motor, followed by the standard AFTER REPAIR verification box. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, 98857-1R1, 98813R, 98814R, A, B, C, D",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating, control panel, removal, ashtray, mounting bolts, lower clips, air flow knob, cable retaining stops, 98857-1R1, 98813R, 98814R, tableau de commande chauffage, cendrier, لوحة تحكم التكييف، فك، طفاية، مسامير تثبيت، كلبسات، وايرات التكييف",
+      "page_number": 649,
+      "section_title": "HEATING - Control panel: REMOVAL",
+      "transcribed_text": "HEATING - Control panel (Section 61)\n\nREMOVAL\nRemove the ashtray.\nRemove the ashtray mounting bolts (A).\nRemove the ashtray mounting.\n[Figure 98857-1R1: A, B]\nRemove the two mounting bolts securing the control panel to the dashboard (B).\nRemove the assembly by pulling from the bottom.\n\nRemove the control unit by releasing the lower clips (C).\n[Figure 98813R: C]\nRemove the connections from the air flow knob.\nRemove the cable retaining stops (D) by pressing on the tabs using a screwdriver.\nTurn the assembly over.\n[Figure 98814R: D]",
+      "visual_description": "Two-column procedure page with three black-and-white technical line drawings for removing the heating control panel in Section 61:\n1. Figure 98857-1R1 (left column): View of the center console above the gearshift lever showing the heating control panel and ashtray recess, with arrows pointing to the two lower ashtray mounting bolts (A) and the two upper control panel-to-dashboard mounting bolts (B).\n2. Figure 98813R (top right): Front view of the three-dial heating control unit (temperature dial, air distribution dial, and 0-1-2-3-4 fan speed dial with air recirculation button/symbol), showing lower mounting tabs and an arrow pointing to the central lower retaining clip (C).\n3. Figure 98814R (bottom right): Rear view of the heating control unit showing the internal gear sector on the left, multi-pin electrical connector housing on the right, and two arrows (D) pointing to the left and right cable retaining stops/clips holding the Bowden control cables."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "61, 61-23, 98815R, 98814R1, E, F",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating, control cables, removal, refitting, hot/cold flap cable, red cable, air distribution cable, blue cable, retaining clip, cable sleeves, 98815R, 98814R1, câbles de commande, câble rouge, câble bleu, وايرات التكييف، واير السخن والبارد، واير توزيع الهواء، كلبسات، فك وتركيب، علامات الضبط",
+      "page_number": 650,
+      "section_title": "HEATING - Control cables: REMOVAL / REFITTING",
+      "transcribed_text": "HEATING - Control cables (Section 61)\n\nREMOVAL\nThe control cables may be removed without removing the dashboard.\nRemove:\n- the ashtray,\n- the control unit (see page 61-23),\n- the heated screen switch.\n\nAt the lower right hand side of the passenger compartment.\nMark the position of the cable sleeves in relation to the clips.\n\nRemove:\nthe retaining clip (E) :\n- the hot/cold flap control cable (red cable),\n- and the air distribution cable (blue cable).\n\nThis operation is carried out by gaining access through the control panel opening.\n[Figure 98815R: E]\n\nREFITTING\nFeed the cables through the control panel opening.\nFirst fit the blue air distribution cable then the red hot/cold flap cable.\nOnce the cables are in position, push the flap controls back to prevent the cables from coming out of position.\nFit the clips (F) to the control unit.\n[Figure 98814R1: F]\nFit the complete control panel without screwing it into position.\n\nAt the lower right hand side:\n- position the cables in relation to the reference marks,\n- set the air distribution control to position [face-level vent icon] and the heating control to the maximum cold position (blue spot),\n- clip the cable sleeves in accordance with the reference marks.",
+      "visual_description": "Two-column removal and refitting procedure with two black-and-white technical line drawings for the heating control cables in Section 61:\n1. Figure 98815R (bottom left): Perspective view of the heater / air distribution casing showing gear wheels and cam mechanisms on the side, with two arrows (E) pointing to the upper and lower cable sleeve retaining clips for the red hot/cold flap control cable and blue air distribution cable.\n2. Figure 98814R1 (middle right): Rear view of the heating control unit with two arrows (F) pointing to the left and right cable retaining clips on the back of the control panel. Also includes an inline dashboard vent icon (seated figure with arrow toward upper vents) in the refitting calibration instruction."
+    }
+  ]
+}

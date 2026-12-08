@@ -1,0 +1,40 @@
+{
+  "batch_id": "wf_04_p0011_0013",
+  "chapter_or_system": "Maintenance",
+  "notes": "Visual agent ingestion: Lubricants & Consumables (p.11-13)",
+  "pages": [
+    {
+      "chapter_or_system": "Maintenance",
+      "component_codes": "77 01 421 145, 77 01 028 179, 77 01 422 307, 77 01 366 100, 77 01 422 308, 77 01 417 404, 77 01 421 161, 77 01 421 080, 77 01 396 227, 77 01 397 027",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "lubricants, consumables, packaging, greases, molykote br2, molykote 33 medium, anti-seize, mobil cvj, mobil exf57c, multipurpose lubricant, mechanical sealants, perfect-seal lowac, mastic, hardener kit, caf 4/60 thixo, auto joint blue, renault part numbers, lubrifiants, ingrédients, conditionnement, graisses, joints mécaniques, شحم، شحوم، زيوت، معجون جوان، سيلكون، سيليكون، مستهلكات، صيانة، أرقام قطع رينو",
+      "page_number": 11,
+      "section_title": "LUBRICANTS - CONSUMABLES / Packaging (04-1)",
+      "transcribed_text": "LUBRICANTS - CONSUMABLES\nPackaging\n04\n\nColumns: DESCRIPTION | PACKAGING | PART NUMBER\n\nLUBRICANTS\n- MOLYKOTE \"BR2\"\n  for main bearing journal faces, thrust pad guide tubes, clutch fork pads, lower suspension arm bearings, torsion bar splines, steering box, driveshaft splines. | 1 kg tin | 77 01 421 145\n- MOLYKOTE \"33 Medium\"\n  tubular rear axle rings\n  anti-roll bar rings. | 100 g tube | 77 01 028 179\n- ANTI-SEIZE\n  (high temperature grease) Turbo etc. | 80 ml tube | 77 01 422 307\n- \"MOBIL CVJ\" 825 Black star\n  or MOBIL EXF57C\n  for driveshaft joints | 180 g sachet | 77 01 366 100\n- MULTIPURPOSE LUBRICANT\n  wheel sensor | Aerosol | 77 01 422 308\n\nMECHANICAL SEALANTS\n- Perfect-seal \"LOWAC\"\n  coating fluid for seals. | 100 g tube | 77 01 417 404\n- Mastic\n  for sealing exhaust pipe unions. | 1.5 kg tin | 77 01 421 161\n- HARDENER KIT\n  (\"CAF 4/60 THIXO\")\n  for sealing sides of bearing caps. | Kit | 77 01 421 080\n- AUTO joint blue\n  sealing paste. | 100 g tube / 45 g tube | 77 01 396 227 / 77 01 397 027\n\nFooter: 04-1",
+      "visual_description": "Structured 3-column specification table (DESCRIPTION, PACKAGING, PART NUMBER) under section header 04 (LUBRICANTS - CONSUMABLES / Packaging), divided into two sub-sections: LUBRICANTS (5 items) and MECHANICAL SEALANTS (4 items). No mechanical drawings or electrical diagrams."
+    },
+    {
+      "chapter_or_system": "Maintenance",
+      "component_codes": "77 01 422 750, 77 01 421 162, 77 11 143 071, 77 01 394 070, 77 01 394 071, 77 01 394 072, 77 01 400 309, 77 01 408 464, 77 01 422 379, 77 01 393 112, 77 01 393 111, 77 01 423 189, 77 01 408 466, 77 01 405 952, 77 01 421 282",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "mechanical sealants, auto joint grey, loctite 518, leak detector, adhesives, loctite frenetanch, loctite frenbloc, loctite scelbloc, loctite autoform, cleaning agents, netelec, nc1 cleaner, carburettor cleaner, injector cleaner, unseizing agent, decapjoint, framet, brake cleaner, threadlocker, colle, nettoyant, frein filet, لوك تايت، مزيل صدأ، منظف، منظف رشاشات، منظف فرامل، منظف كربراتير، لاصق، معجون جوان رمادي، صيانة",
+      "page_number": 12,
+      "section_title": "LUBRICANTS - CONSUMABLES / Packaging (04-2)",
+      "transcribed_text": "LUBRICANTS - CONSUMABLES\nPackaging\n04\n\nColumns: DESCRIPTION | PACKAGING | PART NUMBER\n\nMECHANICAL SEALANTS\n- AUTO joint grey\n  sealing paste. | 100 g tube | 77 01 422 750\n- LOCTITE 518\n  for sealing the gearbox housing. | 24 ml syringe | 77 01 421 162\n- Leak detector | Aerosol | 77 11 143 071\n\nADHESIVES\n- \"LOCTITE - FRENETANCH\"\n  stops bolts coming loose and allows them to be undone. | 24 cc bottle | 77 01 394 070\n- \"LOCTITE - FRENBLOC\"\n  locks bolts. | 24 cc bottle | 77 01 394 071\n- \"LOCTITE SCELBLOC\"\n  for bonding bearings. | 24 cc bottle | 77 01 394 072\n- \"LOCTITE AUTOFORM\"\n  for bonding the flywheel to the crankshaft. | 50 cc bottle | 77 01 400 309\n\nCLEANING AGENTS - LUBRICANTS\n- \"NETELEC\"\n  unseizes, lubricates. | 150 g aerosol | 77 01 408 464\n- NC1 cleaner\n  electrical contact cleaner | Aerosol | 77 01 422 379\n- Carburettor cleaner | 250 ml can / 300 ml aerosol | 77 01 393 112 / 77 01 393 111\n- Injector cleaner | 355 ml can | 77 01 423 189\n- Super concentrated unseizing agent | 500 ml aerosol | 77 01 408 466\n- \"DECAPJOINT \" (FRAMET) for cleaning the gasket faces of aluminium cylinder heads | Aerosol | 77 01 405 952\n- Brake cleaner | 400 ml aerosol | 77 01 421 282\n\nFooter: 04-2",
+      "visual_description": "Structured 3-column specification table (DESCRIPTION, PACKAGING, PART NUMBER) under section header 04 (LUBRICANTS - CONSUMABLES / Packaging), divided into three sub-sections: MECHANICAL SEALANTS (3 items), ADHESIVES (4 items), and CLEANING AGENTS - LUBRICANTS (7 items). No mechanical drawings or electrical diagrams."
+    },
+    {
+      "chapter_or_system": "Maintenance",
+      "component_codes": "77 01 421 135, 77 01 422 752, 77 01 421 940",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "varnishes, circuit plus, contact plus, heated rear screen repair, rear screen supply terminals, brakes, brake fluid, dot 4, 0.5 litre, vernis, lunette arrière chauffante, liquide de frein, زيت فرامل، دوت 4، سخان الزجاج الخلفي، ورنيش لحام سخان، صيانة، فرامل",
+      "page_number": 13,
+      "section_title": "LUBRICANTS - CONSUMABLES / Packaging (04-3)",
+      "transcribed_text": "LUBRICANTS - CONSUMABLES\nPackaging\n04\n\nColumns: DESCRIPTION | PACKAGING | PART NUMBER\n\nVARNISHES\n- \"CIRCUIT PLUS\"\n  varnish for repairing heated screens | Bottle | 77 01 421 135\n- \"CONTACT PLUS\"\n  varnish for repairing rear screen supply terminals | Kit | 77 01 422 752\n\nBRAKES\n- Brake fluid | 0.5 litre bottle DOT 4 | 77 01 421 940\n\nFooter: 04-3",
+      "visual_description": "Structured 3-column specification table (DESCRIPTION, PACKAGING, PART NUMBER) under section header 04 (LUBRICANTS - CONSUMABLES / Packaging), divided into two sub-sections: VARNISHES (2 items) and BRAKES (1 item). Lower two-thirds of the page is blank. No mechanical drawings or electrical diagrams."
+    }
+  ]
+}

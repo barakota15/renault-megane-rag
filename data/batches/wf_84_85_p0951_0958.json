@@ -1,0 +1,95 @@
+{
+  "batch_id": "wf_84_85_p0951_0958",
+  "chapter_or_system": "Body Electrical",
+  "notes": "Visual agent ingestion: Controls, Stalks, Switches & Wipers (p.951-958)",
+  "pages": [
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "85, 99067R, 99068R, 99069R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front wipers, heating fan unit, standard ventilation, scuttle panel, water deflector, removal, refitting, essuie-glace avant, ventilateur chauffage, baie de pare-brise, مساحات امامية, مروحة التكييف, بلاستيكة المساحات, موتور مساحات, صدر العربية",
+      "page_number": 951,
+      "section_title": "WIPERS - Front wipers",
+      "transcribed_text": "WIPERS Front wipers 85\n\nSPECIAL NOTES FOR VEHICLES FITTED WITH STANDARD VENTILATION\nFor vehicles fitted with heating and standard ventilation, the heating fan unit has to be removed in order to access the wiper mechanism.\nBelow is the method for the heating section in addition to removing the wiper mechanism given previously.\n\nREMOVAL\nThe fan unit is removed after having removed the upper seal of the scuttle panel, the exterior air inlet grille and the wiper arms.\nDisconnect the battery.\nRemove the supply connectors (A) and the mounting bolt (B).\nRemove:\n- the water deflector and mountings (C),\n- the mounting bolt (E).\nRemove the fan unit in the direction shown.\n\nREFITTING\nCheck the condition of the seal.\nRefitting is the reverse of removal.",
+      "visual_description": "Three technical line-art illustrations of the left/center scuttle panel area under the windscreen:\n- 99069R (bottom left): Shows the electrical supply connectors (A) and mounting bolt (B) next to the wiper/heater housing.\n- 99068R (top right): Shows the scuttle cavity with three arrows labeled C pointing to the water deflector and its mountings.\n- 99067R (bottom right): Shows the heating fan unit inside the scuttle bay with callout E pointing to the mounting bolt and a thick black arrow indicating the outward removal direction of the fan unit."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "85, 98820R, 98821R, 98908R1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front wipers, air conditioning, recycled heating, air recycling device, evaporator unit, scuttle panel partition, acoustic tie-rod, heat shield, passenger compartment fan unit, essuie-glace avant, climatisation, recyclage air, مروحة الصالون, تكييف, مساحات امامية, فيشة, صدر العربية",
+      "page_number": 952,
+      "section_title": "WIPERS - Front wipers",
+      "transcribed_text": "WIPERS Front wipers 85\n\nSPECIAL NOTES FOR VEHICLES FITTED WITH RECYCLED HEATING OR AIR CONDITIONING\nFor vehicles fitted with heating and recycling or air conditioning, either the heating unit or the evaporator unit, located on the left hand side of the scuttle panel, has to be removed in order to access the wiper mechanism.\nBelow is the method for the air conditioning part in addition to removing the wiper mechanism given previously.\n\n1st CASE: REMOVING THE AIR RECYCLING DEVICE\nDisconnect the supply connectors (A).\nRemove:\n- the mounting bolt (B) of the passenger compartment fan unit,\n- the acoustic tie-rod between the shock absorber turrets,\n- the ignition power module or the preheating unit (depending on engine),\n- the four mounting bolts of the heat shield,\n- the scuttle panel partition (C) (5 bolts) (the bolt located behind the heat shield is to be removed first).",
+      "visual_description": "Three technical line-art illustrations of the scuttle and engine bay bulkhead:\n- 98908R1 (middle left): View of the scuttle corner next to the shock absorber turret showing a downward arrow along the panel/sealing area.\n- 98821R (top right): Close-up of the passenger compartment fan unit housing showing two supply connectors (A) and mounting bolt (B).\n- 98820R (bottom right): Engine-side bulkhead/scuttle view identifying the scuttle panel partition (C), switches/harness area (D), and intermediate unit mounting bolts (E)."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "85, E7J, K7M, F3R, F8Q, 98480R1, 98818R, 98819R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front wipers, E7J, K7M, F3R, F8Q, air filter, throttle body, water deflector, intermediate unit, fan unit, centring piece, essuie-glace avant, déflecteur eau, boîtier papillon, مساحات امامية, بوابة, فلتر هوا, مروحة التكييف, تكييف",
+      "page_number": 953,
+      "section_title": "WIPERS - Front wipers",
+      "transcribed_text": "WIPERS Front wipers 85\n\nSpecial notes depending on the engine\n• E7J\nRemove the air filter.\nProtect the inlet opening.\nRemove the air filter on top of the engine.\n\n• K7M\nRemove the throttle body (4 bolts) + wiring.\nRemove the air filter from its housing.\nRemove the throttle body on top of the engine.\n\n• F3R\nRemove the accelerator control cable mounting and the switches (D).\n\n• F8Q\nRemove:\n- the breather hose mounting bracket,\n- the preheating unit mounting plate.\nUnclip the solenoid valve connectors.\nRemove the solenoid valve pipe.\n\nRemove:\n- the water deflector on the intermediate unit (bolt F),\n- the mountings (E) of the intermediate unit assembly (2 bolts).\nRemove the intermediate unit by releasing the nose piece.\nRemove it from the two centring pieces of the fan unit.\nRemove the fan unit mountings (G) (2 bolts).\nRemove the fan unit supply cable.\n\nREFITTING\nCheck the condition of the seals.\nPosition the fan unit on the centring piece (H) then tighten the bolts (G).",
+      "visual_description": "Three technical line-art illustrations of the scuttle/air-conditioning fan bay:\n- 98480R1 (bottom left): Scuttle bay showing arrows labeled F pointing to the mounting bolts of the water deflector on the intermediate unit.\n- 98819R (middle right): Scuttle housing next to the shock absorber turret with arrows labeled G pointing to the two fan unit mounting bolts.\n- 98818R (bottom right): Empty scuttle recess showing callout H pointing to the centring piece/pin for aligning the fan unit on refitting."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "85, 98484S, 98485-1R2, 95332R",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "front wipers, evaporator unit, wiper motor, park position, linkage, connector pinout, slow speed, high speed, earth, essuie-glace avant, moteur essuie-glace, connecteur, brochage, موتور مساحات امامي, فيشة موتور المساحات, سرعة بطيئة, سرعة سريعة, ارضي, مبخر تكييف",
+      "page_number": 954,
+      "section_title": "WIPERS - Front wipers",
+      "transcribed_text": "WIPERS Front wipers 85\n\n2nd CASE: REMOVING THE EVAPORATOR UNIT\nSpecial notes\nThe operations to be carried out to remove the evaporator unit from vehicles fitted with air conditioning are the same as the 1st case.\nThe only additional operations are the bleeding and filling of the coolant circuit (refer to chapter 62 of section 6 air conditioning).\n\nREMOVING THE MOTOR ONLY\nEnsure that the motor is in the park position.\nDisconnect the battery.\nRemove:\n- the half scuttle grille (1 bolt) on the right hand side,\n- the nut from the motor shaft and remove the linkage after having noted its position,\n- the 3 motor mounting bolts.\nRemove the motor after having disconnected it.\n\nREFITTING THE MOTOR\nReposition the motor on the mark made during removal.\n\nCONNECTION\nTrack | Allocation\nA1 | Slow speed\nA2 | Park\nB1 | High speed\nB2 | Not used\nC1 | + park\nC2 | Earth",
+      "visual_description": "Three technical line-art illustrations and a connector pinout table:\n- 98485-1R2 (bottom left): Open bonnet view of the right-hand half scuttle grille showing the mounting bolt arrow.\n- 98484S (top right): Right-hand scuttle cavity with grille removed showing the front wiper motor assembly.\n- 95332R (middle right): Front view of the 6-pin front wiper motor connector with columns labeled C, B, A (left to right) and rows 1 (top), 2 (bottom), paired with the Track/Allocation table (A1 Slow speed, A2 Park, B1 High speed, B2 Not used, C1 + park, C2 Earth)."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "85, Elé. 1294-01, XR25, 98961R",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "rear wiper, automatic operation, reverse gear, heated rear screen, connection unit, XR25, Elé. 1294-01, torque 0.9 daN.m, torque 1.2 daN.m, connector pinout, essuie-glace arrière, lunette chauffante, مساحات خلفية, موتور مساحات خلفي, فيشة, عزم ربط, مزيل ضباب, مارشيدير",
+      "page_number": 955,
+      "section_title": "WIPERS - Rear wiper",
+      "transcribed_text": "WIPERS Rear wiper 85\n\nREAR WIPER AUTOMATIC OPERATION\nSpecial operating notes\nDuring normal use, the rear wiper operates at an intermittent speed.\nUnder certain conditions and depending on the equipment of the vehicle, the connection unit will operate the rear wiper.\nThis function will be automatically triggered if:\n• reverse gear is engaged and,\n• the front wipers are working (intermittent, slow or high speed).\nNOTE: if the wiper is activated whilst the heated rear screen is operating, the heated rear screen timer will be extended by approximately 5 minutes.\n\nFault finding\nFor fault finding, refer to chapter 87 (fault finding using the XR25 and the connection unit).\n\nREMOVING THE MOTOR MECHANISM ASSEMBLY\nDisconnect the battery.\nRemove:\n- the mounting nut for the wiper arm\n- the wiper arm from its shaft using the special tool Elé. 1294-01,\n- the wiper arm shaft cover then its central nut and spacer (tightening torque 0.9 daN.m),\n- the trim inside the tailgate by its three bolts.\nDisconnect the connector (A) of the rear wiper.\nRemove the mounting bolts (B) of the motor mechanism assembly.\n\nREFITTING THE MOTOR MECHANISM ASSEMBLY\nEnsure that the motor is in the park position before refitting the wiper arm by placing the wiper on the upper left reference mark of the rear screen.\nUse a new nut and tighten it to a torque of 1.2 daN.m (± 20 %).\n\nCONNECTION\nTrack | Allocation\n1 | Rear wiper\n2 | Earth\n3 | + after ignition",
+      "visual_description": "One technical line-art illustration and a 3-pin connector pinout table:\n- 98961R (top right): View inside the tailgate with interior trim removed showing the rear wiper motor mechanism assembly, electrical connector (A), and motor mechanism mounting bolts (B).\n- CONNECTION table (bottom right): 3-track pinout listing Track 1 (Rear wiper), Track 2 (Earth), Track 3 (+ after ignition)."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "85",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "rear wiper, motor removal, motor refitting, drive linkage, reference mark, essuie-glace arrière, moteur, tringlerie, مساحات خلفية, موتور المساحات الخلفي, علامة ضبط",
+      "page_number": 956,
+      "section_title": "WIPERS - Rear wiper",
+      "transcribed_text": "WIPERS Rear wiper 85\n\nREMOVING THE MOTOR\nRemove:\n- the motor mechanism assembly in accordance with the previously described method,\n- the nut from the motor shaft.\nRemove the linkage after having noted its position.\nRemove the three motor mounting bolts.\nRemove the motor.\n\nREFITTING THE MOTOR\nReposition the drive linkage opposite the reference mark made during removal.",
+      "visual_description": "Text-only procedure page with no diagrams or tables."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "85, DI8501, 98709R, 98907S",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "washer pump, screen wash bottle, two-way pump, front screen wash, rear screen wash, connector pinout, filler neck, wheel arch protector, pompe lave-glace, bocal lave-glace, طرمبة مياه المساحات, قربة المساحات, فيشة طرمبة المساحات, بخاخات مساحات",
+      "page_number": 957,
+      "section_title": "WIPERS - Washer pump",
+      "transcribed_text": "WIPERS Washer pump 85\n\nOPERATING PRINCIPLE\nThis consists of a two-way electric pump which allows fluid from the same bottle to be supplied either to the front screen wash or to the rear screen wash depending on the electrical supply of the two tracks of the connector (E).\nThere are two possible cases:\n\nTrack | Allocation\nA | +\nB | -\nC | Not used\nThe pipe is supplied through the white end piece (1), the front screen wash operates.\n\nTrack | Allocation\nA | -\nB | +\nC | Not used\nThe pipe is supplied through the black end piece (2), the rear screen wash operates.\n\nREMOVING THE SCREEN WASH BOTTLE\nRemove:\n- the bottle filler neck by the nut (D),\n- the front right hand wheel,\n- the two protectors under the wing.",
+      "visual_description": "Three technical line-art illustrations and two polarity tables:\n- DI8501 (bottom left): Diagram of the two-way electric washer pump showing 3-pin connector (E) with tracks C, B, A (left to right), white outlet end piece (1) for front screen wash, and black outlet end piece (2) for rear screen wash.\n- 98709R (middle right): Engine bay view near the right shock absorber turret showing the screen wash bottle filler neck and mounting nut (D).\n- 98907S (bottom right): Front right wheel arch view showing the MacPherson strut, brake disc, and under-wing splash protectors/arch liner fasteners."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "85, 98710S, 98906R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "washer pump, screen wash bottle, front screen wash pipe, rear screen wash pipe, mounting, wiring harness, pompe lave-glace, bocal lave-glace, قربة المساحات, طرمبة مساحات, خراطيم المساحات, ضفيرة",
+      "page_number": 958,
+      "section_title": "WIPERS - Washer pump",
+      "transcribed_text": "WIPERS Washer pump 85\n\nRemove the screen wash bottle from its mounting (F) after having disconnected its wiring.\n\nATTENTION: when removing, disconnect the pump making sure that the two front and rear screen wash pipes are distinguished.",
+      "visual_description": "Two technical line-art illustrations:\n- 98710S (top): Front right wheel arch with under-wing protectors removed, exposing the screen wash bottle mounted inside the wing cavity next to the suspension strut and brake caliper.\n- 98906R (bottom): Removed screen wash bottle assembly showing the filler neck, mounting bracket/slot (F), electrical wiring harness with connector, and washer pump with tubing."
+    }
+  ]
+}

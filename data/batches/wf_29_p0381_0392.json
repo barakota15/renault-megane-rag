@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_29_p0381_0392",
+  "chapter_or_system": "Suspension / Axles",
+  "notes": "Visual agent ingestion: Driveshafts & CV Boots (p.381-392)",
+  "pages": [
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Loctite SCELBLOC, RHODORSEAL 5661, CAF 4/60 THIXO, MOLYKOTE BR2, FRENBLOC, MOBIL CVJ 825, Black Star, MOBIL EXF 57C, GE 86, AC 1700, RC 490, GI 62, GI 69",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, consumables, grease, CV boot, seal, splines, Loctite, MOLYKOTE, RHODORSEAL, transmissions, arbres de transmission, ingrédients, soufflets, كوبلن, كبالن, شحم كوبلن, كاوتشة كوبلن, صوفة كوبلن, لوك تايت",
+      "page_number": 381,
+      "section_title": "DRIVESHAFTS - Consumables",
+      "transcribed_text": "DRIVESHAFTS - Consumables (Page 29-1)\n\nTYPE | QUANTITY | COMPONENT CONCERNED\n- Loctite SCELBLOC | Coating | Stub axle splines\n- RHODORSEAL 5661 (example : CAF 4/60 THIXO) | Coating | Driveshaft roll pins on gearbox end\n- MOLYKOTE BR2 | Coating | Seal splines on gearbox end\n- FRENBLOC | Coating | Brake caliper bolt\n- MOBIL CVJ 825 | 320 g | GE 86 seal\n- Black Star | 140 g | AC 1700 seal\n- or | 160 g | RC 490 seal\n- MOBIL EXF 57C | 130 g | GI 62 seal\n\nAllocation of seals on vehicles:\nSEALS | Right hand driveshaft | Left hand driveshaft | Wheel end | Gearbox end\n- GE 86 | X | X | X | (blank)\n- AC 1700 | X | X | X | (blank)\n- RC 490 | X | (blank) | (blank) | X\n- GI 62 | X | (blank) | (blank) | X\n- GI 69 | (blank) | X | (blank) | X",
+      "visual_description": "Page 29-1 containing two reference tables with no mechanical drawings or wiring schematics. The top table lists threadlockers, sealants, and CV joint greases with quantities and target components. The bottom table maps driveshaft joint/gaiter seal types (GE 86, AC 1700, RC 490, GI 62, GI 69) to left-hand/right-hand driveshafts and wheel/gearbox ends."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Rou. 604-01, T.Av. 476, T.Av. 602, T.Av. 1050-01, B.Vi. 31-01, 94338-1R, 85678R1, 91755R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, removal, special tooling, tightening torques, driveshaft nut, hub immobiliser, roll pin punch, gearbox drain, arbres de transmission, dépose, couples de serrage, كوبلن, كبالن, فك الكوبلن, عزم ربط, صامولة الكوبلن, زرجينة, تيلة كوبلن",
+      "page_number": 382,
+      "section_title": "DRIVESHAFTS - Driveshafts",
+      "transcribed_text": "DRIVESHAFTS - Driveshafts (Page 29-2)\n\nSPECIAL TOOLING REQUIRED:\n- Rou. 604 -01: Hub immobiliser\n- T.Av. 476: Ball joint extractor\n- T.Av. 602: Driveshaft puller\n- T.Av. 1050-01: Hub extractor\n- B.Vi. 31-01: Roll pin punch\n\nTIGHTENING TORQUES (in daN.m):\n- Driveshaft nut: 25\n- Gaiter mounting bolt on gearbox: 2.5\n- Wheel bolt: 9\n- Shock absorber base nut: 17\n- Brake caliper mounting bolt: 10\n- Track rod end nuts: 3.5\n\nREMOVAL\nRemove:\n- the brake assembly (suspend it from the chassis so as not to damage the brake pipe),\n- the driveshaft nut: tool Rou. 604-01.\n\nLeft hand side\nDrain the gearbox.\nRemove the three bolts\n\nRight hand side\nRemove the pin: tool B.Vi. 31-01.",
+      "visual_description": "Page 29-2 contains tables for special tooling and tightening torques plus three black-and-white technical illustrations:\n- 94338-1R (bottom left): Wheel hub and brake disc with hub immobiliser bar tool Rou. 604-01 bolted to the wheel stud holes to prevent hub rotation while undoing the driveshaft nut.\n- 85678R1 (top right): Left-hand driveshaft inner gaiter and mounting plate attached to the differential housing on the gearbox, with three arrows indicating the three mounting bolts.\n- 91755R (bottom right): Right-hand driveshaft inner joint on the gearbox side showing roll pin punch B.Vi. 31-01 aligned to drive out the roll pin."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "T.Av. 476, T.Av. 1050-01, 85965-1R, 94421-3R, 96353S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, removal, refitting, ball joint extractor, hub extractor, bonded driveshaft, shock absorber base, track rod end, gaiters, dépose, repose, rotule, كوبلن, فك الكوبلن, كاوتشة كوبلن, بيضة دركسيون, مساعدين, زرجينة صرة",
+      "page_number": 383,
+      "section_title": "DRIVESHAFTS - Driveshafts",
+      "transcribed_text": "DRIVESHAFTS - Driveshafts (Page 29-3)\n\nOn both sides\nRemove:\n- the track rod end nut : tool T.Av. 476,\n- the upper mounting bolt of the shock absorber base.\n\nThese vehicles are fitted with bonded driveshafts. They therefore have to be pushed back using tool T.Av. 1050-01.\n\nRemove the lower mounting bolt on the shock absorber base and extract the driveshaft\n\nTake care not to \"damage\" the gaiters during this operation.\n\nREFITTING\nNOTE : the Parts Department now supplies driveshafts fitted with protectors and accompanied with assembly instructions. These instructions must be complied with in order to ensure correct assembly of maximum QUALITY, given that the slightest knock to these gaiters will result in the rubber splitting in time and will lead to the driveshaft being destroyed.",
+      "visual_description": "Page 29-3 includes three technical illustrations:\n- 85965-1R (top left): Front brake disc and steering knuckle showing ball joint extractor T.Av. 476 positioned on the track rod end ball joint.\n- 94421-3R (bottom left): Hub extractor T.Av. 1050-01 mounted on the front wheel hub/brake disc pushing back the bonded driveshaft stub axle from the hub splines.\n- 96353S (top right): View of the front suspension knuckle, lower arm, and shock absorber base with the driveshaft and outer CV gaiter being extracted outward."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "DI2905",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "transmission, driveshafts, compulsory assembly instructions, gaiter protector, cardboard protector, CV boot, installation warning, arbre de transmission, protection soufflet, تركيب الكوبلن, كاوتشة كوبلن, غطاء حماية كرتون",
+      "page_number": 384,
+      "section_title": "TRANSMISSION - Driveshafts - COMPULSORY ASSEMBLY INSTRUCTIONS",
+      "transcribed_text": "TRANSMISSION - Driveshafts (Page 29-4)\nCOMPULSORY ASSEMBLY INSTRUCTIONS\n(Diagram ref: DI2905)\nPictorial assembly sequence only; no prose paragraphs on this page.",
+      "visual_description": "Page 29-4 presents a visual instruction chart (DI2905) composed of five framed diagrams and two warning symbols:\n- Top wide frame: Equates a bare driveshaft with an identical driveshaft fitted with protective cardboard/plastic sleeves over both CV gaiters.\n- Middle left frame (crossed out with an X): Hands attempting to remove the protective cardboard sleeve from the CV boot on a workbench before fitting.\n- Middle right frame (linked by downward arrow): Fitting the driveshaft into the steering knuckle/suspension arm while the protective cardboard sleeve remains intact over the gaiter.\n- Bottom left frame (crossed out with an X): Driveshaft installed in the knuckle with the gaiter exposed/unprotected or protector mispositioned.\n- Bottom right frame (linked by downward arrow): With the wheel fitted and vehicle on the ground, a hand tears away the cardboard protector after installation.\n- Bottom symbols: A crossed-out screwdriver (do not use sharp tools to remove protector) and a fragile wineglass icon."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "91630R, 91629R, 85677S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, cardboard protectors, plastic protector, bearing gaiter, left hand side, refitting, soufflet, protection, repose, تركيب الكوبلن, كاوتشة كوبلن, صوفة الجيربوكس, كوبلن شمال",
+      "page_number": 385,
+      "section_title": "DRIVESHAFTS - Driveshafts",
+      "transcribed_text": "DRIVESHAFTS - Driveshafts (Page 29-5)\n\nNever remove the cardboard protectors before the driveshaft is fitted onto the vehicle.\n\nNever use a sharp object which might \"damage\" the gaiter.\n\nLeft hand side\nRemove the plastic protector from the bearing gaiter and engage the driveshaft as horizontally as possible.",
+      "visual_description": "Page 29-5 contains three black-and-white illustrations:\n- 91630R (top left, crossed out with an X): Two hands pulling the cardboard protector off a CV boot on a workbench prior to installation.\n- 91629R (bottom left, crossed out with an X): A hand using a screwdriver to pry off the cardboard protector from the CV gaiter.\n- 85677S (top right): Left-hand driveshaft aligned horizontally with its inner bearing gaiter/flange being inserted into the gearbox differential opening."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "MOLYKOTE BR2, B.Vi. 31-01, RHODOSEAL 5661, CAF 4/60 THIXO, Loctite SCELBLOC, T. Av. 602, 74937-4S, 91749S, 96353R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, right hand side, sun-wheel, roll pins, Loctite SCELBLOC, MOLYKOTE BR2, RHODOSEAL 5661, stub axle splines, hub, cannelures, goupille, كوبلن يمين, تيلة كوبلن, ترس شمس, مشرشر الكوبلن, صرة العجل, لوك تايت",
+      "page_number": 386,
+      "section_title": "DRIVESHAFTS - Driveshafts",
+      "transcribed_text": "DRIVESHAFTS - Driveshafts (Page 29-6)\n\nRight hand side\nWith the protector in place, coat the splines of the seal on the gearbox side with MOLYKOTE BR2 grease.\nPosition the driveshaft with respect to the sun-wheel and engage it.\nCheck its position with the angled pin of tool B.Vi. 31-01.\nFit two new roll pins : tool B.Vi. 31-01. Seal the pin holes with RHODOSEAL 5661 (eg. : CAF 4/60 THIXO).\nNOTE : chamfers on the leading edges of the sun-wheels make it easier to fit new roll pins.\n\nOn both sides\nCoat the splines of the stub axle with Loctite SCELBLOC.\nInsert the driveshaft stub axle into the hub.\nIt should enter freely until the thread shows allowing the stub axle nut to be fitted.\nIf any problems arise, use tool T. Av. 602.",
+      "visual_description": "Page 29-6 includes three technical illustrations:\n- 74937-4S (bottom left): Cutaway view of the right-hand driveshaft splined inner joint engaging the gearbox sun-wheel splines, with an inset detail showing the chamfered spline leading edges and the aligned bore with two roll pins.\n- 91749S (top right): Hand applying Loctite SCELBLOC from a small bottle onto the outer stub axle splines while the cardboard protector stays on the CV boot.\n- 96353R (bottom right, crossed out with an X): Driveshaft inserted into the steering knuckle/hub without its protective sleeve or improperly angled."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Rou. 604-01, 96353-1S1, 85876-1R, 85678R1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, refitting, shock absorber, track rod end, driveshaft nut, left hand side, gaiter, plate, three bolts, hub immobiliser, couple de serrage, ربط الكوبلن, صامولة الكوبلن, مساعد, بيضة دركسيون, كاوتشة كوبلن شمال",
+      "page_number": 387,
+      "section_title": "DRIVESHAFTS - Driveshafts",
+      "transcribed_text": "DRIVESHAFTS - Driveshafts (Page 29-7)\n\nRefit:\n- the two bolts at the base of the shock absorber on the stub axle carrier and tighten them to the correct torque,\n- the track rod end, tighten the nut to the correct torque.\n\nTighten the driveshaft nut to the correct torque: tool Rou. 604-01.\n\nOn the left hand side\nClean the face of the gaiter on the gearbox, refit the gaiter and the plate.\nPosition the gaiter as horizontally as possible and tighten the three bolts to the correct torque.",
+      "visual_description": "Page 29-7 contains three black-and-white illustrations:\n- 96353-1S1 (top left): Installed driveshaft in the front steering knuckle with the cardboard protector still wrapping the outer CV gaiter and the suspension arm/shock absorber mountings visible.\n- 85876-1R (bottom left): Wheel hub and brake disc immobilised by tool Rou. 604-01 bolted across two wheel bolt holes while tightening the driveshaft center nut.\n- 85678R1 (top right): Left-hand driveshaft inner gaiter and retaining plate seated against the gearbox casing, with three arrows indicating the three mounting bolts."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Loctite FRENBLOC, 91693R, 91631S, 91633S, 91632R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, brake calipers, Loctite FRENBLOC, cardboard protectors, brake pedal, gearbox oil, étrier de frein, huile de boîte, كاليبر فرامل, زيت فتيس, زيت جيربوكس, كاوتشة كوبلن, بدال فرامل",
+      "page_number": 388,
+      "section_title": "DRIVESHAFTS - Driveshafts",
+      "transcribed_text": "DRIVESHAFTS - Driveshafts (Page 29-8)\n\nOn both sides\nPosition the brake calipers, coat the bolts with Loctite FRENBLOC and tighten to the correct torque.\nLower the vehicle back down onto its wheels.\n\nWith the vehicle on its wheels, remove the cardboard protectors by tearing them in accordance with the diagram.\nAnd never use a sharp object which might \"damage\" the gaiter.\nPress the brake pedal several times to bring the piston back into contact with the linings.\nIf the left hand driveshaft has been replaced, refill the gearbox with oil.",
+      "visual_description": "Page 29-8 shows four under-arch illustrations with the wheel installed and vehicle lowered onto its wheels:\n- 91693R (top left, crossed out with an X): Outer CV gaiter without protector / improper removal with the suspension lowered.\n- 91631S (bottom left): Outer CV gaiter still enclosed in the intact cardboard protector behind the road wheel.\n- 91633S (top right): Hand tearing away the cardboard protector along its seam as indicated by arrows while the vehicle sits on its wheels.\n- 91632R (bottom right, crossed out with an X): Hand holding a sharp blade/tool against the cardboard protector on the installed driveshaft."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "ABS target",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, front transverse driveshafts, ABS target, sintered steel, cible ABS, ترس ABS, فلومتر ABS, حساس ABS, كوبلن أمامي",
+      "page_number": 389,
+      "section_title": "DRIVESHAFTS - Front transverse driveshafts",
+      "transcribed_text": "DRIVESHAFTS - Front transverse driveshafts (Page 29-9)\n\nABS TARGET\nABS targets cannot be removed (sintered steel).\nThe Parts Department supplies replacement machined driveshafts fitted with ABS targets.",
+      "visual_description": "Text-only page (29-9) stating that sintered steel ABS targets on front transverse driveshafts are non-removable and replacement driveshafts are supplied pre-fitted with ABS targets. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "GE 86, T. Av. 1256, T. Av. 1168, 98825R, 93033R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "transmission, GE 86 seal, gaiter on wheel end, CV boot, OETIKER clips, CAILLAU clips, stub axle cup, spider, thermoplastic gaiter, ABS ring, soufflet côté roue, كاوتشة كوبلن خارجي, صليبة كوبلن, قفيز كوبلن, رينج ABS",
+      "page_number": 390,
+      "section_title": "TRANSMISSION - Gaiter on wheel end (GE 86 seal)",
+      "transcribed_text": "GE 86 seal | TRANSMISSION - Gaiter on wheel end (Page 29-10)\n\nSPECIAL TOOLING REQUIRED:\n- T. Av. 1256: Pliers for crimping OETIKER clips\n- T. Av. 1168: Pliers for CAILLAU clips\n\nParts list:\n1: Stub axle cup\n2: Spider\n3 and 5: Retaining clips\n4: Yoke shaft\n6: Thermoplastic gaiter\n7: Retaining star\nA: ABS ring (option)\n\nREMOVAL\nRemove the gaiter from the gearbox side, referring to the method below.\nUnclip the small clip using tool T. Av. 1168.",
+      "visual_description": "Page 29-10 contains a tooling table, numbered parts list, and two technical illustrations:\n- 98825R (left): Cross-sectional drawing of the GE 86 wheel-end constant-velocity joint and gaiter with callouts: 1 (Stub axle cup), A (optional ABS ring on outer cup circumference), 2 (Spider), 3 (Large retaining clip), 4 (Yoke shaft), 5 (Small retaining clip), 6 (Thermoplastic gaiter), 7 (Retaining star).\n- 93033R (right): Pliers T.Av. 1168 engaging and unclipping the small CAILLAU retaining clip on the shaft side of the CV gaiter."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "GE 86, 93034S, 93036S, 93035S, 93037S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, GE 86 seal, gaiter on wheel end, CV boot replacement, grease sachet, stub axle cup, soufflet côté roue, graisse, كاوتشة كوبلن خارجي, تغيير كاوتشة كوبلن, شحم كوبلن, قفيز كوبلن",
+      "page_number": 391,
+      "section_title": "DRIVESHAFTS - Gaiter on wheel end (GE 86 seal)",
+      "transcribed_text": "GE 86 seal | DRIVESHAFTS - Gaiter on wheel end (Page 29-11)\n\nSaw the existing large clip taking care not to damage the channel of the stub axle cup.\nCut the gaiter\nRemove as much grease as possible.\n\nREFITTING\nEmpty the content of the grease sachet into the gaiter and into the stub axle cup.\nNOTE : the amount of grease, given in the \"Consumables\" chapter must be complied with.\nPush the gaiter and insert it correctly into the channel of the stub axle cup and then into the tube channel.",
+      "visual_description": "Page 29-11 shows four sequential illustrations:\n- 93034S (top left): Using a hacksaw to cut through the large retaining clip on the stub axle cup without nicking the cup's seating groove.\n- 93036S (bottom left): Using snips/shears to cut open the old thermoplastic gaiter lengthwise for removal.\n- 93035S (top right): Squeezing a RENAULT grease sachet into the stub axle cup and gaiter while the driveshaft is clamped vertically in a vice.\n- 93037S (bottom right): Two hands pushing the large end of the new gaiter downward (two vertical arrows) into the seating channel of the stub axle cup."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "GE 86, CAILLAU, OETIKER, 93038S, 92305R1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshafts, GE 86 seal, gaiter on wheel end, CAILLAU, OETIKER, clips, expel air, soufflet côté roue, قفيز كوبلن, كاوتشة كوبلن خارجي, تفريغ الهواء",
+      "page_number": 392,
+      "section_title": "DRIVESHAFTS - Gaiter on wheel end (GE 86 seal)",
+      "transcribed_text": "GE 86 seal | DRIVESHAFTS - Gaiter on wheel end (Page 29-12)\n\nPosition the ends of the gaiter.\nWork the seal by hand to check that both ends are correctly positioned and to expel the air.\nFit the clips and tighten them with the tool corresponding to the type of clips supplied in the kit (CAILLAU or OETIKER).",
+      "visual_description": "Page 29-12 contains two technical illustrations:\n- 93038S (top): Two hands pushing the small end of the thermoplastic gaiter downward (two vertical arrows) onto the driveshaft groove.\n- 92305R1 (bottom): Cross-sectional view of the assembled GE 86 CV joint and gaiter with two enlarged inset cross-sections pointing to the correct seating profiles of the large gaiter lip on the stub axle cup groove and the small gaiter lip on the shaft groove."
+    }
+  ]
+}

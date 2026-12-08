@@ -1,0 +1,87 @@
+{
+  "doc_id": "dp0_23a",
+  "doc_title": "Section 23A — DP0 Automatic Gearbox Workshop Manual",
+  "batch_id": "wf_dp0_23a_p0031_0036",
+  "chapter_or_system": "Gearbox DP0",
+  "notes": "Visual agent ingestion: DP0 23A (p.31-36)",
+  "pages": [
+    {
+      "chapter_or_system": "Gearbox DP0 / Input Speed Sensor",
+      "component_codes": "DP0, 23A, 1 daNm",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "DP0, automatic gearbox, input speed sensor, turbine speed sensor, mounting bolt, torque, 1 daNm, battery programming, capteur vitesse entree, capteur vitesse turbine, boite automatique DP0, حساس سرعة الدخل, حساس التوربينة, فتيس DP0, عزم ربط, برمجة البطارية",
+      "page_number": 31,
+      "section_title": "AUTOMATIC GEARBOX - Input speed sensor",
+      "transcribed_text": "AUTOMATIC GEARBOX\nInput speed sensor\n23A | DP0 | Page 23A-31\n\nTighten to torque the input speed sensor mounting bolt (1 daNm).\n\nWARNING\nConnect the battery; carry out the necessary programming (Section Electrical equipment).",
+      "visual_description": "Text-only continuation page (23A-31) with a vertical column separator at the top and a boxed WARNING instructing to reconnect the battery and perform the required programming (Section Electrical equipment) after torquing the input speed sensor mounting bolt to 1 daNm.",
+      "doc_id": "dp0_23a",
+      "doc_title": "Section 23A — DP0 Automatic Gearbox Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Gearbox DP0 / Output Speed Sensor",
+      "component_codes": "DP0, 23A, 103417, 103420, 1 daNm",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "DP0, automatic gearbox, output speed sensor, mounting bolt, torque, 1 daNm, removal, refitting, connector, engine undertray, capteur vitesse sortie, boite automatique DP0, حساس سرعة الخرج, حساس السرعة, فتيس DP0, عزم ربط, فك وتركيب",
+      "page_number": 32,
+      "section_title": "AUTOMATIC GEARBOX - Output speed sensor",
+      "transcribed_text": "AUTOMATIC GEARBOX\nOutput speed sensor\n23A | DP0 | Page 23A-32\n\nTightening torques:\noutput speed sensor mounting bolt: 1 daNm\n\nREMOVAL\n- Put the vehicle on a two-post lift.\n- Remove the engine covers.\n- Disconnect the battery.\n\nNote:\nThe speed sensor can be removed without draining or removing the automatic gearbox.\n\n- Disconnect the connector (1).\n- Remove the engine undertray.\n- Remove the output speed sensor (2).\n\nREFITTING\n- To refit, proceed in the reverse order to removal.\n- Tighten to torque the output speed sensor mounting bolt (1 daNm).\n\nWARNING\nConnect the battery; carry out the necessary programming (Section Electrical equipment).",
+      "visual_description": "Two technical line illustrations: Figure 103417 (bottom left) depicts the isolated DP0 output speed sensor with its integral wire pigtail and connector (1). Figure 103420 (top right) shows an underside view of the automatic gearbox casing indicating the installed position of the output speed sensor (2) secured by its mounting bolt.",
+      "doc_id": "dp0_23a",
+      "doc_title": "Section 23A — DP0 Automatic Gearbox Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Gearbox DP0 / Flow Regulation Solenoid Valve",
+      "component_codes": "DP0, 23A, 103434, 13786-1, 1 daNm",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "DP0, automatic gearbox, flow regulation solenoid valve, radiator flow control solenoid valve, EPDE, heat exchanger solenoid, 1 daNm, removal, refitting, electrovanne regulation debit echangeur, boite automatique DP0, سولينويد تبريد الزيت, بلف تنظيم تدفق المبرد, فتيس DP0, مبرد زيت الفتيس, عزم ربط",
+      "page_number": 33,
+      "section_title": "AUTOMATIC GEARBOX - Flow regulation solenoid valve",
+      "transcribed_text": "AUTOMATIC GEARBOX\nFlow regulation solenoid valve\n23A | DP0 | Page 23A-33\n\nTightening torques:\nradiator flow control solenoid valve mounting bolt: 1 daNm\n\nREMOVAL\n- Put the vehicle on a two-post lift.\n- Remove the engine covers.\n- Disconnect the battery.\n\nNote:\nThe radiator flow control solenoid valve can be removed without draining or removing the automatic gearbox.\n\n- Remove:\n  - the two solenoid valve bolts (1),\n  - radiator flow control solenoid valve (2).\n\nREFITTING\n- To refit, proceed in the reverse order to removal.\n- Tighten to torque the radiator flow control solenoid valve mounting bolt (1 daNm).\n\nWARNING\nConnect the battery; carry out the necessary programming (Section Electrical equipment).",
+      "visual_description": "Two technical line illustrations: Figure 103434 (bottom left) shows the removed radiator flow control solenoid valve assembly with its curved wiring lead and two-pin connector. Figure 13786-1 (top right) shows an exterior view of the DP0 gearbox housing pointing to the two solenoid valve mounting bolts (1) and the radiator flow control solenoid valve (2) mounted on the casing.",
+      "doc_id": "dp0_23a",
+      "doc_title": "Section 23A — DP0 Automatic Gearbox Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Gearbox DP0 / Hydraulic Unit & Solenoid Valves",
+      "component_codes": "DP0, 23A, 13787",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "DP0, automatic gearbox, solenoid valves, hydraulic distributor, valve body, modulating solenoid valve, EVM, lock-up solenoid valve, converter lock-up, EVLU, sequence solenoid valve, EVS1, EVS2, EVS3, EVS4, EVS5, EVS6, distributeur hydraulique, electrovannes, بلوف الفتيس, سولينويد فتيس DP0, بلف ضغط زيت الفتيس EVM, بلف اللوك اب EVLU, فالف بودي, خريطة بلوف الفتيس",
+      "page_number": 34,
+      "section_title": "AUTOMATIC GEARBOX - Solenoid valves",
+      "transcribed_text": "AUTOMATIC GEARBOX\nSolenoid valves\n23A | DP0 | Page 23A-34\n\nWARNING\nWork as cleanly as possible to prevent foreign bodies from entering the system.\n\nREMOVAL\n(1) Modulating solenoid valve\n(2) << Lock up >> solenoid valve (converter lock-up)\n(3) Sequence solenoid valve 4\n(4) Sequence solenoid valve 3\n(5) Sequence solenoid valve 1\n(6) Sequence solenoid valve 2\n(7) Sequence solenoid valve 6\n(8) Sequence solenoid valve 5\n\nNote:\nThis operation can be performed after the hydraulic distributor has been removed.",
+      "visual_description": "Technical line drawing Figure 13787 shows an isometric view of the removed DP0 hydraulic distributor (valve body) with all eight solenoid valves numbered: (1) modulating solenoid valve and (2) converter lock-up solenoid valve positioned vertically at the upper rear corner; sequence solenoid valves (3) 4, (4) 3, (5) 1, (6) 2, and (7) 6 arranged along the front lower face from left to right; and (8) sequence solenoid valve 5 mounted on the right side face.",
+      "doc_id": "dp0_23a",
+      "doc_title": "Section 23A — DP0 Automatic Gearbox Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Gearbox DP0 / Gearbox Connector & Wiring",
+      "component_codes": "DP0, 23A, 13785, 103248, 101821",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "DP0, automatic gearbox, gearbox connector, modular connector, connector numbering, green connector, yellow connector, blue connector, multifunction switch, electrohydraulic interface, line pressure sensor, turbine speed sensor, radiator flow control solenoid valve, connecteur boite, contacteur multifonction, فيشة الفتيس, فيشة الكونكتور, سويتش الجيربوكس, فيشة بلف التبريد, فيشة حساس الضغط, فيشة حساس التوربينة, فتيس DP0",
+      "page_number": 35,
+      "section_title": "AUTOMATIC GEARBOX - Gearbox connector",
+      "transcribed_text": "AUTOMATIC GEARBOX\nGearbox connector\n23A | DP0 | Page 23A-35\n\n(1) Green connector (multifunction switch)\n(2) Yellow connector (electrohydraulic interface)\n(3) Green connector (line pressure)\n(4) Yellow connector (turbine speed)\n(5) Blue connector (radiator flow control solenoid valve)\n\nNote:\nThese connectors may be removed separately from the gearbox connector when certain components are replaced.\n\nConnector numbering\n\nREMOVAL\n- Put the vehicle on a two-post lift.\n- Remove the engine covers.\n- Select neutral << N >>.\n- Disconnect the battery.\n- Remove:\n  - the air intake duct,\n  - the battery,",
+      "visual_description": "Three technical illustrations: Figure 13785 (top left) shows the modular DP0 main gearbox connector block mounted on the transmission with five color-coded sub-connectors (1)-(5) seated in the carrier and harnesses exiting left. Figure 103248 (top right, titled \"Connector numbering\") provides a pin-cavity layout schematic of the five stacked sub-connectors: slot (1) is 2x4 with 7 black/populated cavities and 1 open white cavity (top-left); slot (2) is 2x4 with 8 black/populated cavities; slot (3) is 1x3 with 3 black/populated cavities; slot (4) is 1x3 with 1 open white cavity (left) and 2 black/populated cavities; slot (5) is 1x3 with 3 open white cavities. Figure 101821 (bottom right) shows an engine-compartment top-down view around the battery, air intake duct, and brake fluid reservoir.",
+      "doc_id": "dp0_23a",
+      "doc_title": "Section 23A — DP0 Automatic Gearbox Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Gearbox DP0 / Gearbox Connector & Wiring",
+      "component_codes": "DP0, 23A, 103409",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "DP0, automatic gearbox, gearbox connector, unit connector, multifunction switch cable, ball joint, sleeve stop, slide valve, wiring harness, injection computer, battery tray, air filter unit, refitting, connecteur boite, faisceau electrique, calculateur injection, فيشة الفتيس, ضفيرة الفتيس, واير الجير, كمبيوتر الانجكشن, قعدة البطارية, فتيس DP0",
+      "page_number": 36,
+      "section_title": "AUTOMATIC GEARBOX - Gearbox connector",
+      "transcribed_text": "AUTOMATIC GEARBOX\nGearbox connector\n23A | DP0 | Page 23A-36\n\n  - the battery tray,\n  - the injection computer and its mounting,\n  - the air filter unit,\n  - the wiring harness mountings.\n\n- Disconnect:\n  - the ball joint (6) from the multifunction switch cable,\n  - the wiring harness (7) from the multifunction switch cable by loosening the sleeve stop,\n  - the unit connector (8) by releasing the slide valve on the connector.\n\n- Remove:\n  - the three mounting bolts (9) from the unit connector support plate,\n  - the two unit connector mounting bolts,\n  - the connector in the colour that appears on the gearbox connector.\n\n- Follow the five wiring harnesses connected to the gearbox connector.\n- Remove the five wiring harnesses.\n\nThese wiring harnesses are either connected to components directly or via a connector. If they are connected to a component directly, the component should also be removed.\n\nREFITTING\n- To refit, proceed in the reverse order to removal.\n\nWARNING\nConnect the battery; carry out the necessary programming (Section Electrical equipment).",
+      "visual_description": "Technical line drawing Figure 103409 (top left) shows a top-down view of the DP0 gearbox top area in the engine bay after battery tray, injection computer, and air filter removal, calling out the multifunction switch cable ball joint (6), the wiring harness sleeve stop (7) on the multifunction switch cable, the unit connector slide lock/valve (8), and the unit connector support plate mounting bolts (9).",
+      "doc_id": "dp0_23a",
+      "doc_title": "Section 23A — DP0 Automatic Gearbox Workshop Manual"
+    }
+  ]
+}

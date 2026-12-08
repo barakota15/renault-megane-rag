@@ -1,0 +1,106 @@
+{
+  "batch_id": "wf_30_31_p0443_0451",
+  "chapter_or_system": "Suspension / Axles",
+  "notes": "Visual agent ingestion: Chassis General & Front Axle (Subframe, Wishbones, Struts) (p.443-451)",
+  "pages": [
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Sus. 1052, PRD3102, 92128S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, spring, shock absorber, strut, bearing, lower pressure cup, upper plate, Sus. 1052, decompress, train avant, ressort, amortisseur, coupelle, butée à billes, مساعد أمامي, سوستة, بطاحة, بلي بطاحة, زرجينة سوست, عفشة أمامية",
+      "page_number": 443,
+      "section_title": "TOOLING Sus. 1052 - FRONT AXLE: Spring and shock absorber assembly (31)",
+      "transcribed_text": "Decompress the spring gradually.\nRemove the parts in the order (1) to (5).\nParts (3) and (4) form the front axle pivot component.\n\nREFITTING THE SPRING - SHOCK ABSORBER\nPosition :\n- the shock absorber (5),\n- the bearing (4),\n- the lower pressure cup for the spring (3),\n- the spring on the lower cup, observing the position of the spring on the stop,\n- the upper plate and upper spring pressure cup (1).\n\nObserve the position of the spring on the upper stop.\nCompress the assembly and insert the shock absorber rod.\nFit the nut and tighten to the correct torque.",
+      "visual_description": "Two technical illustrations. Left (PRD3102): vertical exploded view of the front MacPherson strut assembly numbered (1) to (5): (1) upper mounting plate and upper spring pressure cup with top fasteners and corrugated dust boot below, (2) rubber bump stop, (3) lower spring pressure cup, (4) thrust bearing (parts 3 and 4 form the front axle pivot component), and (5) shock absorber strut body with two-bolt knuckle bracket shown in dashed projection. Right (92128S): line drawing of the spring and shock absorber mounted vertically inside stationary spring compressor tool Sus. 1052 between upper and lower clamping plates with threaded rods, with the lower strut clevis protruding beneath the base plate."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Sus. 1052, 90104-2S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, spring, shock absorber, spring compressor, decompress, upper plate, Sus. 1052, train avant, ressort, amortisseur, compresseur de ressort, مساعد أمامي, سوستة, زرجينة سوست, عفشة أمامية",
+      "page_number": 444,
+      "section_title": "TOOLING Sus. 1052 - FRONT AXLE: Spring and shock absorber assembly (31)",
+      "transcribed_text": "Decompress the spring gradually.\n\nRemove:\n- the upper plate of the tool,\n- the spring - shock absorber assembly from the compression tool.",
+      "visual_description": "Top centered illustration (90104-2S): line drawing showing the upper circular clamping plate of stationary spring compressor tool Sus. 1052 secured by nuts on vertical threaded columns over the coil spring, with an offset cranked wrench engaged at the center top shaft/nut to gradually decompress the spring."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "MG M90, M3, 2I, ZKL 2013, ZKL 0055, NO2, FACOM D83 RENA, Sus. 1052, 95436S, 96049S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, spring, shock absorber, spring compressor, tightening torque, upper mounting nut, 6 daN.m, FACOM D83 RENA, MG M90, ZKL 2013, Sus. 1052, train avant, ressort, amortisseur, couple de serrage, مساعد أمامي, سوستة, صامولة المساعد, عزم ربط, زرجينة سوست",
+      "page_number": 445,
+      "section_title": "With spring compressor - FRONT AXLE: Spring and shock absorber (31)",
+      "transcribed_text": "In view of the high degree of energy in the spring it is vital to ensure the tooling is in perfect condition.\n\nEQUIPMENT REQUIRED\nMake: MG | Type: M90 | Description: Spring compressor | Cup: M3\nMake: 2I | Type: ZKL 2013 / ZKL 0055 | Description: Spring compressor / Vice | Cup: NO2\nMake: FACOM | Type: D83 RENA | Description: Tool for removing the shock absorber nut | Cup: -\n\nTIGHTENING TORQUES (in daN.m)\nShock absorber upper mounting nut: 6\n\nREMOVAL\nFit the cups to the compression tool and position the assembly on the spring.\nCompress the spring until the spring no longer touches the pads on the cups.\nUsing tool FACOM D83 RENA remove the nut from the shock absorber rod.\nDecompress the spring gradually.\nRemove the parts in the order (1) to (5) as for removal using tool Sus. 1052.",
+      "visual_description": "Two technical illustrations. Bottom-left (95436S): line drawing of a portable coil spring compressor (MG M90 / ZKL 2013) with curved cups/jaws clamping the coils of the removed front strut horizontally, operated via a ratchet handle. Middle-right (96049S): line drawing of the special pass-through wrench tool FACOM D83 RENA engaged onto the shock absorber rod upper mounting nut inside the top spring cup while the coil spring is compressed."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "FACOM D83 RENA, 95435S, PRD3102, 96049-1S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, spring, shock absorber, refitting, priming shock absorber, FACOM D83 RENA, torque wrench, train avant, ressort, amortisseur, réamorçage, couple de serrage, مساعد أمامي, سوستة, تركيب المساعد, بطاحة, تحضير المساعد",
+      "page_number": 446,
+      "section_title": "With spring compressor - FRONT AXLE: Spring and shock absorber (31)",
+      "transcribed_text": "REFITTING\nPrecautions to be taken before fitting\nShock absorbers are stored horizontally in the Parts Stores.\nUnder these conditions it is possible that the shock absorbers, which are designed to operate in a vertical direction, will have de-primed.\nBefore fitting the shock absorbers to the vehicle compress them a few times by hand in the vertical position.\nIf the spring is to be replaced, to facilitate refitting, observe the position and alignment of the spring and cups of the tool.\nObserve the fitting order and direction for the component parts.\nTighten the nut (new) to the correct torque using tool FACOM D83 RENA.\nDecompress the spring and remove the tool.",
+      "visual_description": "Three technical illustrations. Bottom-left (95435S): end-on axial view of the coil spring showing alignment between the spring coils and the compressor tool cups along an axis line. Top-right (PRD3102): vertical exploded view of the front strut components numbered (1) to (5): (1) upper plate and upper spring pressure cup with top fasteners and dust boot, (2) bump stop, (3) lower spring pressure cup, (4) bearing, and (5) shock absorber body. Bottom-right (96049-1S): line drawing showing a torque wrench coupled with special tool FACOM D83 RENA tightening the new upper mounting nut while holding the shock absorber piston rod."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "85890R, Molykote 33 Medium",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, anti-roll bar, stabilizer bar, cradle bearing, wishbone bearing, bush, Molykote 33 Medium, unladen, 3.2 daN.m, train avant, barre anti-roulis, barre stabilisatrice, palier sur berceau, palier sur triangle, عمود توازن أمامي, كاوتش عمود التوازن, شحم موليكوت, مقص أمامي, عزم ربط",
+      "page_number": 447,
+      "section_title": "FRONT AXLE: Anti-roll bar (31)",
+      "transcribed_text": "TIGHTENING TORQUES (in daN.m)\nMounting nuts for bearings on cradle: 3.2\nMounting nut for bearing on wishbone: 3.2\n\nThis operation requires the prior removal of:\n- the exhaust downpipe,\n- the gear selector control (manual gearbox).\n\nREMOVAL\nRemove:\n- (1) and (3) on each side,\n- the bar (2).\nCheck the condition of the bearings and the bushes - replace them if necessary.\n\n1 Bearing on cradle\n2 Anti-roll bar\n3 Bearing on wishbone\n\nREFITTING\nOnly the bearings on the wishbone (3) must be coated with Molykote 33 Medium grease.\nLubrication of the bearings on the cradle (1) is not permitted (risk of the bar moving and causing noise).\nRefit the parts (1) and (3) and the bar (2).\nPosition for locking the bearings : UNLADEN.",
+      "visual_description": "Centered line drawing (85890R): underbody view of the left front suspension and subframe showing the anti-roll bar (2) routed from the inner mounting clamp/bearing on the cradle (1) out to the outer mounting clamp/bearing on the lower wishbone (3), adjacent to the driveshaft boot."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "PRD3101",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, engine cradle, subframe, exploded view, mounting bolts, bushes, train avant, berceau moteur, vue éclatée, قنطرة أمامية, شاسيه أمامي, مسامير القنطرة, جلب القنطرة",
+      "page_number": 448,
+      "section_title": "FRONT AXLE: Engine cradle (31)",
+      "transcribed_text": "EXPLODED VIEW",
+      "visual_description": "Full-page isometric exploded view (PRD3101) of the front engine cradle (subframe), showing its box-section perimeter frame with wishbone mounting brackets on both sides, front mounting bolts entering from underneath, rear mounting bolts with flat washers, cylindrical rubber/metal cradle mounting bushes, upper retaining brackets, and upper mounting nuts above the rear subframe corners."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Mot. 1040-01, T. Av. 476, 85965R, 90130R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, engine cradle, F engine, Mot. 1040-01, T. Av. 476, track rod end, stub axle carrier, key nut, tightening torque, cradle mounting bolt, tie-rod, train avant, berceau moteur, rotule de direction, porte-fusée, قنطرة أمامية, بارة طرف, بيضة مقص, صرة أمامية, عزم ربط, زرجينة بيض",
+      "page_number": 449,
+      "section_title": "F engine - FRONT AXLE: Engine cradle (31)",
+      "transcribed_text": "SPECIAL TOOLING REQUIRED\nMot. 1040-01: Dummy cradle for removing - refitting the engine and transmission assembly\nT. Av. 476: Ball joint extractor\n\nTIGHTENING TORQUES (in daN.m)\nTrack rod end nut: 3.5\nSteering column universal joint bolt: 2.5\nCradle mounting bolt front diameter 10: 6\nCradle mounting bolt rear diameter 12: 11\nNut for cradle - side member tie-rod: 9\nBolt for cradle - side member tie-rod: 3\nStub axle carrier key nut: 8\nEngine tie-bar, F engine: 4.5 to 6.5\n\nREMOVAL\nDisconnect the battery.\nRemove:\n- the wheels,\n- the track rod ends using tool T. Av. 476,\n- the key nut (2) on the stub axle carrier,\n- the front mudguards,\n- the bumper,\n- the horn,\n- the engine undertray.",
+      "visual_description": "Two technical illustrations. Bottom-left (85965R): line drawing of the front brake disc and hub assembly with ball joint extractor tool T.Av. 476 fitted onto the steering track rod end joint at the stub axle carrier. Top-right (90130R): line drawing inside the front wheel arch showing the brake caliper, driveshaft outer CV boot, lower wishbone ball joint, and stub axle carrier, with callout (2) indicating the stub axle carrier key nut (pinch bolt nut)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "99070R, 85966R, 98865R1, 98868R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, engine cradle, F engine, cradle tie-rod, gear control, exhaust pipe, engine tie-bar, low pressure pipe, train avant, berceau moteur, tirant berceau-longeron, commande de vitesses, biellette reprise de couple, قنطرة أمامية, شداد القنطرة, عصا الفتيس, شكمان, شداد موتور, خرطوم باور ضغط منخفض",
+      "page_number": 450,
+      "section_title": "F engine - FRONT AXLE: Engine cradle (31)",
+      "transcribed_text": "Remove the cradle - side member tie rod from the cradle.\nRemove:\n- the gear control,\n- the exhaust pipe from the manifold outlet and the flange on the expansion chamber end,\n- the engine tie-bar,\n- the mounting brackets for the low pressure pipe.",
+      "visual_description": "Four technical illustrations. Top-left (99070R): wheel-arch view of the strut, driveshaft, brake disc, and lower wishbone, with two arrows pointing to the upper and lower fasteners of the cradle-to-side-member tie rod. Bottom-left (85966R): underbody view of the gearbox casing and manual gear selector linkage, with an arrow pointing to the clamping bolt of the gear control rod. Top-right (98865R1): underbody view of the exhaust pipe two-bolt flange and an arrow pointing to the lower engine tie-bar (torque rod) mount. Bottom-right (98868R): underbody view of the front subframe and exhaust flex joint, with an arrow pointing to the mounting bracket clip for the power steering low-pressure pipe."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Mot. 1040-01, 99311R, 98868-1R, 98755R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, engine cradle, F engine, Mot. 1040-01, high pressure pipe, steering box, cooling unit, cradle mounting bolts, refitting sequence, train avant, berceau moteur, boîtier de direction, tuyau haute pression, قنطرة أمامية, علبة دريكسيون, خرطوم باور ضغط عالي, مسامير القنطرة, ربط القنطرة",
+      "page_number": 451,
+      "section_title": "F engine - FRONT AXLE: Engine cradle (31)",
+      "transcribed_text": "Remove:\n- the mounting brackets for the high pressure pipe on the gearbox,\n- the four mounting bolts for the steering box on the cradle.\nSuspend the steering box and the cooling unit.\nFit tool Mot. 1040-01 under the cradle.\nLower the lift until the the tool touches the ground.\nRemove the cradle mounting bolts.\nRaise the lift with care.\n\nREFITTING (Special notes)\nRenew all the cradle mounting bolts and observe the correct tightening torques.\nRefitting is the reverse of removal.\n\nNOTE : the cradle is refitted to the body in the following manner:\n- fit two pins in the place of the front mounting bolts,\n- offer up the cradle - axle assembly,\n- tighten but do not lock the rear mounting bolts (start with the longer rear right hand bolt),\n- replace the pins with the front mounting bolts,\n- tighten the four mounting bolts to the correct torque, starting at the rear.",
+      "visual_description": "Three technical illustrations. Top-left (99311R): underbody view around the gearbox and subframe with two arrows indicating the mounting brackets for the power steering high-pressure pipe on the gearbox. Bottom-left (98868-1R): underbody view across the cradle rear crossmember and exhaust downpipe with four arrows pointing to the four steering box mounting bolts on the cradle. Top-right (98755R): underbody view showing the wheeled dummy cradle support tool Mot. 1040-01 positioned beneath the engine cradle and front suspension assembly."
+    }
+  ]
+}

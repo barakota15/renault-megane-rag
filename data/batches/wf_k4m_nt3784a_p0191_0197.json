@@ -1,0 +1,100 @@
+{
+  "doc_id": "k4m_nt3784a",
+  "doc_title": "NT 3784A — K4M / K4J 16V Engine Workshop Manual",
+  "batch_id": "wf_k4m_nt3784a_p0191_0197",
+  "chapter_or_system": "Engine K4M",
+  "notes": "Visual agent ingestion: K4M NT3784A (p.191-197)",
+  "pages": [
+    {
+      "chapter_or_system": "Engine K4M / Timing Belt (10A)",
+      "component_codes": "K4M, 10A-189, 103269, 14489, Mot. 1489, 12, 13, 15, 16",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "K4M, 10A, timing belt, phase shifter, dephaser, crankshaft groove, TDC pin, Mot. 1489, top dead center, courroie de distribution, déphaseur, pige PMH, سير الكاتينة, تقسيمة الكاتينة, زومبة الكاتينة, بنز التوب ديد سنتر, حساس الكرنك, ديفازور, علامة التقسيمة, كاتينة K4M",
+      "page_number": 191,
+      "section_title": "ENGINE AND LOWER ENGINE ASSEMBLY — Timing belt (10A-189)",
+      "transcribed_text": "ENGINE AND LOWER ENGINE ASSEMBLY Timing belt | 10A | K4M\nCheck that the mark ( 15 ) on the phase shifter is correct.tical [vertical] and upward.\nMake a mark ( 16 ) with a pencil between the crownof the phase shifter and the cylinder head cover.\nCheck that the crankshaft is well supported on thetop dead center pin (Mot. 1489) ( 12 ) and thegroove (13) in crankshaft must be facingabove.\nPage footer: 10A-189",
+      "visual_description": "Two technical line drawings for K4M timing belt alignment (10A-189). Top diagram (ref. 103269): 3/4 view of the K4M engine timing side with timing covers removed, showing both camshaft pulleys, water pump, idler/tensioner area, and crankshaft nose. Callout (15) points to the vertical upward alignment mark on the intake camshaft phase shifter pulley; callout (16) points to a hand-drawn pencil reference mark across the phase shifter crown and cylinder head cover; callout (13) points to the crankshaft keyway groove facing upward. Bottom-right diagram (ref. 14489): cutaway view of the lower engine block showing the crankshaft counterweight resting firmly against the knurled Top Dead Center locking pin Mot. 1489 (12) screwed into the cylinder block.",
+      "doc_id": "k4m_nt3784a",
+      "doc_title": "NT 3784A — K4M / K4J 16V Engine Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Timing Belt (10A)",
+      "component_codes": "K4M, 10A-190, 14505-2, 17",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "K4M, 10A, timing belt, tensioner roller, take-up roller, crankshaft accessory pulley bolt, crankshaft timing pinion, galet tendeur, pignon de vilebrequin, بلي شداد الكاتينة, بلي كاتينة, ترس الكرنك, مسمار طنبورة الكرنك, سير كاتينة K4M",
+      "page_number": 192,
+      "section_title": "ENGINE AND LOWER ENGINE ASSEMBLY — Timing belt (10A-190)",
+      "transcribed_text": "ENGINE AND LOWER ENGINE ASSEMBLY Timing belt | 10A | K4M\nATTENTION\nWhen replacing the recommended timing beltby the constructor, it is necessary to replace imperative-\nthe belt, tensioner and take-up rollers andthe crankshaft accessory pulley bolt.\nPosition the tensioner roller by positioning the spur of thetensioner roller in groove ( 17 ).\nFit the crankshaft timing pinion.\nPage footer: 10A-190",
+      "visual_description": "Single technical line drawing (ref. 14505-2) showing the timing end of the K4M cylinder head and block. The timing belt tensioner roller is mounted on the stud, with callout (17) pointing to the locating spur/lug on the tensioner backplate seated into the alignment groove on the engine block/cylinder head casting. The crankshaft nose is shown below prior to fitting the crankshaft timing pinion.",
+      "doc_id": "k4m_nt3784a",
+      "doc_title": "NT 3784A — K4M / K4J 16V Engine Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Timing Belt (10A)",
+      "component_codes": "K4M, 10A-191, 103268, 103263, 19, 26, 27, 28, 6 mm hex wrench",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "K4M, 10A, timing belt tension, distribution winder roller, idler roller, 4.5 daN.m, 45 Nm, eccentric, moving index, notch, 6 mm hex wrench, galet enrouleur, tension courroie, بلي كاتينة ثابت, شداد سير الكاتينة, عزم ربط, مفتاح ألن 6 مم, علامة الشداد",
+      "page_number": 193,
+      "section_title": "ENGINE AND LOWER ENGINE ASSEMBLY — Timing belt / 8 - Timing belt tension (10A-191)",
+      "transcribed_text": "ENGINE AND LOWER ENGINE ASSEMBLY Timing belt | 10A | K4M\nPut:\n-the timing belt,\n-the distribution winder roller. ( 19 )\nTorque tighten the screw of the winding roller. distribution (4.5 daN.m) .\n8 - Timing belt tension\n103263 Bring the moving index ( 26 ) in front of the notch( 27 ), turning the eccentric ( 28 ) clockwise using a 6- inch hex wrenchmm [6 mm hex wrench]\nPage footer: 10A-191",
+      "visual_description": "Two technical line drawings (10A-191). Top diagram (ref. 103268): 3/4 view of the K4M engine timing side with the toothed timing belt routed around the two camshaft sprockets, winder/idler roller (19), water pump, tensioner roller, and crankshaft timing pinion. Bottom-right diagram (ref. 103263): close-up of the timing belt tensioner assembly showing the stationary notch (27), the moving pointer/index (26) aligned directly in front of the notch, and the 6 mm hexagonal socket in the eccentric (28) for clockwise rotation.",
+      "doc_id": "k4m_nt3784a",
+      "doc_title": "NT 3784A — K4M / K4J 16V Engine Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Timing Belt (10A)",
+      "component_codes": "K4M, 10A-192, 103263, Mot. 1496, Mot. 1489, 29, 30, 31, 6 mm hex wrench",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "K4M, 10A, timing belt tension, 0.7 daN.m, 7 Nm, crankshaft accessory pulley, 4 daNm + 115° ± 15°, 40 Nm, Mot. 1496, Mot. 1489, camshaft setting tool, TDC pin, moving index, eccentric, طنبورة الكرنك, مسمار الكرنك, عزم ربط, زاوية ربط, أداة تثبيت الكامات, بيجة التوب ديد سنتر, شداد الكاتينة",
+      "page_number": 194,
+      "section_title": "ENGINE AND LOWER ENGINE ASSEMBLY — Timing belt (10A-192)",
+      "transcribed_text": "ENGINE AND LOWER ENGINE ASSEMBLY Timing belt | 10A | K4M\nTorque tighten the nut of the timing tensioner pulley. tion 0.7 daN.m .\nFit the crankshaft accessory pulley.\nTighten the screw of the posi-read of crankshaft accessories (4 daNm + 115° 15°) [± 15°]\nExtract:\n-the camshaft setting tool (Mot.1496),\n-the top dead center pin (Mot. 1489).\nPerform a two-turn rotation of the crankshaft inclockwise distribution side,before the marks are aligned (in the phase shift)camshaft torch) made previously by the operator.\nScrew in the top dead center pin (Mot.1489) on the engine block.\nBring the crankshaft slowly and smoothly torest it on the top dead center pin.\nRemove the top dead center pin (Mot.1489).\nVerify that the moving index ( 30 ) is in front of thenotch ( 29 ), if not loosen one turn at mostthe timing tensioner roller nut holdingat the same time the eccentric by means of a hexagonal wrenchof 6 mm .\nProgressively bring the moving index ( 30 ) againstthe notch ( 29 ) by turning the eccentric ( 31 ) in the directionclockwise.\nPage footer: 10A-192",
+      "visual_description": "Close-up technical drawing (ref. 103263) of the timing belt tensioner roller on the bottom left of page 10A-192. Callout (29) indicates the fixed reference notch on the tensioner bracket, callout (30) indicates the moving tension index pointer aligned with the notch, and callout (31) indicates the eccentric adjuster with a 6 mm hex socket rotated clockwise while holding/tightening the center nut.",
+      "doc_id": "k4m_nt3784a",
+      "doc_title": "NT 3784A — K4M / K4J 16V Engine Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Timing Belt (10A)",
+      "component_codes": "K4M, 10A-193, 103267, Mot. 1489, 21, 24, 25",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "K4M, 10A, timing belt timing check, tension control, draft control, 2.7 daN.m, 27 Nm, phase shifter, Mot. 1489, TDC pin, tensioner pulley nut, فحص تقسيمة الكاتينة, مراجعة شد السير, عزم ربط صامولة الشداد, بيجة الكرنك, ديفازور الكامة",
+      "page_number": 195,
+      "section_title": "ENGINE AND LOWER ENGINE ASSEMBLY — Timing belt / 9 - Timing belt timing check (10A-193)",
+      "transcribed_text": "ENGINE AND LOWER ENGINE ASSEMBLY Timing belt | 10A | K4M\nTorque tighten the nut of the timing tensioner pulley. variation (2.7 daN.m) ( 21 ).\nCheck that the mark ( 24 ) of the phase shifter is supplied marked with ( 25 ) previously made by the operator.\n9 - Timing belt timing check\na - Tension control\nPerform a two-turn rotation of the crankshaft in clockwise distribution side, before the marks are aligned (in the phase shift) camshaft torch) made previously by the operator.\nScrew in the top dead center pin (Mot.1489) on the engine block.\nBring the crankshaft slowly and smoothly torest it on the top dead center pin.\nRemove top dead center pin.\nCheck that the indexes of the timing tensioner rollerare aligned, if not, redo the tensionloosening the nut of theeccentric of the tensioner roller.\nCorrectly align the moving index with respect to the notch.\nTorque tighten the nut of the timing tensioner pulley. bution (2.7 daN.m) .\nb - Draft control\nMake sure the correct position of the indexes on the distribution tensioner roller before carrying out control of the draft of the distribution.\nScrew in the top dead center pin (Mot. 1489) on the engine block.\nBring the crankshaft slowly and smoothly to rest it on the top dead center pin.\nPage footer: 10A-193",
+      "visual_description": "Technical line drawing (ref. 103267) showing the 3/4 timing-side view of the K4M engine with the timing belt and crankshaft accessory pulley installed. Callout (21) points to the timing tensioner roller nut (torqued to 2.7 daN.m); callout (24) points to the mark on the intake camshaft phase shifter pulley aligned with the operator's pencil mark (25) on the cylinder head cover.",
+      "doc_id": "k4m_nt3784a",
+      "doc_title": "NT 3784A — K4M / K4J 16V Engine Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Timing Belt (10A)",
+      "component_codes": "K4M, 10A-194, 14490, Mot. 1496, RHODORSEAL 5661",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "K4M, 10A, camshaft setting tool, Mot. 1496, camshaft grooves, TDC plug, upper dead center dowel plug, 2 daN.m, 20 Nm, RHODORSEAL 5661, زومبة الكامات, أداة تقسيمة الكامات, طببة الكرنك, سيليكون رودورسيل, عزم ربط, فتحات الكامات الخلفية",
+      "page_number": 196,
+      "section_title": "ENGINE AND LOWER ENGINE ASSEMBLY — Timing belt (10A-194)",
+      "transcribed_text": "ENGINE AND LOWER ENGINE ASSEMBLY Timing belt | 10A | K4M\nFit (without forcing) the tool for setting the shaftscams (Mot. 1496) (the grooves at the end of thecamshafts must be horizontal and lowereddrawn down).\nNote:\nIf the camshaft setting tool is notintroduces, the draft of the distribution must be redone.bution and tension.\nFit the cap of the upper neutral pin.rior applying a point of RHODORSEAL 5661 inthe threaded hole.\nTorque tighten the knit dowel plug upper dead (2 daN.m) .\nPage footer: 10A-194",
+      "visual_description": "Technical line drawing (ref. 14490) showing the rear (gearbox) end of the K4M cylinder head with the camshaft end plugs removed. Both camshaft rear ends display offset horizontal alignment slots positioned below the shaft centerline, illustrating the correct horizontal and downward-offset orientation required to slide in the camshaft locking bar (Mot. 1496) without forcing.",
+      "doc_id": "k4m_nt3784a",
+      "doc_title": "NT 3784A — K4M / K4J 16V Engine Workshop Manual"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Timing Belt (10A)",
+      "component_codes": "K4M, 10A-195, 103266",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "K4M, 10A, distribution crankcases, timing cover, lower distribution cover, 4.1 daN.m, 41 Nm, carter de distribution, وش الكاتينة, غطاء سير الكاتينة, كارتير الكاتينة, عزم ربط",
+      "page_number": 197,
+      "section_title": "ENGINE AND LOWER ENGINE ASSEMBLY — Timing belt (10A-195)",
+      "transcribed_text": "ENGINE AND LOWER ENGINE ASSEMBLY Timing belt | 10A | K4M\nFit the distribution crankcases.\nTighten the screws and nuts of the sump sump to torque. lower distribution (4.1 daN.m) .\nPage footer: 10A-195",
+      "visual_description": "Technical line drawing (ref. 103266) showing a 3/4 view of the K4M engine timing side fully reassembled with both the upper and lower timing belt covers (distribution crankcases) and the crankshaft accessory pulley mounted, highlighting the mounting bolts/nuts of the lower timing cover.",
+      "doc_id": "k4m_nt3784a",
+      "doc_title": "NT 3784A — K4M / K4J 16V Engine Workshop Manual"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "batch_id": "batch_001_general_p0001_0010",
+  "chapter_or_system": "0 General / Specifications / Lifting / Towing",
+  "notes": "Section 0 cover, cutaway view, Contents TOC, Engine-Clutch-Gearbox specs (BA0E/BA0F/BA0G/BA0A/BA0L/BA0U), Vehicle ID oval plate locations & decoding, Trolley jack / Axle stands / 2-post lift points, and Towing eyes.",
+  "pages": [
+    {
+      "page_number": 1,
+      "chapter_or_system": "0 General / Specifications",
+      "section_title": "Section 0 Cover — General",
+      "transcribed_text": "Mégane — 0 General\n01 SPECIFICATIONS\n02 LIFTING\n03 TOWING\n04 LUBRICANTS CONSUMABLES\n05 DRAINING, RE-FILLING\n07 VALUES AND SETTINGS\nVehicle types: BA0A - BA0E - BA0F - BA0G - BA0L - BA0U\nDocument Ref: 77 11 176 201 | APRIL 1995 | Edition Anglaise\n© Régie Nationale des Usines Renault S.A. 1995",
+      "visual_description": "Official Renault Mégane Section 0 General cover page listing sub-sections 01, 02, 03, 04, 05, 07 and applicable chassis codes BA0A, BA0E, BA0F, BA0G, BA0L, BA0U.",
+      "component_codes": "77 11 176 201, BA0A, BA0E, BA0F, BA0G, BA0L, BA0U",
+      "keywords": "Mégane, General, Specifications, Lifting, Towing, Lubricants, Draining, Values and Settings, غلاف, عام, مواصفات, ميغان",
+      "has_wiring_diagram": false,
+      "has_illustration": false
+    },
+    {
+      "page_number": 2,
+      "chapter_or_system": "0 General / Specifications",
+      "section_title": "Section View — Vehicle Cutaway",
+      "transcribed_text": "SECTION VIEW",
+      "visual_description": "Three-quarter front-left technical cutaway line illustration of the 5-door Renault Mégane hatchback showing transverse engine bay layout, front MacPherson strut suspension, cabin seating, steering column, and rear torsion-bar axle assembly.",
+      "component_codes": "BA0 hatchback",
+      "keywords": "section view, cutaway, hatchback, chassis layout, رسم مقطعي, شاسيه",
+      "has_wiring_diagram": false,
+      "has_illustration": true
+    },
+    {
+      "page_number": 3,
+      "chapter_or_system": "0 General / Specifications",
+      "section_title": "General — Contents (Table of Contents)",
+      "transcribed_text": "General — Contents:\n01 SPECIFICATIONS: Engine - Clutch - Gearbox (01-1), Vehicle identification (01-2)\n02 LIFTING: Trolley jack - Axle stands (02-1), Vehicle lifts (02-2)\n03 TOWING: All types (03-1)\n04 LUBRICANTS - CONSUMABLES: Packaging (04-1)\n05 DRAINING, RE-FILLING: Engine (05-1), Gearbox (05-3), Power assisted steering (05-4)\n07 VALUES AND SETTINGS: Dimensions (07-1), Capacity - Grades (07-2), Belt tension (07-5), Accessories belt tension (07-7), Timing belt tension (07-13), Tightening the cylinder head (07-15), Dimensions of the main braking components (07-17), Values for checking the front axle geometry (07-18), Values for checking the rear axle geometry (07-21), Underbody heights (07-22), Brake limiter (07-23)",
+      "visual_description": "Table of contents for Section 0 General mapping section codes 01 through 07 to their internal page numbers (01-1 to 07-23).",
+      "component_codes": "01, 02, 03, 04, 05, 07",
+      "keywords": "table of contents, index, belt tension, cylinder head tightening, axle geometry, فهرس, محتويات, عزم وش السلندر, شد السيور",
+      "has_wiring_diagram": false,
+      "has_illustration": false
+    },
+    {
+      "page_number": 4,
+      "chapter_or_system": "0 General / Specifications",
+      "section_title": "01 SPECIFICATIONS — Engine - Clutch - Gearbox (01-1)",
+      "transcribed_text": "SPECIFICATIONS — Engine - Clutch - Gearbox:\n- Vehicle type BA0E | Engine: E7J | Capacity: 1390 cc | Clutch: 180 DST 3050 / 180 CP 3300 | Gearbox: JB1 (manual)\n- Vehicle type BA0F, BA0L | Engine: K7M | Capacity: 1598 cc | Clutch: 200 HR 4000 | Gearbox: JB1 (manual)\n- Vehicle type BA0G | Engine: F3R | Capacity: 1998 cc | Clutch: 215 HRN 4000 | Gearbox: JB3 (manual)\n- Vehicle type BA0A, BA0U | Engine: F8Q | Capacity: 1870 cc | Clutch: 200 HRV 4600 / 200 HRV 3100 | Gearbox: JB1 (manual)\n- Vehicle type BA0F | Engine: K7M | Capacity: 1598 cc | Clutch: - | Gearbox: AD4 (automatic)\n\nVEHICLE IDENTIFICATION (Example: BA0E):\nB : Body type (example 5 door hatchback)\nA : Project code (example 64)\n0E : Engine suffix (example E7J 764)",
+      "visual_description": "Structured specification table pairing Mégane vehicle chassis types (BA0E, BA0F, BA0L, BA0G, BA0A, BA0U) with engine codes (E7J 1.4, K7M 1.6, F3R 2.0, F8Q 1.9D), displacements, clutch assemblies, and JB1/JB3 manual or AD4 automatic gearboxes.",
+      "component_codes": "E7J, K7M, F3R, F8Q, JB1, JB3, AD4, BA0E, BA0F, BA0L, BA0G, BA0A, BA0U, 180 DST 3050, 180 CP 3300, 200 HR 4000, 215 HRN 4000, 200 HRV 4600, 200 HRV 3100",
+      "keywords": "engine specifications, clutch type, gearbox type, E7J, K7M, F3R, F8Q, JB1, JB3, AD4, مواصفات المحرك, الدبرياج, الفتيس, كود الموتور",
+      "has_wiring_diagram": false,
+      "has_illustration": false
+    },
+    {
+      "page_number": 5,
+      "chapter_or_system": "0 General / Specifications",
+      "section_title": "01 SPECIFICATIONS — Vehicle Identification Plate Locations (01-2)",
+      "transcribed_text": "LOCATION OF THE VEHICLE IDENTIFICATION PLATE\nTwo possible locations on the vehicle:\n- in the engine compartment (A),\n- near to the emergency spare wheel (B) with a duplicate label of the oval plate on the lower section of the passenger door (C).",
+      "visual_description": "Three technical line illustrations showing exact vehicle identification plate positions: Diagram 98485-1R (A) inside engine bay on right front suspension turret/wing edge; Diagram 98517R (B) inside boot spare wheel well; Diagram 98516R (C) duplicate oval plate sticker on lower B-pillar/passenger door jamb.",
+      "component_codes": "98485-1R, 98517R, 98516R",
+      "keywords": "vehicle identification plate, oval plate, VIN location, engine bay, spare wheel, passenger door, لوحة التعريف, رقم الشاسيه, اللوحة البيضاوية",
+      "has_wiring_diagram": false,
+      "has_illustration": true
+    },
+    {
+      "page_number": 6,
+      "chapter_or_system": "0 General / Specifications",
+      "section_title": "01 SPECIFICATIONS — Vehicle Identification Plate Diagram (01-3)",
+      "transcribed_text": "REGIE NATIONALE DES USINES RENAULT S.A.\nCallout diagram of rectangular manufacturer plate (left: A, B, 1, 2, 3, 4, 5, 6) and oval plate (right: 7, 8, 9, 10, 11, 12, 13, 14), plus vertical label duplicate below showing fields 1, 2, 8, 7, 14, 13 on left and 9, 10, 11, 12 on right.",
+      "visual_description": "Detailed labeled diagram of Renault manufacturer & oval identification plate: left half lists manufacturer name (A), EEC approval e000-00/00000-0000-00 (B), VF0000000 type mines (1), chassis number (2), max weights (3, 4, 5 front axle 1-0000 kg, 6 rear axle 2-0000 kg); right oval lists vehicle type (8), technical equipment code (9), options (10), equipment level (11), paint code (12), factory + fabrication number (13), trim code (14), gearbox/options figure (7). Duplicate sticker layout shown below.",
+      "component_codes": "VF1, Oval Plate",
+      "keywords": "oval plate diagram, paint code, trim code, VIN, chassis number, كود البوية, رقم الشاسيه, اللوحة البيضاوية",
+      "has_wiring_diagram": false,
+      "has_illustration": true
+    },
+    {
+      "page_number": 7,
+      "chapter_or_system": "0 General / Specifications",
+      "section_title": "01 SPECIFICATIONS — Vehicle Identification Plate Legend (01-4)",
+      "transcribed_text": "Vehicle identification plate legend:\nAt A: name of the manufacturer\nAt B: E.E.C. approval number\nAt 1: type mines preceded by world manufacturers identification code (VF1 corresponds to RENAULT FRANCE)\nAt 2: chassis number\nAt 3: maximum permissible weight\nAt 4: maximum permitted total train weight\nAt 5: maximum permitted weight on the front axle\nAt 6: maximum permitted weight on the rear axle\nAt 7: first figure indicates gearbox or factory options; second figure indicates equipment level\nAt 8: vehicle type\nAt 9: technical equipment code (three letters — must be documented for ordering spare parts, warranty claim, etc.)\nAt 10: additional factory optional equipment\nAt 11: equipment level\nAt 12: paint code\nAt 13: letter describing factory of manufacture followed by fabrication number\nAt 14: trim code\nNOTE: Depending on country of export, certain details might not be given.",
+      "visual_description": "Text legend decoding every numbered callout (A, B, 1 through 14) from the Renault identification oval plate diagram on page 6 (01-3).",
+      "component_codes": "VF1",
+      "keywords": "paint code, trim code, equipment code, VIN decoding, axle weights, فك شفرة الشاسيه, كود الدهان, كود الفرش",
+      "has_wiring_diagram": false,
+      "has_illustration": false
+    },
+    {
+      "page_number": 8,
+      "chapter_or_system": "0 General / Lifting",
+      "section_title": "02 LIFTING — Trolley Jack & Axle Stands (02-1)",
+      "transcribed_text": "LIFTING — Trolley jack - Axle stands\nSPECIAL TOOLING REQUIRED:\n- Cha. 280-02: Adaptable cross piece for trolley jack\n- Cha. 408-01 or Cha. 408-02: Adaptable socket for trolley jack\nSAFETY:\n- If a trolley jack is used, appropriate axle stands must always be used.\n- It is FORBIDDEN to lift the vehicle by supporting its weight under the front suspension arm or under the V shaped part of the rear axle.\n- To lift the front or rear, support the vehicle's weight under the vehicle's jacking points.\nTROLLEY JACK USED FROM THE SIDE: Use cross piece Cha. 280-02. Take weight under the sill, level with the front door. Position the flange correctly in the groove of the cross piece.\nAXLE STANDS: Position either under the reinforcements designed for lifting the vehicle using the vehicle's jack, or under the points located behind the reinforcements. Axle stands are positioned at the rear when the vehicle is lifted from the side.",
+      "visual_description": "Two illustrations: (left, 98699R) front-right side view showing trolley jack with cross piece Cha. 280-02 positioned under the sill flange level with the front door; (right, 98336G / 85679-1G7) top-down vehicle silhouette with arrows pointing from trolley jack to the rear sill axle-stand support points.",
+      "component_codes": "Cha. 280-02, Cha. 408-01, Cha. 408-02, 98699R, 98336G",
+      "keywords": "lifting, trolley jack, axle stands, jacking points, sill, رفع السيارة, كوريك, حوامل, نقاط الرفع",
+      "has_wiring_diagram": false,
+      "has_illustration": true
+    },
+    {
+      "page_number": 9,
+      "chapter_or_system": "0 General / Lifting",
+      "section_title": "02 LIFTING — Vehicle Lifts (2-Post & 4-Post) (02-2)",
+      "transcribed_text": "LIFTING — Vehicle lifts\nSAFETY INSTRUCTIONS:\n1 - WHEN REMOVING COMPONENTS: In general, never use a 2 post lift if a four post lift can be used. If not possible, position lifting pads under the body sill, level with the vehicle's jacking points. Pads must be clipped into the holes in the body sill.\n2 - SPECIAL CASE - REMOVING AND REFITTING THE ENGINE AND TRANSMISSION ASSEMBLY: Body must be firmly attached to the arms of the two post lift using special pads:\n- FOG Reference FOG 449 8111 - 449 8411\n- or CHEMICO Reference 39 2550 0001\n- or SCHENCH Reference 776 684",
+      "visual_description": "Two close-up underside illustrations: FRONT (98703S) and REAR (98704S) showing 2-post lift arm pads clipped into the body sill jacking point holes adjacent to the front and rear wheel arches.",
+      "component_codes": "FOG 449 8111, FOG 449 8411, CHEMICO 39 2550 0001, SCHENCH 776 684, 98703S, 98704S",
+      "keywords": "2 post lift, 4 post lift, lifting pads, engine removal safety, رافعة سيارات, كوريك عمودين, نقاط الرفع",
+      "has_wiring_diagram": false,
+      "has_illustration": true
+    },
+    {
+      "page_number": 10,
+      "chapter_or_system": "0 General / Towing",
+      "section_title": "03 TOWING — All Types (03-1)",
+      "transcribed_text": "TOWING — All types\nOBSERVE THE LEGAL TOWING REQUIREMENTS OF THE COUNTRY YOU ARE IN.\nNEVER USE THE DRIVESHAFTS FOR TOWING THE VEHICLE.\nThe towing points may only be used for towing the vehicle on the road. They should never be used for removing the vehicle from a ditch or for any other similar breakdown operation or to lift the vehicle, either directly or indirectly.",
+      "visual_description": "Two illustrations showing towing eye locations: FRONT (98705S) front-right lower bumper grille opening with towing ring next to fog lamp recess; REAR (98702S) rear-right underside towing loop mounted to chassis rail inboard of the right rear wheel.",
+      "component_codes": "98705S, 98702S",
+      "keywords": "towing, towing eye, front bumper, rear towing hook, driveshafts warning, قطر السيارة, ونش, خطاف السحب",
+      "has_wiring_diagram": false,
+      "has_illustration": true
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_38_p0575_0586",
+  "chapter_or_system": "Brakes / ABS",
+  "notes": "Visual agent ingestion: Brakes & ABS (Electronically Controlled Hydraulic Systems) (p.575-586)",
+  "pages": [
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "150, 151, 152, 153, 160, 225, 247, 645, 721, 777, R36, R237, R254, R255",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, operational wiring diagram key, component legend, wheel sensor, stop switch, diagnostic socket, ABS warning light, interconnection unit, hydraulic unit, fuse, R36, R237, R254, R255, schéma électrique, légende, capteur de roue, calculateur ABS, ضفيرة فرامل، حساسات ABS، وحدة ABS، كتاوت، فيوز، لمبة أعطال، فيشة كشف أعطال",
+      "page_number": 575,
+      "section_title": "OPERATIONAL WIRING DIAGRAM KEY",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nOPERATIONAL WIRING DIAGRAM KEY\n\nComponent:\n150  Rear right wheel sensor\n151  Rear left wheel sensor\n152  Front right wheel sensor\n153  Front left wheel sensor\n160  Stop switch\n225  Diagnostic socket\n247  ABS fault warning light\n645  Interconnection unit in passenger compartment\n721  ABS hydraulic unit computer assembly\n777  Fuse\nR36  ABS/Dashboard\nR237 ABS engine compartment/ABS under body\n\nRight hand drive vehicles\nR254 Dashboard/Scuttle panel\nR255 ABS/Scuttle panel\n\nNOTE: never disconnect the computer when the circuit is supplied.\nEarths and resistances are to be checked with the battery disconnected.",
+      "visual_description": "Text-only operational wiring diagram component key and harness connector legend for the Teves ABS system (Chapter 38). Lists component codes 150 through 777, harness connectors R36 and R237, right-hand-drive harness connectors R254 and R255, and a caution note on disconnecting the ABS computer and checking earths/resistances with the battery disconnected."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "DI3859, 721, 25 track connector",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "Teves ABS, 25 track connector, ECU pinout, computer connector, K diagnostic line, L diagnostic line, front right sensor, front left sensor, rear right sensor, rear left sensor, stop lights switch, ABS warning light, DI3859, affectation des voies, calculateur ABS, connecteur 25 voies, فيشة كمبيوتر ABS، أطراف فيشة 25 طرف، كشف أعطال، حساس سرعة، أرضي، كهرباء",
+      "page_number": 576,
+      "section_title": "Allocation of pins on the computer 25 track connector",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nAllocation of pins on the computer 25 track connector\n\n25 track connector\nTrack N° | Allocation\n1 | Front right sensor\n2 | Not connected\n3 | Front left sensor\n4 | Not connected\n5 | Rear right sensor\n6 | K diagnostic line\n7 | Not connected\n8 | + Battery\n9 | + Battery\n10 | Stop lights switch\n11 | Not connected\n12 | Not connected\n13 | Rear right sensor\n14 | Rear left sensor\n15 | Not connected\n16 | ABS fault warning light\n17 | Front right sensor\n18 | Front left sensor\n19 | Not connected\n20 | L diagnostic line\n21 | Rear left sensor\n22 | Computer + after ignition\n23 | + stop, ABS warning light, computer\n24 | Earth\n25 | Earth",
+      "visual_description": "Technical diagram DI3859 showing the pin layout of the Teves ABS computer 25-track connector (3 staggered rows: top row pins 17–25 with larger terminals at 24 and 25; middle row pins 10–16; bottom row pins 1–9 with larger terminals at 8 and 9; locking handle on the right). Below the diagram is a two-column pinout table mapping Track No. 1 through 25 to their signal allocations (wheel sensors, K and L diagnostic lines, + Battery, stop lights switch, ABS fault warning light, ignition feed, and earths)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "98988R, 98989R, T30",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, front wheel sensor, removal, refitting, tightening torque, wheel nut, 9 daN.m, 0.8 daN.m, T30 star-shaped head, sub-frame front mounting, 98988R, 98989R, capteur de roue avant, dépose, couple de serrage, حساس سرعة أمامي، فرامل، عزم ربط، فك وتركيب، دونجل، كاوتش، تيل، مقصات",
+      "page_number": 577,
+      "section_title": "REMOVING - REFITTING THE MAIN COMPONENTS / 1 - FRONT WHEEL SENSOR",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nREMOVING - REFITTING THE MAIN COMPONENTS\n1 - FRONT WHEEL SENSOR\n\nTIGHTENING TORQUES (in daN.m)\nWheel nut: 9\nSensor mounting bolt: 0.8 ± 0.2\n\nREMOVING\nRemove:\n- the wheel,\n- the sensor mounting bolt (star-shaped head T30).\nUnclip the wire from the brackets.\nDisconnect the connector located next to the engine sub-frame front mounting.\nRemove the sensor.",
+      "visual_description": "Two line-art technical illustrations for front wheel ABS sensor removal. Diagram 98988R shows the front hub assembly, ventilated brake disc, caliper, CV boot, lower control arm, and strut with an arrow pointing to the front wheel sensor and its T30 mounting bolt on the steering knuckle, plus the sensor wire clipped along the strut. Diagram 98989R shows the inner wheel arch, strut, driveshaft CV boots, and lower frame with an arrow pointing to the inline front sensor connector located next to the engine sub-frame front mounting."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "98987R, 98986R, 77 01 422 308",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, rear wheel sensor, wheel target, tightening torque, 9 daN.m, 0.8 daN.m, 10 mm hexagonal head, multipurpose grease 77 01 422 308, air gap, shims, 98987R, 98986R, capteur de roue arrière, cible de roue, graisse multifonctions, حساس سرعة خلفي، فرامل، عزم ربط، شحم، خلوص الحساس، فيشة حساس خلفي، ترس ABS",
+      "page_number": 578,
+      "section_title": "2 - REAR WHEEL SENSOR / REFITTING SENSORS (front or rear) / 3 - FRONT AND REAR WHEEL TARGET",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\n2 - REAR WHEEL SENSOR\n\nTIGHTENING TORQUES (in daN.m)\nWheel nut: 9\nSensor mounting bolt: 0.8 ± 0.2\n\nREMOVING\nRemove:\n- the wheel,\n- the sensor mounting bolt (10 mm hexagonal head).\nUnclip the wire from the brackets.\nDisconnect the sensor from its connector located under the vehicle, next to the bearings of the rear axle arm.\n\nREFITTING SENSORS (front or rear)\nPosition the sensor which has previously been coated with Multipurpose grease Part Number : 77 01 422 308, then clip the wire into the brackets and reconnect it.\nCheck the recommended air gap over 1 target rotation with a set of shims (not adjustable).\nNOTE: to avoid the risk of faults, ensure that the connector is properly connected.\nThe sensor must be fitted by hand. Do not hit it when positioning it.\nDo not use the wire for pulling or pushing it.\n\n3 - FRONT AND REAR WHEEL TARGET\nThe front and rear wheel targets are not removable.",
+      "visual_description": "Two line-art illustrations for rear wheel ABS sensor removal. Diagram 98987R shows the rear brake backing plate/drum assembly and lower shock absorber mount with an arrow pointing to the rear ABS sensor and its 10 mm hex mounting bolt. Diagram 98986R shows the underbody rear torsion-beam axle arm, shock absorber, and coil spring area with an arrow pointing upward to the rear ABS sensor connector mounted next to the rear axle arm bearings."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "98710R1, 98985R, M10 x 100, M12 x 100",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, hydraulic and electrical regulation unit, removal, tightening torque, hose connections, M10 x 100, M12 x 100, 1.2 daN.m, 1.5 daN.m, pedal press, plastic cover, 25 track connector, orange bracket, 98710R1, 98985R, groupe hydraulique ABS, dépose, couple de serrage, وحدة ABS، مضخة ABS، بلوف، فيشة 25 طرف، عزم ربط، مواسير فرامل، دواسة فرامل",
+      "page_number": 579,
+      "section_title": "4 - HYDRAULIC AND ELECTRICAL REGULATION UNIT",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\n4 - HYDRAULIC AND ELECTRICAL REGULATION UNIT\n\nTIGHTENING TORQUES (in daN.m)\nHose connections:\nM10 × 100   1.2\nM12 × 100   1.5\n\nREMOVAL\nPosition a pedal press (limits the flow).\nDisconnect the battery.\nRemove the plastic cover (1).\nDisconnect the 25 track connector (2) after having unclipped it by pulling it towards the front of the vehicle (orange bracket).",
+      "visual_description": "Two line-art illustrations for removing the ABS hydraulic and electrical regulation unit. Diagram 98710R1 shows the front wheel well with the strut, brake disc/caliper, and inner arch cover labeled callout (1) for the plastic cover. Diagram 98985R shows the ABS hydraulic/electrical unit mounted near the suspension strut tower with callout (2) and an arrow pointing to the 25-track wiring connector and its orange locking slide bracket."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "DI3856",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, hydraulic unit, pipe connections, inlet pipe, outlet pipe, primary circuit, secondary circuit, color coding, yellow, red, blue, green, blanking plugs, DI3856, groupe hydraulique, tuyaux de frein, maître-cylindre, وحدة ABS، مواسير فرامل، ماستر عمومي، دائرة فرامل، طبات، وصلات، ألوان مواسير",
+      "page_number": 580,
+      "section_title": "4 - HYDRAULIC AND ELECTRICAL REGULATION UNIT (continued)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nRemove the 6 pipe connections, using a pipe wrench.\nDisconnect the supply pipes on the ABS unit as follows.\n\nA  Inlet pipe from the master cylinder (primary circuit).\nB  Inlet pipe from the master cylinder (secondary circuit).\nC  Outlet pipe from the regulation unit going to the front left hand wheel (yellow).\nD  Outlet pipe from the regulation unit going to the rear right hand wheel (red).\nE  Outlet pipe from the regulation unit going to the rear left hand wheel (blue).\nF  Outlet pipe from the regulation unit going to the front right hand wheel (green).\n\nFit the blanking plugs onto the unions (limits the flow of brake fluid).",
+      "visual_description": "Isometric technical drawing DI3856 of the Teves ABS hydraulic and electrical regulation unit showing the electric pump motor cylinder at top right, the aluminum valve/port block, and the lower electronic control unit housing. Six hydraulic port arrows are labeled: A and B pointing into the top inlet ports from the master cylinder (primary and secondary circuits), and C, D, E, F pointing out of the four side-mounted wheel circuit outlet ports (front left yellow, rear right red, rear left blue, front right green)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "98985-1R, 98984R, 98983R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, hydraulic and electrical regulation unit, mounting bolts, removal, 98985-1R, 98984R, 98983R, groupe hydraulique ABS, vis de fixation, dépose, مسامير تثبيت وحدة ABS، فك مضخة ABS، حوض الموتور، فرامل",
+      "page_number": 581,
+      "section_title": "4 - HYDRAULIC AND ELECTRICAL REGULATION UNIT (continued)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nRemove the 3 mounting bolts from the hydraulic and electrical regulation unit\nRemove the hydraulic and electrical regulation unit.",
+      "visual_description": "Three line-art illustrations showing the locations of the 3 mounting bolts securing the ABS hydraulic and electrical regulation unit. Diagram 98985-1R shows the wheel-arch/strut-tower side with an arrow pointing to the upper bracket mounting bolt/nut. Diagram 98984R shows the engine-bay/accessory-drive side view with an arrow pointing to a mounting bolt passing through the chassis bracket. Diagram 98983R shows an overhead view of the ABS unit, hydraulic brake lines, and corrugated wiring conduit with an arrow pointing to the third mounting bolt."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "DI3856, XR25, G13*",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, refitting, hydraulic unit, pipe positions, bleeding, XR25 test kit, G function, G13*, road test, DI3856, repose, purge, valise XR25, تركيب وحدة ABS، مواسير فرامل، أخذ هواء، جهاز كشف أعطال XR25، اختبار طريق",
+      "page_number": 582,
+      "section_title": "REFITTING",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nREFITTING\nRefitting is the reverse of removal.\nPosition the hydraulic and electric regulation unit complying with the position of the pipes.\n\nA  Inlet pipe from the master cylinder (primary circuit).\nB  Inlet pipe from the master cylinder (secondary circuit).\nC  Outlet pipe from the regulation unit going to the front left hand wheel (yellow).\nD  Outlet pipe from the regulation unit going to the rear right hand wheel (red).\nE  Outlet pipe from the regulation unit going to the rear left hand wheel (blue).\nF  Outlet pipe from the regulation unit going to the front right hand wheel (green).\n\nBleed complying with the order of operations (see following pages).\nCheck the system using the G function on the XR25 test kit.\nAfter a road test (with ABS regulation), check the ABS function with the XR25 test kit.\nValidate the end of the test: G13*.",
+      "visual_description": "Refitting procedure page featuring isometric diagram DI3856 of the Teves ABS hydraulic and electrical regulation unit with port identification arrows A and B (inlets from master cylinder primary and secondary circuits) and C, D, E, F (outlets to front left yellow, rear right red, rear left blue, front right green wheels), accompanied by XR25 diagnostic test instructions (G function and validation code G13*)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, bleeding, brake caliper, compensator, rear caliper, bleed screw, high pressure bleed, brake fluid, purge des freins, étrier, compensateur, أخذ هواء الفرامل، تنفيس فرامل، كاليبر، منظم فرامل خلفي، زيت فرامل، دواسة فرامل",
+      "page_number": 583,
+      "section_title": "BLEEDING",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nBLEEDING\n\nATTENTION\nThe order of the operations for bleeding the \"ABS\" hydraulic circuit must be complied with.\n\n1) BLEEDING AFTER REPLACING A BRAKE CALIPER\nConventional bleeding after replacing a caliper:\n- fill the brake fluid reservoir,\n- secure the compensator (only for a rear caliper),\n- connect the end of the bleed screw to a collecting bottle,\n- open the bleed screw of the caliper, press the pedal down, close the bleed screw and then release the pedal. Wait for 3 seconds,\n- repeat the operation at least 10 times until the fluid appears clear and free from bubbles,\n- perform 2 bleed operations subjecting the circuit to high pressure (3 successive \"pumpings\" of the pedal), open the bleed screw until the pedal reaches the floor and then close the bleed screw,\n- remove the compensator support (if necessary),\n- fill the container to the maximum limit.\n\n2) BLEEDING AFTER REPLACING A COMPENSATOR\nSecure the compensator.\nPerform a conventional bleeding operation (see point 1) on the 2 rear brakes.",
+      "visual_description": "Text-only procedural page detailing ABS hydraulic circuit bleeding instructions: an ATTENTION warning box stressing strict adherence to bleeding order, section 1 for bleeding after replacing a brake caliper (including compensator securing for rear calipers, 3-second wait intervals, 10+ repetitions, and 2 high-pressure 3-pump bleed cycles), and section 2 for bleeding after replacing a load-sensing compensator."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, bleeding, master cylinder, primary circuit, secondary circuit, brake servo, bleed order, front left, rear right, front right, left rear, 30 mm pedal travel, purge maître-cylindre, أخذ هواء ماستر عمومي، تنفيس فرامل، ترتيب العجل، دائرة أولى وثانية، سيرفو فرامل",
+      "page_number": 584,
+      "section_title": "3) BLEEDING AFTER REPLACING A MASTER CYLINDER",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\n3) BLEEDING AFTER REPLACING A MASTER CYLINDER\nFitting the container.\nBlock the master cylinder outlets with the bleed screws.\nFill the container with the brake fluid specified by the RENAULT Technical Department.\nOpen the bleed screw of the primary circuit (circuit next to the brake servo) of the master cylinder and press the brake pedal and keep it in this position.\nClose the bleed screw and release the brake pedal slowly.\nWait for 3 seconds every time the brake pedal is released to allow the master cylinder to fill.\nRepeat this operation at least 5 or 6 times.\nBleed the secondary circuit in the same way.\nBefore fitting the pipes, press the brake pedal down (minimum 30 mm) so that no brake fluid from the reservoir is supplied to the master cylinder and can leave the master cylinder.\nRefit the brake pipes to the master cylinder.\nBleed the pipes before connecting the ABS unit.\nThen bleed the complete brake circuit in the conventional way (see point 1) in the following order:\n1) front left brake,\n2) rear right brake,\n3) front right brake,\n4) left rear brake.\n(Check the level of the brake fluid between each bleed operation and when securing the compensator).",
+      "visual_description": "Text-only procedural page detailing section 3 for bleeding the brake system after replacing a master cylinder, including bleeding primary and secondary master cylinder circuits 5–6 times with 3-second waits, holding the pedal down a minimum of 30 mm before refitting pipes, bleeding pipes before connecting the ABS unit, and the complete four-wheel bleeding sequence (front left, rear right, front right, left rear)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "25 track connector",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, bleeding, hydraulic and electric unit, delivery pump, bleed order, computer, ECU removal, refitting, 25 track connector, pump-motor assembly, calculateur ABS, purge groupe hydraulique, أخذ هواء وحدة ABS، طلمبة ABS، كمبيوتر ABS، فك وتركيب، ترتيب تنفيس الفرامل",
+      "page_number": 585,
+      "section_title": "4) BLEEDING AFTER REPLACING THE HYDRAULIC AND ELECTRIC UNIT OF THE TEVES ABS SYSTEM / 5) COMPUTER",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\n4) BLEEDING AFTER REPLACING THE HYDRAULIC AND ELECTRIC UNIT OF THE TEVES ABS SYSTEM\nWhen replacing the hydraulic unit, keep the brake pedal pressed down using a pedal press so that no fluid is released.\nPlug the master cylinder/hydraulic unit connecting pipes so that they retain their fluid (otherwise, fill them before fitting).\nFit the hydraulic unit and connect the pipes.\nThen bleed the complete brake system in the conventional way (see point 1) in the following order:\n1) front left brake,\n2) rear right brake,\n3) front right brake,\n4) rear left brake.\nUnder no circumstances should the ABS system be operated with a unit which has not been bled. If the delivery pump draws in air and it is then very difficult, even impossible, to bleed it.\nTherefore, the replacement hydraulic unit is supplied filled with brake fluid.\n\n5) COMPUTER\nREMOVAL\nDisconnect the battery.\nRemove the plastic protector.\nSlacken the three mounting bolts on the bracket of the hydraulic and electric unit.\nDisconnect the 25 track connector.\nRemove the three mounting bolts on the bracket of the hydraulic and electric unit.\nRemove the bracket (lift it to release the upper bracket and lower it).\nDisconnect the connector from the pump-motor assembly.\nRemove the two mounting bolts from the computer and remove it.\n\nREFITTING\nRefitting is the reverse of removal.",
+      "visual_description": "Text-only procedural page covering section 4 (bleeding after replacing the Teves ABS hydraulic and electric unit, including keeping the pedal pressed, plugging lines, the four-wheel bleed order, and warning against running an unbled delivery pump) and section 5 (removal and refitting steps for the ABS computer/ECU separate from the hydraulic block)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "DI3860, 98989R, 98986R, 77 01 408 464",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, additional checks, air gap, target, front sensor, rear sensor, 1 mm ± 0.6, sensor resistance, 1000 ohm, wheel sensor connectors, ELECTRONEX 77 01 408 464, DI3860, 98989R, 98986R, entrefer, résistance capteur, خلوص حساس ABS، مقاومة الحساس، 1000 أوم، تنظيف فيشة الحساس، منظف إلكترونيات، ترس ABS",
+      "page_number": 586,
+      "section_title": "ADDITIONAL CHECKS",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nADDITIONAL CHECKS\n\n1 - AIR GAP BETWEEN TARGET/SENSORS\nPosition the target so that the top of a tooth is parallel with the sensor.\n\nFront sensor\nX = 1 mm ± 0.6\n\nRear sensor\nTangential sensors which cannot be adjusted.\nThe air gap cannot be checked.\n\n2 - SENSOR RESISTANCE\nSensor resistance:\nfront : 1000 Ω\nrear  : 1000 Ω\n\n3 - CHECKING THE WHEEL SENSOR CONNECTORS\nIf the ABS warning light illuminates intermittently, firstly check the wheel sensor connectors and clean them with ELECTRONEX Part Number : 77 01 408 464.\n\nFront sensor connector\nRear sensor connector",
+      "visual_description": "Diagnostic specification page with three diagrams. Diagram DI3860 is a sectional engineering drawing of the front hub carrier, wheel bearing, stub axle/hub flange, toothed ABS target ring, and front wheel speed sensor, indicating the radial air gap dimension X (1 mm ± 0.6) between the top of a target tooth and the sensor face. Diagram 98989R shows the front sensor inline connector near the sub-frame front mounting with a pointing arrow. Diagram 98986R shows the rear sensor connector located under the vehicle near the rear axle arm bearings with a pointing arrow."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_33_35_p0452_0463",
+  "chapter_or_system": "Suspension / Axles",
+  "notes": "Visual agent ingestion: Rear Axle (Torsion Bars), Wheels & Tyres (p.452-463)",
+  "pages": [
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, 98760R, 92214R, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, rear axle assembly, bearing mounting nut, wheel bolt, shock absorber base bolt, handbrake cable, compensator control rod, torque, essieu arrière, train arrière, couple de serrage, محور خلفي, دونجل خلفي, عزم ربط, مساعد خلفي, فرامل يد",
+      "page_number": 452,
+      "section_title": "33 REAR AXLE - Rear axle assembly",
+      "transcribed_text": "REAR AXLE\nRear axle assembly (33)\n\nTIGHTENING TORQUES (in daN.m):\n- Bearing mounting nut: 10\n- Wheel bolt: 9\n- Shock absorber base bolt: 13.5\n\nREMOVAL\nVehicle on a two post lift, remove:\n- the two lower shock absorber mountings,\n- the brake pipes,\n- the secondary handbrake cables, disconnecting them from the central unit under the vehicle,\n- the compensator control rod.\n\nSupport the rear axle assembly and remove:\n- the four bearing mounting nuts (A),\n- the rear axle assembly.\n\nNOTE : if one of the rear axle assembly bearing mounting bolts has been damaged, it can be replaced by removing the interior trim from the rear doors or the rear quarter panel to gain access to the bolt mounting plate.\n\nREFITTING\nRefitting is the reverse of removal.\nObserve the correct tightening torques.\nBleed the braking circuit.\nAdjust the handbrake control (see section 37).",
+      "visual_description": "Two technical illustrations:\n1. Diagram 98760R (bottom left): Underbody view of the rear axle mounting area showing the axle beam, lower shock absorber mount, brake drum backing plate, and two arrows labeled A pointing to the rear axle bearing mounting nuts/studs under the mounting bracket.\n2. Diagram 92214R (top right): Interior view behind the rear door/quarter panel trim showing the floor/sill panel edge and an arrow pointing up to the bolt mounting plate secured by nuts/studs."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, Emb. 880, Rou. 943, 98761R, 98991, 98990G, E",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake drum, hub nut, wheel bolt, Emb. 880, Rou. 943, inertia extraction tool, hub cover plug extractor, regrinding, handbrake lever, tambour de frein, écrou de moyeu, طنبورة فرامل خلفية, صامولة صرة, زرجينة, فرامل يد",
+      "page_number": 453,
+      "section_title": "33 REAR AXLE - Brake drum",
+      "transcribed_text": "REAR AXLE\nBrake drum (33)\n\nThe two brake drums must be of the same diameter, if one is reground, the other must also be reground. A maximum regrinding dimension of 1 mm on the diameter is permitted.\n\nSPECIAL TOOLING REQUIRED:\n- Emb. 880: Inertia extraction tool\n- Rou. 943: Hub cover plug extractor\n\nTIGHTENING TORQUES (in daN.m):\n- Wheel bolt: 9\n- Hub nut: 17.5\n\nREMOVAL\nRemove the hub cover plug: use tools Rou. 943 + Emb. 880.\nSlacken the handbrake, slacken the secondary handbrake cables to allow the lever to move back.\nInsert a screwdriver through one of the wheel mounting holes on the drum and push the handbrake lever to release the lug from the brake shoe (E).\nAssist the lever in slackening off by pushing it to the rear.\nRemove:\n- the nut and the stub axle washer,\n- the drum.",
+      "visual_description": "Three technical illustrations:\n1. Diagram 98761R (left): Shows the inertia extraction tool Emb. 880 coupled to the hub cover plug extractor Rou. 943 gripping and pulling the central hub dust cap/cover plug off the rear brake drum, with the rear shock absorber visible behind.\n2. Diagram 98991 (top right): Detached rear brake shoe showing the handbrake lever mechanism and an arrow pointing to the brake shoe lug/hole labeled E.\n3. Diagram 98990G (bottom right): Rear wheel hub/drum assembly mounted on the axle stub with a screwdriver inserted through a wheel bolt hole in the drum to push the internal handbrake lever (linked by a pointer line to E in 98991)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake drum, refitting, brake cleaner, brake linings, handbrake adjustment, section 37, tambour de frein, repose, تنظيف فرامل, تركيب طنبورة, رجلاش فرامل يد",
+      "page_number": 454,
+      "section_title": "33 REAR AXLE - Brake drum",
+      "transcribed_text": "REAR AXLE\nBrake drum (33)\n\nREFITTING\nRemove all dust from the drum and the linings using brake cleaner.\n\nFit:\n- the drum,\n- the washer and the nut, tighten to the correct torque,\n- the cover plug.\n\nAdjust:\n- the brake linings by repeatedly pressing the brake pedal,\n- the handbrake (see section 37 \"Controls\").",
+      "visual_description": "Text-only continuation page for brake drum refitting and adjustment; no illustrations or diagrams present."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, 98763R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake cylinder, wheel cylinder, bleed screw, pipe bolt, brake shoes, torque, bleed, cut-off pressure, cylindre de roue, purgeur, علبة فرامل خلفية, مسمار هواء, تنسيم فرامل, عزم ربط",
+      "page_number": 455,
+      "section_title": "33 REAR AXLE - Brake cylinder",
+      "transcribed_text": "REAR AXLE\nBrake cylinder (33)\n\nTIGHTENING TORQUES (in daN.m):\n- Wheel bolts: 9\n- Hub nut: 17.5\n- Bleed screw: 0.6\n- Pipe bolt: 1.3\n\nREMOVAL\nRemove:\n- the drum (see corresponding paragraph),\n- the upper return spring (see paragraph \"Brake linings\").\nSeparate the brake shoes.\nUnscrew:\n- the rigid pipe union on the brake cylinder using a pipe wrench,\n- the two mounting bolts securing the cylinder on the backing plate and remove it.\nCheck the condition of the brake shoes; particularly if they show traces of oil, renew them.\n\nREFITTING\nRemove all dust from the drum and the linings using brake cleaner.\nRefitting is the reverse of removal.\nBleed the braking circuit.\nAdjust the linings by repeatedly pressing the brake pedal.\nCheck the cut-off pressure (see section 37 \"Controls\").",
+      "visual_description": "One illustration 98763R (bottom left) showing the rear/inboard side of the brake backing plate next to the rear shock absorber lower mounting. Three arrows point to the rigid brake pipe union, the wheel cylinder bleed screw, and the two mounting bolts securing the brake wheel cylinder to the backing plate."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, BENDIX 203X38, RAI, Emb. 880, Rou. 943, 98992R, 98993R, A, B, C, P, F, 1, 2, 3, 4",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake linings, brake shoes, drum brake, BENDIX 203x38, RAI, incremental automatic wear compensation, return spring, Emb. 880, Rou. 943, garnitures de frein, تيل فرامل خلفي, تيل طنبورة, بندكس, سوستة تيل, رجلاش اوتوماتيك",
+      "page_number": 456,
+      "section_title": "33 REAR AXLE - Brake linings (drum) [BENDIX 203X38]",
+      "transcribed_text": "REAR AXLE\nBrake linings (drum) (33)\nBENDIX 203X38\n\nSPECIAL TOOLING REQUIRED:\n- Emb. 880: Inertia extraction tool\n- Rou. 943: Hub cover plug extractor\n\nTIGHTENING TORQUES (in daN.m):\n- Wheel bolts: 9\n- Hub nuts: 17.5\n\nComposition of the BENDIX 203 x 38 RAI (Incremental automatic wear compensation) brake.\nA: Primary shoe\nB: Secondary shoe\nC: Fixed point\nP: Brake shoe base\nF: Incremental automatic wear compensation (RAI)\n1: Upper return spring\n2: Lower return spring (at base)\n3: Lateral support\n4: Handbrake lever return spring\n\nREMOVAL\nBoth sets of brake shoes should be replaced on the same axle - never fit brake linings of different makes and qualities.\nRemove:\n- the brake drum (see corresponding paragraph),\n- the lower spring (2) using brake shoe pliers.\nFit a clamp to the brake cylinder pistons.",
+      "visual_description": "Two technical illustrations:\n1. Diagram 98992R (bottom left): Front view of the assembled Bendix 203x38 rear drum brake on the backing plate with callouts: A (primary shoe on right), B (secondary shoe on left), C (fixed bottom anchor point), P (brake shoe base), F (RAI automatic wear compensation adjuster mechanism), 1 (upper return spring), 2 (lower return spring), 3 (lateral hold-down support), and 4 (handbrake lever return spring).\n2. Diagram 98993R (bottom right): Front view of the drum brake assembly showing brake shoe pliers engaging and removing the lower return spring (2)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, BENDIX 203X38, RAI, 86560-1, 98994G, 99022S, 98995R, R, E, T, P, C",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake linings, BENDIX 203x38, RAI, lateral support spring, connecting rod, handbrake lever, brake backing plate, pin release, تيل فرامل خلفي, مسمار تثبيت تيل, سوستة تيل, رجلاش اوتوماتيك",
+      "page_number": 457,
+      "section_title": "33 REAR AXLE - Brake linings (drum) [BENDIX 203X38]",
+      "transcribed_text": "REAR AXLE\nBrake linings (drum) (33)\nBENDIX 203X38\n\nUsing adjustable pliers, remove the springs (R) supporting the brake shoes at the side while holding the connecting rod (T) in contact with the brake backing plate (E).\nPass the base of each brake shoe (P) above the fixed point (C) in turn. Squeeze the bases of the brake shoes together, to separate the other ends at the brake cylinder.\nSeparate the assembly (RAI and brake shoes) from the backing plate, then remove it after releasing the handbrake cable.\n\nOn the bench, separate the RAI and the brake shoes.\nDisarm the handbrake lever.\nUse a screwdriver to release pin (E).",
+      "visual_description": "Four technical illustrations:\n1. Diagram 86560-1 (top left inset): Cross-section detail of the brake shoe lateral hold-down mechanism showing the retaining spring (R), connecting rod/pin (T), and brake backing plate (E).\n2. Diagram 98994G (bottom left): Drum brake assembly with a piston clamp installed over the wheel cylinder pistons, showing adjustable pliers compressing and removing the lateral hold-down spring at the shoe side, with callouts P (brake shoe bases) and C (fixed anchor point).\n3. Diagram 99022S (top right): Bench view of the removed brake shoe and RAI assembly with a directional arrow indicating disarming/releasing the handbrake lever.\n4. Diagram 98995R (bottom right): Bench view showing a flat screwdriver levering/releasing pin (E) on the RAI adjuster assembly."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, BENDIX 203X38, RAI, 98996R, 98991-1R, 98997R, 98997-1R, A, G, 1, 2, 4",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake linings, BENDIX 203x38, RAI, left hand thread, right hand thread, notched nut, upper spring, handbrake lever, تيل فرامل خلفي, رجلاش اوتوماتيك, مسمار سن شمال, مسمار سن يمين, صامولة مشرشرة",
+      "page_number": 458,
+      "section_title": "33 REAR AXLE - Brake linings (drum) [BENDIX 203X38]",
+      "transcribed_text": "REAR AXLE\nBrake linings (drum) (33)\nBENDIX 203X38\n\nPivot the primary brake shoe (A), following the arrow, so that the head of the RAI bolt is released. This allows the upper spring (1) to be easily removed.\nTo remove the RAI assembly, pull in the direction of the arrow (1) then pivot as shown by arrow (2). Remove the spring (4) and the handbrake lever.\nNOTE : Use brake cleaner to remove all the dust from the components.\n\nMarking and refitting of the RAI component parts\nLeft hand bolt and notched nut:\nThe bolt has a left hand thread, the notched nut has two grooves (G).\n\nRight hand bolt and notched nut:\nThe bolt has a right hand thread and the notched nut has one groove.",
+      "visual_description": "Four technical illustrations:\n1. Diagram 98996R (top left): Bench view of brake shoes showing primary brake shoe (A) pivoted outward along the arrow to release the RAI bolt head and upper return spring (1).\n2. Diagram 98991-1R (bottom left): Bench view of secondary shoe and RAI assembly with arrows (1) pull outward and (2) pivot downward to detach the RAI unit, showing spring (4).\n3. Diagram 98997R (top right): Close-up of the left-hand RAI adjuster bolt (left-hand thread) and notched nut marked with two identification grooves (G).\n4. Diagram 98997-1R (bottom right): Close-up of the right-hand RAI adjuster bolt (right-hand thread) and notched nut with an arrow pointing to its single identification groove."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, BENDIX 203X38, RAI, 98998R, 98999S, 5, J",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake linings, BENDIX 203x38, RAI, ratchet, blade, play J, left hand RAI, right hand RAI, رجلاش اوتوماتيك, ريشة الرجلاش, خلوص, فرامل خلفية",
+      "page_number": 459,
+      "section_title": "33 REAR AXLE - Brake linings (drum) [BENDIX 203X38]",
+      "transcribed_text": "REAR AXLE\nBrake linings (drum) (33)\nBENDIX 203X38\n\nLeft hand RAI assembly\n\nRight hand RAI assembly\nThe body and the bracket are inverted, but the blade (5) should be on the top.\nIn both cases, the pin attachment point should not be held firmly between the head of the bolt and the notched nut - leave a slight amount of play (J).\n\nRefitting the RAI\nEnsure the ratchet is correctly positioned.\nRefit the bracket so that the fuller section is between the blade and the bar.",
+      "visual_description": "Two technical illustrations:\n1. Diagram 98998R (left): Perspective drawing of the assembled left-hand RAI automatic adjuster showing the top blade (5), the pin attachment bracket, and callout (J) indicating the slight axial play required between the bolt head and the notched nut.\n2. Diagram 98999S (right): Perspective drawing of the RAI bar, blade, and ratchet bracket showing correct assembly with the fuller section positioned between the blade and the bar."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, BENDIX 203X38, RAI, 99000S, 99001R, 99002R, 98996-1R, 1, 2, 3, 4, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake linings, BENDIX 203x38, RAI, refitting, handbrake lever, spring 4, upper spring 1, primary brake shoe, تجميع تيل فرامل, رجلاش اوتوماتيك, سوستة فرامل, ذراع فرامل يد",
+      "page_number": 460,
+      "section_title": "33 REAR AXLE - Brake linings (drum) [BENDIX 203X38]",
+      "transcribed_text": "REAR AXLE\nBrake linings (drum) (33)\nBENDIX 203X38\n\nNow assemble the bars with their respective nuts and bolts. Right hand bolt, pin and nut in the right hand bar, through the hole in the bracket and the same on the left hand side.\n\nRefit the RAI assembly and the brake shoes on the bench.\nLift the handbrake lever on the secondary brake shoe using a new clip, then disarm the lever.\nPosition the spring (4) in the lug on the brake shoe, ensuring it is correctly fitted; the shorter hook is fitted to the brake shoe.\nAttach the RAI assembly to the spring (4) then pull as shown by the arrows. The RAI assembly will automatically move to its operating position.\nPosition the upper spring (1) into the lugs on the two brake shoes, then pull as shown by the arrows, the slot of the bolt should be positioned in that for the primary brake shoe (A).",
+      "visual_description": "Four technical illustrations:\n1. Diagram 99000S (top left): Perspective view of the assembled RAI adjuster bar with its bracket.\n2. Diagram 99001R (bottom left): Secondary brake shoe on the bench with return spring (4) positioned in the shoe lug (shorter hook toward shoe).\n3. Diagram 99002R (top right): Attaching the RAI assembly to spring (4) on the secondary shoe with arrows (1) and (2) showing how to pull and pivot it into operating position.\n4. Diagram 98996-1R (bottom right): Bench view of both brake shoes with upper spring (1) installed and arrows (1, 2, 3) indicating how to pull and align the primary brake shoe (A) into the RAI bolt slot."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, BENDIX 203X38, 99003R, 98993-1R, 98992-1R, E, C, F, X, 2, 3",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake linings, BENDIX 203x38, refitting, adjustment, diameter 202.5 mm, 202.7 mm, notched segment, lateral supports, fixed point, ضبط تيل فرامل, قياس قطر التيل, رجلاش تيل خلفي, بندكس",
+      "page_number": 461,
+      "section_title": "33 REAR AXLE - Brake linings (drum) [BENDIX 203X38]",
+      "transcribed_text": "REAR AXLE\nBrake linings (drum) (33)\nBENDIX 203X38\n\nAttach the pin (E) and rearm the handbrake lever.\n\nREFITTING\nPosition the assembly on the vehicle.\nAttach the handbrake cable to the lever.\nSqueeze the brake shoes and position the noses on the brake cylinder pistons. Take care not to damage the covers.\nPosition the brake shoes on the fixed point (C).\nFit the lateral supports into position (3).\nRemove the clamp from the brake cylinder pistons then refit the lower spring (2).\n\nADJUSTMENT\nUsing a screwdriver, adjust the brake shoe diameter using the notched segment (F) to obtain a diameter (X) between:\n202.5 mm and 202.7 mm.\nPerform the same adjustment on the other brake backing plate.\nRefit the drums without tightening the nuts.",
+      "visual_description": "Three technical illustrations:\n1. Diagram 99003R (top left): Bench view of the brake shoe and RAI assembly showing pin (E) attached and a directional arrow indicating rearming of the handbrake lever.\n2. Diagram 98993-1R (top right): Installed brake shoe assembly on the backing plate showing lateral supports (3), fixed anchor point (C), and brake shoe pliers fitting the lower return spring (2).\n3. Diagram 98992-1R (bottom right): Front view of the adjusted brake shoe assembly showing dimension X (shoe outer diameter 202.5–202.7 mm) measured horizontally across the linings, and callout F pointing to the notched adjuster segment."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, BENDIX 203X38, RAI, 98992-1R1, L",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, brake linings, BENDIX 203x38, RAI, handbrake lever, central adjustor, hub nut torque, 17.5 daN.m, رجلاش فرامل يد, طنبورة, عزم ربط صامولة صرة, شد سلك فرامل يد",
+      "page_number": 462,
+      "section_title": "33 REAR AXLE - Brake linings (drum) [BENDIX 203X38]",
+      "transcribed_text": "REAR AXLE\nBrake linings (drum) (33)\nBENDIX 203X38\n\nAdjust the linings by repeatedly applying the brake pedal (approximately 20 times).\nEnsure the RAI is operating correctly (characteristic \"click\" from the drums).\nRemove the drums.\nEnsure:\n- the cables slide correctly,\n- the handbrake levers (L) are in the correct position against the brake shoes.\n\nProgressively tighten the cables at the central adjustor so that levers (L) start to move between the 1st and 2nd notch of the control lever travel and remain applied from the 2nd notch.\nLock the lock nut on the central adjustor.\nRefit:\n- the drums and tighten the nuts to a torque of 17.5 daN.m,\n- the cover plugs.",
+      "visual_description": "One illustration 98992-1R1 showing the rear drum brake shoe assembly mounted on the backing plate, with a circular magnified detail inset pointing to the handbrake lever (L) resting correctly against the secondary brake shoe."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "33, Emb. 880, Rou. 943, D13301, 98761R, 85907R, 1, 2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, bearing, hub nut, wheel bolts, dial gauge, axial play, 0.03 mm, Emb. 880, Rou. 943, retaining clip, 49 mm, 51 mm, roulement, بلية عجل خلفية, رولمان بلي خلفي, طنبورة, زرجينة بلية, خلوص محوري",
+      "page_number": 463,
+      "section_title": "33 REAR AXLE - Bearing",
+      "transcribed_text": "REAR AXLE\nBearing (33)\n\nSPECIAL TOOLING REQUIRED:\n- Emb. 880: Inertia extraction tool\n- Rou. 943: Hub cover plug extractor\n\nTIGHTENING TORQUES (in daN.m):\n- Hub nut: 17.5\n- Wheel bolts: 9\n\nCHECKING\nUse a dial gauge on the hub to check the axial play : 0 to 0.03 mm maximum.\n\nREMOVAL\nRemove:\n- the hub cover plug: tools Rou. 943 + Emb. 880,\n- the drum (see corresponding paragraph).\nExtract from the drum:\n- the bearing retaining clip,\n- the bearing using a tube (1).",
+      "visual_description": "Three technical illustrations:\n1. Diagram D13301 (bottom left): Exploded isometric diagram of the rear brake drum assembly showing, in order, the drum, inner spacer/washer, double-row hub bearing, bearing retaining circlip, hub nut, and hub cover plug.\n2. Diagram 98761R (middle right): Rear brake drum showing inertia extraction tool Emb. 880 with hub cover plug extractor Rou. 943 removing the central hub cover plug.\n3. Diagram 85907R (bottom right): Cross-sectional view of the brake drum hub showing pressing/extraction tubes (1) with 49 mm diameter on the left and (2) with 51 mm diameter on the right aligned against the bearing races."
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "batch_id": "wf_07c_p0034_0044",
+  "chapter_or_system": "Values & Settings",
+  "notes": "Visual agent ingestion: Brake Specs, Axle Geometry & Underbody Heights (p.34-44)",
+  "pages": [
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "07, 07-17, BA0A, BA0E, BA0L, BA0U, BA0F, BA0G",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "brakes, front brake, rear brake, master cylinder, slave cylinder, wheel cylinder, disc diameter, disc thickness, minimum disc thickness, lining thickness, disc run-out, drum diameter, regrinding, BA0A, BA0E, BA0F, BA0G, BA0L, BA0U, freins, disque de frein, tambour, maître-cylindre, cylindre de roue, garniture, voile du disque, فرامل, طنابير, تيل فرامل, ديسك فرامل, ماستر فرامل عمومي, مقاسات الفرامل",
+      "page_number": 34,
+      "section_title": "VALUES AND SETTINGS - Dimensions of the main braking components",
+      "transcribed_text": "VALUES AND SETTINGS\nDimensions of the main braking components\nSection 07 | Page 07-17\n\nVehicle types: BA0A / BA0E / BA0L / BA0U | BA0F | BA0G\n\nFRONT BRAKE (dimensions in mm)\n- Slave cylinder diameter: 48 | 48 | 48\n- Disc diameter: 238 | 238 | 259\n- Disc thickness: 12 | 20 | 20.60\n- Minimum disc thickness: 10.3 | 18.3 | 19\n- Lining thickness (including backing plate): 18 | 18 | 18\n- Minimum lining thickness (including backing plate): 7 | 6.5 | 6\n- Maximum disc run-out: 0.07 | 0.07 | 0.07\n\nREAR BRAKE (dimensions in mm)\n- Slave cylinder diameter: 17.5 | 17.5 | 17.5\n- Drum diameter: 203.2 | 203.2 | 203.2\n- Maximum drum diameter after regrinding: 204.4 | 204.4 | 204.4\n\nMASTER CYLINDER (dimensions in mm)\n- Diameter: 20.6 | 20.6 | 20.6\n\nNote: Brakes discs cannot be repaired. They must be replaced if large scratches or excessive wear occur.",
+      "visual_description": "Specification table on page 07-17 with three vehicle-type columns (BA0A/BA0E/BA0L/BA0U, BA0F, BA0G) listing millimeter dimensions for Front Brake (slave cylinder, disc diameter/thickness/min thickness/run-out, lining thickness/min thickness), Rear Brake (slave cylinder, drum diameter, max regrind diameter), and Master Cylinder diameter, followed by a single-line replacement note for brake discs. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "07, 07-18, E7J, 93012-1S, 93013-1S, 93014-1S, 93011-1S, 81603S1, H1-H2, H5-H2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle geometry, alignment, castor, camber, king pin inclination, parallelism, toe-out, rubber bushes, E7J, tubular axle, manual steering, track rod sleeves, unladen, H1-H2, H5-H2, géométrie train avant, chasse, carrossage, angle de pivot, parallélisme, pincement, ouverture, biellette de direction, ضبط زوايا, زوايا العجل الأمامي, كاستر, كامبر, زوايا أمامية, تيش دركسيون, جلب مقصات, علبة دركسيون عادي",
+      "page_number": 35,
+      "section_title": "VALUES AND SETTINGS - Values for checking the front axle geometry (E7J ENGINE - TUBULAR AXLE - MANUAL STEERING)",
+      "transcribed_text": "VALUES AND SETTINGS\nValues for checking the front axle geometry\nE7J ENGINE - TUBULAR AXLE - MANUAL STEERING\nSection 07 | Page 07-18\n\nColumns: ANGLES | VALUES | POSITION OF FRONT AXLE | ADJUSTMENT\n\nCASTOR:\n- Values: 2°30', 2°, 1°30', 1°, 0°30' (± 30'); Maximum left / right difference = 1°\n- Position of front axle: H5-H2 = 76.5 mm, 96.5 mm, 116.5 mm, 136.5 mm, 156.5 mm\n- Adjustment: NOT ADJUSTABLE\n\nCAMBER:\n- Values: 1°14', -0°08', 0°25', 0°30' (± 30'); Maximum left / right difference = 1°\n- Position of front axle: H1-H2 = 33 mm, 90 mm, 109 mm, 188 mm\n- Adjustment: NOT ADJUSTABLE\n\nKING PIN INCLINATION:\n- Values: 11°10', 13°01', 13°29', 14°29' (± 30'); Maximum left / right difference = 1°\n- Position of front axle: H1-H2 = 33 mm, 90 mm, 109 mm, 188 mm\n- Adjustment: NOT ADJUSTABLE\n\nPARALLELISM:\n- Values: (For 2 wheels) (toe-out) 10' ± 10' (1 ± 1 mm)\n- Position of front axle: UNLADEN\n- Adjustment: Adjustable by rotating track rod sleeves; 1 turn = 30' (3 mm)\n\nRUBBER BUSHES:\n- Values: -\n- Position of front axle: UNLADEN\n- Adjustment: -",
+      "visual_description": "Structured 4-column table with five technical schematic illustrations in the ANGLES column:\n1. CASTOR (93012-1S): Side profile of front wheel, MacPherson strut, and hub/lower arm showing strut inclination angle arrows at the top mount.\n2. CAMBER (93013-1S): Front/rear view of wheel, vertical strut, and steering knuckle showing inward/outward tilt arrows at the top of the strut.\n3. KING PIN INCLINATION (93014-1S): Front/rear view of wheel and strut axis showing kingpin inclination arrows at the strut top.\n4. PARALLELISM (93011-1S): Top-down schematic of the two front wheels, vehicle-forward arrow icon at top center, steering rack and tie/track rods with toe-out angle arrows at the front of both tires.\n5. RUBBER BUSHES (81603S1): Detail line drawing of a lower wishbone/control arm rubber bush mount."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "07, 07-19, E7J, E7M, F8Q, 93012-1S, 93013-1S, 93014-1S, 93011-1S, 81603S1, H1-H2, H5-H2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle geometry, alignment, castor, camber, king pin inclination, parallelism, toe-out, rubber bushes, E7J, E7M, F8Q, tubular axle, power assisted steering, track rod sleeves, unladen, géométrie train avant, direction assistée, chasse, carrossage, parallélisme, ضبط زوايا, زوايا أمامية, باور ستيرنج, كاستر, كامبر, تيش دركسيون, جلب مقصات",
+      "page_number": 36,
+      "section_title": "VALUES AND SETTINGS - Values for checking the front axle geometry (E7J - E7M - F8Q ENGINE - TUBULAR AXLE - POWER ASSISTED STEERING)",
+      "transcribed_text": "VALUES AND SETTINGS\nValues for checking the front axle geometry\nE7J - E7M - F8Q ENGINE - TUBULAR AXLE - POWER ASSISTED STEERING\nSection 07 | Page 07-19\n\nColumns: ANGLES | VALUES | POSITION OF FRONT AXLE | ADJUSTMENT\n\nCASTOR:\n- Values: 4°30', 4°, 3°30', 3°, 2°30' (± 30'); Maximum left / right difference = 1°\n- Position of front axle: H5-H2 = 76.5 mm, 96.5 mm, 116.5 mm, 136.5 mm, 156.5 mm\n- Adjustment: NOT ADJUSTABLE\n\nCAMBER:\n- Values: 1°35', -0°20', -0°35', -0°30' (± 30'); Maximum left / right difference = 1°\n- Position of front axle: H1-H2 = 22 mm, 102 mm, 122 mm, 188 mm\n- Adjustment: NOT ADJUSTABLE\n\nKING PIN INCLINATION:\n- Values: 10°45', 13°21', 13°48', 14°32' (± 30'); Maximum left / right difference = 1°\n- Position of front axle: H1-H2 = 22 mm, 102 mm, 122 mm, 188 mm\n- Adjustment: NOT ADJUSTABLE\n\nPARALLELISM:\n- Values: (For 2 wheels) (toe-out) 10' ± 10' (1 ± 1 mm)\n- Position of front axle: UNLADEN\n- Adjustment: Adjustable by rotating track rod sleeves; 1 turn = 30' (3 mm)\n\nRUBBER BUSHES:\n- Values: -\n- Position of front axle: UNLADEN\n- Adjustment: -",
+      "visual_description": "Structured 4-column front axle geometry table for E7J, E7M, and F8Q engines with tubular axle and power-assisted steering, containing the five standard angle schematics in the left column: CASTOR (93012-1S), CAMBER (93013-1S), KING PIN INCLINATION (93014-1S), PARALLELISM (93011-1S, top-down front wheels with forward direction arrow and tie rods), and RUBBER BUSHES (81603S1, control arm bush detail)."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "07, 07-20, F3R, 93012-1S, 93013-1S, 93014-1S, 93011-1S, 81603S1, H1-H2, H5-H2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle geometry, alignment, castor, camber, king pin inclination, parallelism, toe-out, rubber bushes, F3R, 4 bar axle, power assisted steering, track rod sleeves, unladen, géométrie train avant, train 4 barres, direction assistée, ضبط زوايا, زوايا أمامية, باور ستيرنج, كاستر, كامبر, تيش دركسيون, جلب مقصات",
+      "page_number": 37,
+      "section_title": "VALUES AND SETTINGS - Values for checking the front axle geometry (F3R ENGINE - 4 BAR AXLE - POWER ASSISTED STEERING)",
+      "transcribed_text": "VALUES AND SETTINGS\nValues for checking the front axle geometry\nF3R ENGINE - 4 BAR AXLE - POWER ASSISTED STEERING\nSection 07 | Page 07-20\n\nColumns: ANGLES | VALUES | POSITION OF FRONT AXLE | ADJUSTMENT\n\nCASTOR:\n- Values: 4°30', 4°, 3°30', 3°, 2°30' (± 30'); Maximum left / right difference = 1°\n- Position of front axle: H5-H2 = 71,5 mm, 91,5 mm, 111,5 mm, 131,5 mm, 151,5 mm\n- Adjustment: NOT ADJUSTABLE\n\nCAMBER:\n- Values: 1°35', -0°20', -0°37', -0°30' (± 30'); Maximum left / right difference = 1°\n- Position of front axle: H1-H2 = 22 mm, 102 mm, 122 mm, 188 mm\n- Adjustment: NOT ADJUSTABLE\n\nKING PIN INCLINATION:\n- Values: 10°45', 13°20', 13°53', 14°32' (± 30'); Maximum left / right difference = 1°\n- Position of front axle: H1-H2 = 22 mm, 102 mm, 122 mm, 188 mm\n- Adjustment: NOT ADJUSTABLE\n\nPARALLELISM:\n- Values: (For 2 wheels) (toe-out) 10' ± 10' (1 ± 1 mm)\n- Position of front axle: UNLADEN\n- Adjustment: Adjustable by rotating track rod sleeves; 1 turn = 30' (3 mm)\n\nRUBBER BUSHES:\n- Values: -\n- Position of front axle: UNLADEN\n- Adjustment: -",
+      "visual_description": "Structured 4-column front axle geometry table for F3R engine with 4-bar axle and power-assisted steering, showing the same five technical schematics in the left column: CASTOR (93012-1S), CAMBER (93013-1S), KING PIN INCLINATION (93014-1S), PARALLELISM (93011-1S), and RUBBER BUSHES (81603S1). Note comma decimal separators in H5-H2 values (71,5 to 151,5 mm)."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "07, 07-21, 93013-2S, 93011-2S, 81603S1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle geometry, camber, parallelism, toe-in, rubber bushes, tubular rear axle, 4 bar rear axle, torsion bar, unladen, not adjustable, géométrie train arrière, essieu tubulaire, essieu 4 barres, carrossage, parallélisme, pincement, ضبط زوايا خلفي, دنجل خلفي, بارات خلفية, كامبر خلفي, جلب دنجل خلفي",
+      "page_number": 38,
+      "section_title": "VALUES AND SETTINGS - Values for checking the rear axle geometry",
+      "transcribed_text": "VALUES AND SETTINGS\nValues for checking the rear axle geometry\nSection 07 | Page 07-21\n\nColumns: ANGLES | VALUES (REAR AXLE: TUBULAR | 4 BAR) | POSITION OF REAR AXLE (TUBULAR AND 4 BAR REAR AXLE) | ADJUSTMENT (TUBULAR AND 4 BAR REAR AXLE)\n\nCAMBER:\n- Tubular: - 1° ± 15'\n- 4 Bar: - 0°50' ± 15'\n- Position of rear axle: UNLADEN\n- Adjustment: NOT ADJUSTABLE\n\nPARALLELISM:\n- Tubular: - 50' ± 20' (Toe-in) or - 5 ± 2mm\n- 4 Bar: - 30' ± 20' (Toe-in) or - 3 ± 2mm\n- Position of rear axle: UNLADEN\n- Adjustment: NOT ADJUSTABLE\n\nRUBBER BUSHES:\n- Values: -\n- Position of rear axle: UNLADEN\n- Adjustment: -",
+      "visual_description": "Rear axle geometry specification table comparing Tubular vs. 4 Bar rear axles, with three illustrations in the ANGLES column:\n1. CAMBER (93013-2S): Vertical rear wheel and trailing arm/hub view showing inward/outward camber tilt arrows at the top of the tire.\n2. PARALLELISM (93011-2S): Top-down view of the rear axle beam and two rear wheels with forward direction arrow at top center and toe-in measurement arrows at the front of the tires.\n3. RUBBER BUSHES (81603S1): Side detail drawing of an axle/arm rubber bush housing."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "07, 07-22, BA0A, BA0E, BA0F, BA0L, BA0U, BA0G, H1-H2, H4-H5",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "underbody heights, ride height, tubular axle, 4 bar axle, wheel diameter, 13 inch, 14 inch, H1-H2, H4-H5, BA0A, BA0E, BA0F, BA0L, BA0U, BA0G, hauteurs sous caisse, garde au sol, ارتفاع السيارة, خلوص أرضي, مقاسات الشاسيه, ارتفاع العفشة, بارات خلفية",
+      "page_number": 39,
+      "section_title": "VALUES AND SETTINGS - Underbody heights",
+      "transcribed_text": "VALUES AND SETTINGS\nUnderbody heights\nSection 07 | Page 07-22\n\nAxle type: Tubular axle | 4 bar axle\nVehicle type: BA0A - BA0E - BA0F - BA0L - BA0U | BA0G\nWheel diameter (inches): 13\" | 14\"\nH1 - H2 (mm): 121 ± 5 | 123.5 ± 5\nH4 - H5 (mm): 44.5 ± 11 | 52 ± 11",
+      "visual_description": "Compact 5-row by 3-column specification table on page 07-22 comparing Tubular axle (BA0A - BA0E - BA0F - BA0L - BA0U, 13\" wheel) and 4 bar axle (BA0G, 14\" wheel) underbody height tolerances H1 - H2 and H4 - H5 in millimeters. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "07, 07-23, BA0G, BA0A, BA0E, BA0F, BA0L, BA0U, 90966S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "brake limiter, load sensitive compensator, proportioning valve, control pressure, bar, front, rear, fuel tank full, unladen, driver in vehicle, BA0G, BA0A, BA0E, BA0F, BA0L, BA0U, 90966S, répartiteur de freinage, compensateur asservi à la charge, pression de régulation, بلف فرامل خلفي, موزع فرامل, منظم ضغط الفرامل الخلفي, اختبار ضغط الفرامل, بار",
+      "page_number": 40,
+      "section_title": "VALUES AND SETTINGS - Brake limiter",
+      "transcribed_text": "VALUES AND SETTINGS\nBrake limiter\nSection 07 | Page 07-23\n\nThese vehicles are fitted with limiters which are load sensitive.\n\nThey are checked and adjusted when :\n- the vehicle is unladen,\n- the fuel tank is full,\n- the driver is in the vehicle.\n\nTable:\nColumns: Vehicle type | Fuel tank | Control pressure (Bar) [Front | Rear]\n- BA0G | Fuel tank: Full | Front: 100 -> Rear: 72 +0 / -8\n- BA0A / BA0E / BA0F / BA0L / BA0U | Fuel tank: Full | Front: 100 -> Rear: 62 +0 / -8",
+      "visual_description": "Page 07-23 includes a Renault safety warning icon (inverted triangle inside a circle) at the upper left above the test conditions, and a table containing illustration 90966S: an instrument-cluster fuel gauge arc showing \"0\", a fuel pump icon at the half-mark, and the needle pointing to the full mark labeled \"Full\". Right-hand columns show directional arrows from Front pressure (100 Bar) to Rear regulated pressure (72 +0/-8 Bar for BA0G; 62 +0/-8 Bar for BA0A/BA0E/BA0F/BA0L/BA0U)."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "1, 10, 11, 12, 13, 14, 16, 17, 19, BA0A, BA0E, BA0F, BA0G, BA0L, BA0U, 77 11 176 211",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Mégane, Engine and peripherals, 10, 11, 12, 13, 14, 16, 17, 19, fuel mixture, fuel supply, antipollution, starting charging, ignition injection, fault finding, cooling exhaust fuel tank, 77 11 176 211, September 1995, Edition Anglaise, moteur et périphériques, ميجان, المحرك وملحقاته, فهرس المحرك, حقن الوقود, إشعال, تبريد, شكمان, تانك بنزين",
+      "page_number": 41,
+      "section_title": "1 Engine and peripherals (Section Cover)",
+      "transcribed_text": "Mégane\n1 Engine and peripherals\n\n10 ENGINE AND PERIPHERALS\n11 TOP AND FRONT OF ENGINE\n12 FUEL MIXTURE\n13 FUEL SUPPLY - PUMPS\n14 ANTIPOLLUTION\n16 STARTING CHARGING\n17 IGNITION - INJECTION\n17 cont INJECTION (Fault finding)\n19 COOLING - EXHAUST - FUEL TANK\n\nBA0A - BA0E - BA0F - BA0G - BA0L - BA0U\n77 11 176 211 | SEPTEMBER 1995 | Edition Anglaise\n\n\"The repair methods given by the manufacturer in this document are based on the technical specifications current when it was prepared.\nThe methods may be modified as a result of changes introduced by the manufacturer in the production of the various component units and accessories from which his vehicles are constructed.\"\nAll copyrights reserved by the Regie des Usines Renault.\nCopying or translating, in part or in full, of this document or use of the service part reference numbering system is forbidden without the prior written authority of the Regie Nationale des Usines Renault.\n© Régie Nationale des Usines Renault S.A.1995",
+      "visual_description": "Section divider/title page featuring the stylized \"Mégane\" wordmark at the top, section badge \"1\" with title \"Engine and peripherals\", vertical list of numbered black-box chapter tabs (10, 11, 12, 13, 14, 16, 17, 17 cont, 19), vehicle type codes, manual publication reference 77 11 176 211 (September 1995, Edition Anglaise), and Renault copyright disclaimer block. No technical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "PRJ1005",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "exploded view, powertrain, engine, gearbox, radiator, subframe, steering rack, steering column, driveshafts, front strut, brake discs, rear axle, exhaust, fuel tank, PRJ1005, vue éclatée, groupe motopropulseur, منظر مفكك, الموتور والفتيس, عفشة أمامية, دنجل خلفي, علبة دركسيون, شكمان, تانك بنزين, ريداتير",
+      "page_number": 42,
+      "section_title": "EXPLODED VIEW",
+      "transcribed_text": "EXPLODED VIEW\nDrawing ref: PRJ1005",
+      "visual_description": "Full-page isometric exploded view (PRJ1005) of the Mégane mechanical drivetrain and chassis assemblies: engine block and cylinder head, intake/throttle/ancillary assemblies, radiator and cooling fan shroud, front cradle/subframe with engine mounts, manual/automatic gearbox, driveshafts, MacPherson front strut with steering knuckle and brake disc/caliper, steering column and steering rack with tie rods, gearshift lever and linkage, fuel tank, rear exhaust silencer/muffler, rear axle beam/torsion bars, and rear brake drums/hubs. Leader lines point to 11 solid black square callout markers (7 along the top, 4 along the bottom; section digits inside the black squares are solid/unreadable in the scan)."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "10, 11, 12, 13",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Engine and peripherals, Contents, 10, 11, 12, 13, timing belt, cylinder head gasket, throttle body, inlet manifold, exhaust manifold, fuel cut-out on impact, fuel gallery, injectors, fuel filter, diesel equipment, vacuum pump, power steering pump, table des matières, فهرس, سير كاتينة, جوان وش سلندر, بوابة, مانيفولد, رشاشات, فلتر بنزين, طرمبة باور, طرمبة فاكيوم فرامل",
+      "page_number": 43,
+      "section_title": "Engine and peripherals - Contents (Chapters 10–13)",
+      "transcribed_text": "Engine and peripherals\nContents\n\n10 ENGINE AND PERIPHERALS\n- Consumables: 10-1\n- Identification: 10-1\n- Oil consumption: 10-2\n- Oil pressure: 10-3\n- Engine - Gearbox: 10-4\n- Engine and transmission assembly: 10-19\n- Sump: 10-43\n\n11 TOP AND FRONT OF ENGINE\n- Timing belt: 11-1\n- Cylinder head gasket: 11-12\n\n12 FUEL MIXTURE\n- Specifications: 12-1\n- Throttle body: 12-7\n- Inlet manifold: 12-15\n- Exhaust manifold: 12-18\n- Manifolds: 12-20\n\n13 FUEL SUPPLY - PUMPS - PREHEATING\nFuel supply\n- Fuel cut-out on impact: 13-1\n- Fuel gallery: 13-3\n- Injectors: 13-8\n- Fuel filter: 13-9\n- Pump flow: 13-10\n- Supply pressure: 13-11\n\nDiesel equipment\n- Specifications: 13-15\n- Description of the pump: 13-16\n- Tightening torques (in daN.m): 13-17\n- Special notes: 13-18\n- Idle speed settings: 13-20\n- Microswitches: 13-22\n- Pump: 13-23\n- Pump - timing: 13-27\n- Coded solenoid valve: 13-28\n- Operating diagram: 13-29\n- Pre-post-heating unit: 13-30\n- Injector holder - heater plug: 13-36\n- Fuel filter: 13-37\n- Coolant temperature sensor: 13-39\n- Inlet - exhaust manifolds: 13-40\n\nPump\n- Brake assistance vacuum pump: 13-41\n- Mechanical power assisted steering pump: 13-42",
+      "visual_description": "Two-column Table of Contents page for \"Engine and peripherals\" listing subsection titles and page references for Chapters 10, 11, 12, and 13, separated by a vertical divider line. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "14, 16, 17, 19",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Contents, 14, 16, 17, 19, antipollution, EGR, catalytic converter, oxygen sensor, alternator, starter motor, ignition, injection, immobiliser, automatic transmission, air conditioning, wiring diagram, cooling, exhaust, fuel tank, engine suspension, فهرس, علبة بيئة, حساس شكمان, دينامو, مارش, إيموبيليزر, فتيس أوتوماتيك, تكييف, مخطط كهرباء, دورة تبريد, كراسي موتور",
+      "page_number": 44,
+      "section_title": "Contents (Chapters 14–19)",
+      "transcribed_text": "Contents\n\n14 ANTIPOLLUTION\n- Fuel vapour recirculation: 14-1\n- Oil vapour rebreathing: 14-9\n- Exhaust gas recirculation (EGR): 14-13\n- Catalytic converter: 14-19\n- Catalytic converter - oxygen sensor: 14-21\n- Test for the presence of lead: 14-22\n\n16 STARTING - CHARGING\n- Alternator: 16-1\n- Starter motor: 16-9\n\n17 IGNITION - INJECTION\nIGNITION\n- Power module: 17-1\n- Static ignition: 17-2\n- Spark plugs: 17-5\nInjection\n- General: 17-6\n- Location of components: 17-12\n- Special notes on semi-sequential injection: 17-17\n- Special notes on sequential injection: 17-19\n- Injection fault warning light: 17-24\n- Engine immobiliser function: 17-25\n- Computer configuration as a function of the gearbox type: 17-26\n\n17 IGNITION - INJECTION (continued)\n- Injection strategy / automatic transmission: 17-28\n- Injection strategy / air conditioning: 17-29\n- Idle speed correction: 17-32\n- Idle speed adaptive correction: 17-33\n- Richness regulation: 17-34\n- Adaptive richness correction: 17-36\n- Operating wiring diagram: 17-39\n\n19 COOLING - EXHAUST- FUEL TANK - ENGINE SUSPENSION\nCOOLING\n- Specifications: 19-1\n- Filling - bleeding: 19-2\n- Checking: 19-3\n- Radiator: 19-4\n- Diagram: 19-6\nExhaust\n- General: 19-12\n- Catalytic converter: 19-15\n- Exhaust pipe assembly: 19-16\nFuel tank\n- Fuel tank: 19-19\n- Filler neck: 19-23\n- Gauge: 19-25\n- Pump and sender unit: 19-26\nEngine suspension\n- Suspended engine mountings: 19-29\n- Engine mounting pads: 19-32",
+      "visual_description": "Two-column Table of Contents continuation page listing subsection titles and page numbers for Chapters 14, 16, 17, and 19, separated by a vertical divider line. No illustrations or wiring diagrams."
+    }
+  ]
+}

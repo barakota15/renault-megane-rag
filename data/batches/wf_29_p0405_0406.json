@@ -1,0 +1,29 @@
+{
+  "batch_id": "wf_29_p0405_0406",
+  "chapter_or_system": "Suspension / Axles",
+  "notes": "Visual agent ingestion: Driveshafts & CV Boots (p.405-406)",
+  "pages": [
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "GI 69, T.Av. 944, JB1, JB3, 85884-1R1, 86197S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, bearing gaiter, GI 69 seal, refitting, T.Av. 944, JB1, JB3, lip seal, press, dimension L, cardan, soufflet de roulement, joint GI 69, repose, رينو ميجان, كبالن, كوبلن, كاوتشة كوبلن, رولمان بلي, أويل سيل, جيربوكس, فتيس, مكبس, عفشة",
+      "page_number": 405,
+      "section_title": "DRIVESHAFTS - Bearing gaiter (GI 69 seal) - REFITTING",
+      "transcribed_text": "GI 69 seal | DRIVESHAFTS Bearing gaiter | 29 (Page 29-25)\n\nREFITTING\n\nTo be in the correct position on the shaft, the bearing must be fitted so as to obtain a dimension L between the front part of the bearing and the end of the shaft.\n\nL = 118 ± 0.2 mm (JB1 gearbox)\nL = 123.2 ± 0.2 mm (JB3 gearbox)\n\nThis dimension is obtained using tool T.Av. 944 when its end is level with the shaft.\n\nTo avoid damaging the bearing which contains a lip seal, therefore to avoid the risk of leaks, do not fit the bearing using a hammer but instead use a press which provides progressive pressure.",
+      "visual_description": "Two mechanical illustrations:\n1. Diagram 85884-1R1 (left): Perspective cutaway view of the splined end of the driveshaft with the bearing and GI 69 gaiter/seal fitted. Dimension L is indicated between the front face of the bearing and the outer end of the splined shaft. Callout G points to the channel/groove on the driveshaft behind the bearing.\n2. Diagram 86197S (right): Prohibition illustration showing a hand holding a hammer striking downwards onto a fitting sleeve over the driveshaft/gaiter assembly, crossed out by a large black X to warn against using a hammer."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "GI 69, FACOM U53T, 86198R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, bearing gaiter, GI 69 seal, FACOM U53T, press, channel G, triaxe, tripod joint, circlip, splined shaft, cardan, soufflet de roulement, tripode, circlips, رينو ميجان, كبالن, كوبلن, كاوتشة كوبلن, صليبة كوبلن, تيله, مكبس, زرجينة, أويل سيل, عفشة",
+      "page_number": 406,
+      "section_title": "DRIVESHAFTS - Bearing gaiter (GI 69 seal)",
+      "transcribed_text": "GI 69 seal | DRIVESHAFTS Bearing gaiter | 29 (Page 29-26)\n\nIn addition, the driveshaft is held in place on the press by channel (G) with a FACOM U53T type tool to avoid damaging the seal on the wheel side.\n\nFit the triaxe component onto the splined shaft and refit the retaining circlips (depending on assembly).",
+      "visual_description": "Single mechanical illustration 86198R centered on the page: Shows the driveshaft positioned vertically in a press. At the top, a press sleeve/ram with a downward arrow pushes onto the splined shaft/bearing assembly inside the bearing gaiter. At the bottom, the driveshaft is supported at channel (G) by a two-jaw bearing separator clamp (FACOM U53T type tool) with threaded rods and nuts. A circular magnified inset on the left highlights how the separator jaws engage in channel (G)."
+    }
+  ]
+}

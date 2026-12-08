@@ -1,0 +1,40 @@
+{
+  "batch_id": "wf_36_37_p0536_0538",
+  "chapter_or_system": "Steering",
+  "notes": "Visual agent ingestion: Steering Assembly, Power Steering & Mechanical Controls (p.536-538)",
+  "pages": [
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, PRG37.7, 99587S, 91120S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "gear selector, mechanical element controls, selector lever, selector cable, removal, console trim, heat shields, ball joint, retaining clip, DP0, automatic gearbox, commande de boîte, sélecteur de vitesses, câble de sélection, عصا الفتيس, واير الفتيس, سلكتور الفتيس, كابل الفتيس, فتيس أوتوماتيك, فك عصا الغيارات",
+      "page_number": 536,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Gear selector (Removal)",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nGear selector\n37\n\nREMOVAL\n\nIn the passenger compartment:\n\nRemove:\n- the control lever knob retaining bolt,\n- the console trim, using a screwdriver as a lever, taking care not to mark the plastic.\n\nDisconnect the connectors.\n\nRemove the two gearbox unit / console mounting bolts.\n\nUnder the vehicle:\n\nRemove:\n- the heat shields,\n- the plate under the selector unit,\n- the mounting bolt retaining the selector cable.\n\nUnclip the control cable from the ball joint.\nRemove the cable retaining clip from the unit.",
+      "visual_description": "Three technical illustrations for removing the gear selector assembly (Section 37):\n1. PRG37.7 (left): Line drawing of the gear selector lever and housing assembly (knob with side push-button, boot, and base housing). Two black arrows point to the side mounting points on the housing/console bracket.\n2. 99587S (top right): Underbody view looking up at the central tunnel showing the under-floor plate beneath the gear selector unit held by perimeter bolts, the selector control cable exiting along the tunnel next to the braided exhaust flex pipe, and surrounding chassis/heat shield components.\n3. 91120S (bottom right): Line drawing showing two hands holding the underside of the gear selector housing while unclipping the control cable and removing the cable retaining clip from the unit."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, PRG37.8",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "gear selector, mechanical element controls, refitting, adjustment, selector cable, cable sleeve, locking ring, ball joint, 1st gear hold, retaining clips, DP0, réglage câble, sélecteur de vitesses, عصا الفتيس, ضبط واير الفتيس, رجلاش كابل الفتيس, فيتيس, فتيس أوتوماتيك, تيلة الواير",
+      "page_number": 537,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Gear selector (Refitting - Adjustment)",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nGear selector\n37\n\nREFITTING - ADJUSTMENT\n\nThe cable must be free. To ensure this, release the clip on the gearbox side and unclip the cable from the ball joint.\nClip the cable to the base of the gear selector lever.\nTurn the ring to free the cable sleeve laterally.\n\nPut the gearbox and the lever in 1st gear hold.\n\nAlign the cable ball joint with the ball joint on the lever on the gear unit, adjusting the position of the cable sleeve.\n\nClip the control cable to the gearbox lever when it is in the correct position.\n\nLock the adjustment by turning the ring to stop the sleeve from moving laterally.\n\nFit the retaining clips to the unit and the gear selector.\n\nRefitting is then the reverse of removal.\n\nCheck the gears engage correctly.",
+      "visual_description": "One technical illustration (PRG37.8): Line drawing of the gear selector lever and base housing assembly connected to the selector control cable. It shows the lever with knob, base housing with lower mounting fastener/washers below it, the control cable routed out to the gearbox-end ball joint socket on the left, a dashed alignment line to an intermediate mounting bracket, and an upward-pointing black arrow indicating the rotating adjustment/locking ring on the cable sleeve at the selector housing interface."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, 99587R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "gear selector, mechanical element controls, replacement, refitting, control cable, steering column, mounting bolt, gear lever retainer, DP0, remplacement câble, colonne de direction, واير الفتيس, تغيير كابل الفتيس, عمود الدركسيون, فتيس أوتوماتيك, مسمار تثبيت الواير",
+      "page_number": 538,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Gear selector (Replacement - Refitting)",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nGear selector\n37\n\nREPLACEMENT\n\nThe control assembly must be removed to remove the control cable (see section on removing the control).\n\nUnclip the cable from the lever on the gear lever retainer and the base of the gear selector lever.\n\nRemove the mounting bolt retaining the cable on the body.\n\nRelease the cable, removing it near the steering column.\n\nREFITTING\n\nFit the new cable from under the vehicle, passing near the steering column.\n\nAdjust the cable.\n\nRefit the assemblies as described in the preceding pages.",
+      "visual_description": "One technical illustration (99587R): Underbody view looking up at the central tunnel showing the plate beneath the gear selector unit, the exhaust pipe with braided flex section, surrounding underbody rails, and a black arrow pointing directly to the mounting bolt that secures the selector control cable bracket to the vehicle body."
+    }
+  ]
+}

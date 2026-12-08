@@ -1,0 +1,18 @@
+{
+  "batch_id": "wf_07a_p0018_0018",
+  "chapter_or_system": "Values & Settings",
+  "notes": "Visual agent ingestion: Vehicle Dimensions (p.18-18)",
+  "pages": [
+    {
+      "chapter_or_system": "Values & Settings",
+      "component_codes": "98336R2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Dimensions, Values and Settings, wheelbase, track width, front track, rear track, overhang, overall length, overall width, unladen height, hatchback, Megane I, 07-1, Valeurs et reglages, empattement, voie avant, voie arriere, porte-a-faux, longueur, largeur, hauteur, أبعاد السيارة، طول السيارة، عرض السيارة، ارتفاع السيارة، قاعدة العجلات، عرض المحور الأمامي، عرض المحور الخلفي، شاسيه ميجان 1",
+      "page_number": 18,
+      "section_title": "VALUES AND SETTINGS - Dimensions",
+      "transcribed_text": "VALUES AND SETTINGS\nDimensions\n07\n\nSide view dimensions (in metres):\n- Front overhang: 0,842\n- Wheelbase: 2,580\n- Overall length: 4,129\n\nFront view dimensions (in metres):\n- Overall height: 1,420*\n- Front track: 1,450\n- Overall width (body, excluding door mirrors): 1,699\n\nRear view dimensions (in metres):\n- Rear track: 1,422 - 1,432 **\n\nDiagram reference: 98336R2\n\n* Unladen\n** Depending on version\nDimensions in metres\n\n07-1",
+      "visual_description": "Three orthographic exterior dimension line drawings of a Renault Mégane I 5-door hatchback inside a bordered frame (diagram ref 98336R2). Top drawing shows a left-side profile with horizontal dimension arrows marking the front overhang (0,842 m from front bumper tip to front wheel center), wheelbase (2,580 m between front and rear wheel centers), and total length (4,129 m from front bumper tip to rear bumper edge). Bottom-left drawing shows a front elevation with vertical dimension arrows for unladen height (1,420* m from ground to roof) and horizontal dimension arrows for front track width between tire centerlines (1,450 m) and body width excluding wing mirrors (1,699 m). Bottom-right drawing shows a rear elevation with horizontal dimension arrows for rear track width between tire centerlines (1,422 - 1,432 ** m)."
+    }
+  ]
+}

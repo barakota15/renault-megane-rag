@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_29_p0393_0404",
+  "chapter_or_system": "Suspension / Axles",
+  "notes": "Visual agent ingestion: Driveshafts & CV Boots (p.393-404)",
+  "pages": [
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "AC 1700, T. Av. 1256, T. Av. 1168, 98824R, 78616R, 78615R2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, CV joint, wheel end, gaiter, boot, AC 1700, OETIKER, CAILLAU, T. Av. 1256, T. Av. 1168, ABS ring, locking ring, transmission, soufflet de cardan, côté roue, joint homocinétique, كوبلن خارجي, كاوتشة كوبلن, صرة كوبلن, افيز كوبلن, عمود كردان",
+      "page_number": 393,
+      "section_title": "DRIVESHAFTS - Gaiter on wheel end (AC 1700 seal) (29-13)",
+      "transcribed_text": "AC 1700 seal | DRIVESHAFTS - Gaiter on wheel end | 29 (Page 29-13)\n\nSPECIAL TOOLING REQUIRED:\n- T. Av. 1256: Pliers for crimping OETIKER clips\n- T. Av. 1168: Pliers for CAILLAU clips\n\nA driveshaft can be partially repaired on the wheel side:\n- replacing the seal,\n- replacing the gaiter.\n\nCONSTANT VELOCITY JOINT ON THE WHEEL END\n1 Stub axle cup\n2 Balls\n3 Ball cage\n4 Locking ring\n5 Driveshaft\n6 Gaiter\n7 Ball hub\nA ABS ring (option)\n\nREMOVAL\nCut the clips and the gaiter along the whole length.\nRemove as much grease as possible\nMove the locking ring (7) and simultaneously tap the front face of the ball hub several times with a mallet (5).\nThen separate the seal from the driveshaft.\n\nREFITTING\nPut onto the shaft:\n- the small collar,\n- the gaiter (3).\nInsert the ball seal (1) fitted with its locking ring (new) on the splines of the shaft until it presses up against the shaft grooved section (B).",
+      "visual_description": "Three mechanical illustrations:\n- 98824R: Longitudinal cross-section of the wheel-end CV joint (AC 1700 seal) with callouts: 1 (Stub axle cup), A (optional ABS ring), 2 (Balls), 3 (Ball cage), 4 (Locking ring), 5 (Driveshaft), 6 (Gaiter), 7 (Ball hub).\n- 78616R: Perspective view showing removal of the CV joint by spreading the locking ring (7) with circlip pliers while tapping the front face of the ball hub with a drift/mallet (5).\n- 78615R2: Exploded perspective view for refitting showing the small collar (2), rubber gaiter (3), driveshaft grooved section (B), and wheel-end CV joint/ball seal assembly (1) aligning onto the splined shaft."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "AC 1700, 98824R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, CV joint, wheel end, gaiter, grease, AC 1700, CAILLAU, OETIKER, transmission, soufflet de cardan, graisse, كوبلن خارجي, كاوتشة كوبلن, شحم كوبلن, افيز كوبلن",
+      "page_number": 394,
+      "section_title": "TRANSMISSION - Gaiter on wheel end (AC 1700 seal) (29-14)",
+      "transcribed_text": "AC 1700 seal | TRANSMISSION - Gaiter on wheel end | 29 (Page 29-14)\n\nEmpty the contents of the grease sachet into the gaiter and into the stub axle cup.\n\nNOTE : the amount of grease, given in the \"Consumables\" chapter must be complied with.\n\nInsert the lips of the gaiter into the channels of the cup (1) and the driveshaft (5).\n\nFit the clips and tighten them with the tool corresponding to the type of clips supplied in the kit (CAILLAU or OETIKER).",
+      "visual_description": "One technical cross-section illustration (98824R) of the wheel-end constant velocity joint (AC 1700 seal) with callouts 1 (stub axle cup), A (ABS ring), 2 (balls), 3 (ball cage), 4 (locking ring), 5 (driveshaft), 6 (gaiter), and 7 (ball hub), showing where the gaiter lips seat in the cup (1) and driveshaft (5) channels."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "AC 1700, GE 86, T.Av. 1168, DI2903, 93039R, 93040S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, gaiter, wheel end, CAILLAU clip, T.Av. 1168, AC 1700, GE 86, collier CAILLAU, soufflet, كوبلن, كاوتشة كوبلن, افيز كوبلن, بنسة افيز",
+      "page_number": 395,
+      "section_title": "DRIVESHAFTS - Gaiter on wheel end - CAILLAU CLIP (29-15)",
+      "transcribed_text": "AC 1700 and GE 86 seals | DRIVESHAFTS - Gaiter on wheel end | 29 (Page 29-15)\n\nCAILLAU CLIP\n\nSPECIAL TOOLING REQUIRED:\n- T.Av. 1168: Pliers for CAILLAU clips\n\nNOTE : CAILLAU clips cannot be reused.",
+      "visual_description": "Three mechanical illustrations:\n- DI2903: Drawing of the small and large CAILLAU retaining clips.\n- 93039R: Driveshaft held vertically in a bench vise with special pliers T.Av. 1168 tightening the large CAILLAU clip around the base of the gaiter.\n- 93040S: Pliers tightening the small CAILLAU clip around the neck of the gaiter on the driveshaft."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "AC 1700, GE 86, T.Av. 1256, 96048S, DI2901, DI2902",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, gaiter, wheel end, OETIKER clips, T.Av. 1256, precrimping, crimping, AC 1700, GE 86, collier OETIKER, كوبلن, كاوتشة كوبلن, افيز كوبلن, بنسة افيز",
+      "page_number": 396,
+      "section_title": "DRIVESHAFTS - Gaiter on wheel end - OETIKER CLIPS (29-16)",
+      "transcribed_text": "AC 1700 and GE 86 seals | DRIVESHAFTS - Gaiter on wheel end | 29 (Page 29-16)\n\nOETIKER CLIPS\n\nSPECIAL TOOLING REQUIRED:\n- T.Av. 1256: Pliers for crimping OETIKER clips\n\nPOSITION 1 - Precrimping and positioning the clip\nPut the connecting bar (A) in the lower notch and close the pliers fully. The precrimped clip slides onto the gaiter and can be positioned.\n\nPOSITION 2 - Crimping\nPut the connecting bar (A) in the upper notch and close the pliers fully.",
+      "visual_description": "Three technical illustrations:\n- 96048S: Small and large OETIKER clips.\n- DI2901: Side view of T.Av. 1256 crimping pliers in Position 1 with the connecting bar (A) engaged in the lower notch for precrimping the clip.\n- DI2902: Side view of T.Av. 1256 crimping pliers in Position 2 with the connecting bar (A) engaged in the upper notch for final crimping of the clip."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "RC 490, T.Av. 1034, 92303R, 92044S, 92045S, 92046S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, gaiter, gearbox end, RC 490, right hand driveshaft, yoke, spider, metal retaining cover, T.Av. 1034, soufflet côté boîte, transmission droite, كوبلن داخلي, كاوتشة كوبلن داخلي, فلانشة كوبلن, صليبة كوبلن, فتيس",
+      "page_number": 397,
+      "section_title": "DRIVESHAFTS - Gaiter on gearbox end (RC 490 seal) (29-17)",
+      "transcribed_text": "RC 490 seal | DRIVESHAFTS - Gaiter on gearbox end | 29 (Page 29-17)\n\nSEAL ON RIGHT HAND DRIVESHAFT\n\nSPECIAL TOOLING REQUIRED:\n- T.Av. 1034: Pliers for crimping driveshaft clips\n\n1 Yoke\n2 Spider\n3 Metal retaining cover\n4 Rubber gaiter\n5 Retaining clip\n6 Driveshaft\n7 Metal insert\n\nREMOVAL\nUnclip the three points of the metal cover with the pliers.\nCut the retaining clip and the gaiter along its whole length.\nRemove as much grease as possible\nEase off the metal retaining cover.",
+      "visual_description": "Four mechanical illustrations:\n- 92303R: Cross-section of the RC 490 gearbox-end joint with callouts: 1 (Yoke), 2 (Spider), 3 (Metal retaining cover), 4 (Rubber gaiter), 5 (Retaining clip), 6 (Driveshaft), 7 (Metal insert).\n- 92044S: Unclipping the three crimping points of the metal retaining cover from the yoke using pliers.\n- 92045S: Cutting the retaining clip at the gaiter neck with cutting pliers.\n- 92046S: Prying/easing off the metal retaining cover from the yoke with a flat-blade lever/screwdriver."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "RC 490, FACOM U53G, 89145S, 90387S, 90388S, 92048-1R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, gaiter, gearbox end, RC 490, yoke, triaxe, spider, rollers, needles, circlip, FACOM U53G, extractor, refitting, soufflet côté boîte, tripode, كوبلن داخلي, صليبة كوبلن, تيلة, زرجينة, كبس",
+      "page_number": 398,
+      "section_title": "DRIVESHAFTS - Gaiter on gearbox end (RC 490 seal) (29-18)",
+      "transcribed_text": "RC 490 seal | DRIVESHAFTS - Gaiter on gearbox end | 29 (Page 29-18)\n\nRemove the yoke.\n\nNOTE : as the yoke does not have a stop tab, it can be removed without using force.\n\nDo not remove the rollers from their respective journals since the rollers and the needles match each other and should never be interchanged.\n\nRemove the circlips (depending on the model).\n\nNever using thinners for cleaning these components.\n\nWith a press, extract the triaxe component by using a FACOM U53G type extractor tool.\n\nREFITTING\nLubricate the driveshaft and slide on:\n- a new retaining clip,\n- the rubber gaiter (4) with the metal insert (7) and the metal retaining cover (3).",
+      "visual_description": "Four mechanical illustrations:\n- 89145S: Sliding the yoke off the triaxe/spider rollers.\n- 90387S: Removing the retaining circlip from the end of the driveshaft with circlip pliers.\n- 90388S: Using a hydraulic press with a FACOM U53G type extractor/separator tool to press off the triaxe component.\n- 92048-1R: Exploded alignment diagram showing assembly order on the shaft: rubber gaiter (4), metal insert (7), and metal retaining cover (3)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "RC 490, 90389S, 90391S, 92050S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, gaiter, gearbox end, RC 490, triaxe, circlips, crimping 120 degrees, grease, guide plate, blunt rod, soufflet côté boîte, tripode, كوبلن داخلي, صليبة كوبلن, شحم, تنفيس هواء الكوبلن",
+      "page_number": 399,
+      "section_title": "DRIVESHAFTS - Gaiter on gearbox end (RC 490 seal) (29-19)",
+      "transcribed_text": "RC 490 seal | DRIVESHAFTS - Gaiter on gearbox end | 29 (Page 29-19)\n\nRefit the triaxe component onto the splined shaft.\n\nReplace the retaining circlips or make three crimping points at 120° by pressing the metal from the splines onto the driveshaft.\n\nGrease the yoke and engage it onto the triaxe component.\n\nDistribute the quantity of grease into the gaiter and yoke.\n\nNOTE : the amount of grease, given in the \"Consumables\" chapter must be complied with.\n\nPosition:\n- the gaiter and its metal insert into the metal retaining cover,\n- the metal retaining cover by sliding it up until it touches the guide plate on the yoke.\n\nIn this position, form three crimps in the holes designed for this purpose on the guide plate.\n\nInsert a blunt rod with a rounded end between the gaiter and the shaft in order to expel the air inside the seal.",
+      "visual_description": "Three mechanical illustrations:\n- 90389S: Triaxe component seated on the splined driveshaft.\n- 90391S: Using a punch at the end of the splined driveshaft to form staking/crimping points on the splines.\n- 92050S: Using a punch to form three crimps in the metal retaining cover into the holes on the yoke guide plate."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "RC 490, T.Av. 1034, 92051R, 88601R, 92052R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, gaiter, gearbox end, RC 490, length 156 mm, T.Av. 1034, retaining clip, soufflet côté boîte, كوبلن داخلي, طول الكاوتشة, افيز كوبلن, بنسة افيز",
+      "page_number": 400,
+      "section_title": "DRIVESHAFTS - Gaiter on gearbox end (RC 490 seal) (29-20)",
+      "transcribed_text": "RC 490 seal | DRIVESHAFTS - Gaiter on gearbox end | 29 (Page 29-20)\n\nExtend or shorten the seal until it reaches a length of A = 156 ± 1 mm (dimension between the end of the gaiter and the machined face of the largest part of the yoke).\n\nIn this position, remove the rod\n\nFit the clip onto the gaiter and tighten it using tool T.Av. 1034.",
+      "visual_description": "Three mechanical illustrations:\n- 92051R: Side elevation of the RC 490 gearbox-end joint showing dimension A (156 ± 1 mm) measured between the small end of the gaiter and the machined outer face of the yoke, with the air-bleed rod shown inserted between gaiter and shaft.\n- 88601R: Close-up diagram of pliers T.Av. 1034 jaws engaging the ear of the retaining clip.\n- 92052R: Tightening the retaining clip around the gaiter neck with special pliers T.Av. 1034."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "GI 62, 98823R, 74655R, 75936-1S1, 90387S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, gaiter, gearbox end, GI 62, retainer plate, yoke, spider, circlip, soufflet côté boîte, كوبلن داخلي, كاوتشة كوبلن داخلي, صليبة كوبلن, تيلة كوبلن",
+      "page_number": 401,
+      "section_title": "DRIVESHAFTS - Gaiter on gearbox end (GI 62 seal) (29-21)",
+      "transcribed_text": "GI 62 seal | DRIVESHAFTS - Gaiter on gearbox end | 29 (Page 29-21)\n\n1 and 3 Retaining clips\n2 Rubber gaiter\n4 Yoke\n5 Spider\n6 Metal cover\n7 Driveshaft\n\nREMOVAL\nCut the crimped clip and the gaiter along its whole length.\nRemove as much grease as possible.\nUsing pliers, remove each end of the retainer plate (C), then remove the yoke.\n\nDo not remove the rollers from their respective journals since the rollers and the needles match each other and should never be interchanged.\n\nNever use thinners to clean these components.\n\nDepending on the assembly, remove the circlips",
+      "visual_description": "Four mechanical illustrations:\n- 98823R: Cross-section of the GI 62 gearbox-end joint with callouts: 1 and 3 (Retaining clips), 2 (Rubber gaiter), 4 (Yoke), 5 (Spider), 6 (Metal cover), 7 (Driveshaft).\n- 74655R: Using pliers to remove the ends of retainer plate (C) inside the yoke before pulling off the yoke.\n- 75936-1S1: External view of the GI 62 gaiter and metal cover with an arrow pointing to the large retaining clip groove.\n- 90387S: Removing the retaining circlip from the end of the triaxe/spider with circlip pliers."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "GI 62, 90388S, 90389S, 90391S, 74867R1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, gaiter, gearbox end, GI 62, extractor, triaxe, crimping 120 degrees, shim 2.5 mm, retainer plate, soufflet côté boîte, كوبلن داخلي, صليبة كوبلن, زرجينة, كبس, شحم",
+      "page_number": 402,
+      "section_title": "DRIVESHAFTS - Gaiter on gearbox end (GI 62 seal) (29-22)",
+      "transcribed_text": "GI 62 seal | DRIVESHAFTS - Gaiter on gearbox end | 29 (Page 29-22)\n\nWith a press, extract the triaxe component by using an extractor tool.\n\nREFITTING\nLubricate the driveshaft and slide on the new ring and gaiter.\nRefit the triaxe component on the splined shaft.\nReplace the retaining circlips or make three crimping points at 120° by pressing the metal from the splines onto the driveshaft.\n\nNOTE : the amount of grease, given in the \"Consumables\" chapter must be complied with.\n\nPut a shim (B) of thickness 2.5 mm, manufactured according to the following diagram, between the retainer plate and the yoke.",
+      "visual_description": "Four technical illustrations:\n- 90388S: Extracting the triaxe component using a press and extractor tool.\n- 90389S: Triaxe component refitted onto the splined driveshaft.\n- 90391S: Using a punch to crimp/stake the shaft splines at the triaxe end.\n- 74867R1: Fabrication drawing for shim (B) (2.5 mm thick per text), showing a 40 mm wide flat top, 6 mm side height, and curved bottom profile of radius R = 45 mm."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "GI 62, T.Av. 1034, 74867R, 98823R1, 90390R, 88601R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, gaiter, gearbox end, GI 62, copper hammer, shim, length 153 mm, T.Av. 1034, retaining clip, soufflet côté boîte, كوبلن داخلي, كاوتشة كوبلن داخلي, افيز كوبلن, بنسة افيز",
+      "page_number": 403,
+      "section_title": "DRIVESHAFTS - Gaiter on gearbox end (GI 62 seal) (29-23)",
+      "transcribed_text": "GI 62 seal | DRIVESHAFTS - Gaiter on gearbox end | 29 (Page 29-23)\n\nWith a copper hammer, carefully put the plate into its original position, then remove the shim (B).\n\nPosition the lips of the gaiter in the grooves of the driveshaft and on the metal cover.\n\nInsert a blunt rod with a rounded end between the gaiter and the shaft in order to expel the air inside the seal.\n\nExtend or shorten the seal until it reaches a length of A = 153 ± 1 mm (dimension between the end of the gaiter and the machined face of the largest part of the yoke).\n\nIn this position, remove the rod and fit the retaining clip.\n\nTighten it with tool T. Av. 1034.",
+      "visual_description": "Four mechanical illustrations:\n- 74867R: View of the yoke showing shim (B) positioned between the retainer plate and the yoke.\n- 98823R1: Cross-section of the GI 62 joint with two vertical arrows highlighting seating the gaiter lips into the grooves of the driveshaft and metal cover.\n- 90390R: Side view of the GI 62 joint indicating dimension A (153 ± 1 mm between the small end of the gaiter and the machined face of the largest part of the yoke) with the blunt rod inserted under the gaiter.\n- 88601R: Diagram of pliers T.Av. 1034 jaws engaging the retaining clip."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "GI 69, T.Av. 944, FACOM U53T, 90387S, 90388S, 85933S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driveshaft, bearing gaiter, GI 69, T.Av. 944, FACOM U53T, triaxe, circlips, bearing assembly, soufflet de roulement, كوبلن, كاوتشة بلية كوبلن, بلية كوبلن, زرجينة, كبس",
+      "page_number": 404,
+      "section_title": "DRIVESHAFTS - Bearing gaiter (GI 69 seal) (29-24)",
+      "transcribed_text": "GI 69 seal | DRIVESHAFTS - Bearing gaiter | 29 (Page 29-24)\n\nSPECIAL TOOLING REQUIRED:\n- T.Av. 944: Mandrel for fitting bearing onto shaft\n\nREMOVAL\nNever use thinners to clean these components.\nDepending on the assembly, remove the circlips\nWith a press, extract the triaxe component by using a FACOM U53T type extractor tool.\nRemove the gaiter and bearing assembly in the same way as the triaxe component.",
+      "visual_description": "Three mechanical illustrations:\n- 90387S: Removing the circlip from the triaxe end of the shaft with circlip pliers.\n- 90388S: Press and extractor tool removing the triaxe component from the driveshaft.\n- 85933S: Press and knife-edge separator/extractor removing the gaiter and intermediate bearing assembly from the driveshaft."
+    }
+  ]
+}

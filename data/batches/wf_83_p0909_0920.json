@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_83_p0909_0920",
+  "chapter_or_system": "Instrument Panel",
+  "notes": "Visual agent ingestion: Instrument Panel, Dashboard & Level/Temp Sensors (p.909-920)",
+  "pages": [
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "ADAC, clear connector (instrument panel)",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, ADAC, fuel level, fuel gauge, needle receiver, fault finding, tableau de bord, jauge carburant, عداد البنزين, لوحة العدادات, فيشة العداد, كمبيوتر الرحلات",
+      "page_number": 909,
+      "section_title": "FAULT FINDING — NO FUEL LEVEL INFORMATION ON NEEDLE RECEIVER (TANK NOT EMPTY) AND RANGE VALUE DISPLAYED",
+      "transcribed_text": "WITH ADAC | INSTRUMENT PANEL / Instrument panel | 83\nFAULT FINDING\nNO FUEL LEVEL INFORMATION ON NEEDLE RECEIVER (TANK NOT EMPTY) AND RANGE VALUE DISPLAYED\n\nCheck that the clear connector of the instrument panel is correctly connected and check the condition of the connector terminals and wires.\n- correct -> Replace the instrument panel\n- faulty -> Repair. Does the indicator needle move?\n  - no -> Replace the instrument panel\n  - yes -> Correct",
+      "visual_description": "Diagnostic flowchart for ADAC-equipped instrument panels when the fuel level needle shows no information while the tank is not empty and ADAC range is still displayed. Four rectangular decision/action boxes linked by vertical arrows labeled 'correct', 'faulty', 'no', and 'yes', guiding inspection of the instrument panel clear connector terminals and wiring before replacing the instrument panel."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "ADAC, B1, B4, P15",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, ADAC, faulty range reading, fuel gauge, short-circuit, P15, passenger compartment connection unit, tableau de bord, autonomie, jauge carburant, كمبيوتر الرحلات, عداد البنزين, فيشة العوامة, علبة التوصيل الداخلية, قفلة أرضي",
+      "page_number": 910,
+      "section_title": "FAULT FINDING — FAULTY RANGE READING",
+      "transcribed_text": "WITH ADAC | INSTRUMENT PANEL / Instrument panel | 83\nFAULT FINDING\nFAULTY RANGE READING\n\nSwitch to fault finding sequence { Keep the ADAC reset/start signal/scroll button on the end of the windscreen wiper stalk pressed down and switch on the ignition.\n\nPress briefly on the button at the end of the windscreen wiper stalk to select the desired display.\n- Left branch (display: 58 with fuel pump icon): Maximum fuel level displayed although tank is not full.\n- Right branch (display: - -): No gauge fault detected\n\nCenter branch (...):\nGauge information short-circuit.\nDisconnect the gauge. Is the information given by the ADAC correct ?\n- yes -> Replace the gauge\n- no -> Check the insulation of track B1 of the gauge connector with respect to earth (Wiring side). Is it correct?\n  - yes -> Replace the gauge\n  - no -> Connector disconnected, check the insulation with respect to earth of track B4 on the black connector of the P15 connection (blue) located in the lower part of the passenger compartment connection unit. Is it correct?\n    - yes -> A\n    - no -> B",
+      "visual_description": "Diagnostic flowchart with two ADAC LCD display illustrations: left box shows '58' with a fuel pump icon (maximum fuel level displayed although tank is not full), right box shows '- -' (no gauge fault detected). Flowchart checks fuel gauge disconnection, insulation to earth of gauge connector track B1 (wiring side), and track B4 on the black connector of the P15 blue connection in the lower passenger compartment connection unit, branching to circled continuations A and B."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "ADAC, P16, track 6, track 5, clear connector (instrument panel)",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, ADAC, faulty range reading, P16, passenger compartment connection unit, clear connector, tableau de bord, unité de connexion habitacle, علبة التوصيل, فيشة العداد, قفلة, ضفيرة العوامة",
+      "page_number": 911,
+      "section_title": "FAULT FINDING — FAULTY RANGE READING (CONTINUED: A AND B)",
+      "transcribed_text": "WITH ADAC | INSTRUMENT PANEL / Instrument panel | 83\nFAULT FINDING\n\nBranch A:\nConnector disconnected. On the connection unit, check the insulation with respect to earth of track 6 of the white connector of the P16 roller holder (black) located in the upper part. Is it correct?\n- no -> Replace the passenger compartment connection unit.\n- yes -> White P16 connector on the connection unit and clear connector of the instrument panel disconnected, check the insulation with respect to earth of track 5 on the clear connector of the instrument panel. Is it correct?\n  - no -> Repair the wiring between the instrument panel connector and the passenger compartment connection unit.\n  - yes -> Replace the instrument panel.\n\nBranch B:\nRepair the wiring between the gauge connector and the passenger compartment connection unit wiring.",
+      "visual_description": "Continuation diagnostic flowchart from circled nodes A and B on page 910. Branch A tests earth insulation on track 6 of the white connector of the P16 black roller holder (upper part of the passenger compartment connection unit) and track 5 of the instrument panel clear connector; Branch B directs wiring repair between the fuel gauge connector and the passenger compartment connection unit wiring."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "ADAC, clear connector (instrument panel)",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, ADAC, fuel level needle, maximum, clear connector, fault finding, tableau de bord, jauge carburant, عداد البنزين, إبرة البنزين معلقة, فيشة العداد",
+      "page_number": 912,
+      "section_title": "FAULT FINDING — FUEL LEVEL RECEIVER NEEDLE STAYS ON MAXIMUM (IGNITION ON), TANK NOT FULL AND CORRECT RANGE READING",
+      "transcribed_text": "WITH ADAC | INSTRUMENT PANEL / Instrument panel | 83\nFAULT FINDING\nFUEL LEVEL RECEIVER NEEDLE STAYS ON MAXIMUM (IGNITION ON), TANK NOT FULL AND CORRECT RANGE READING\n\nCheck that the clear connector of the instrument panel is correctly connected and check the condition of the connector terminals and wires.\n- correct -> Replace the instrument panel.\n- faulty -> Repair. Does the needle return to the correct position?\n  - no -> Replace the instrument panel.\n  - yes -> Correct",
+      "visual_description": "Diagnostic flowchart for ADAC-equipped instrument panels when the fuel level needle remains at maximum with ignition on, tank not full, and ADAC range reading normal. Four rectangular boxes joined by arrows labeled 'correct', 'faulty', 'no', and 'yes' direct checking and repairing the instrument panel clear connector before replacing the panel."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "ADAC, R34, D2, track 13, track 50, track 4, clear connector (instrument panel)",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, ADAC, flashing dashes, fuel flow information, injection computer, R34, K engine, F engine, tableau de bord, tirets clignotants, débit carburant, كمبيوتر الرحلات, شرط بتومض, استهلاك الوقود, فيشة R34, كمبيوتر الحقن",
+      "page_number": 913,
+      "section_title": "FAULT FINDING — SEVERAL FUNCTIONS REPLACED BY FLASHING DASHES *",
+      "transcribed_text": "WITH ADAC | INSTRUMENT PANEL / Instrument panel | 83\nFAULT FINDING\nSEVERAL FUNCTIONS REPLACED BY FLASHING DASHES *\n\nSwitch to fault finding sequence { Keep the ADAC reset/start signal/scroll button on the end of the windscreen wiper stalk pressed down and switch on the ignition.\n\nPress briefly on the button at the end of the windscreen wiper stalk to select the desired display.\nEngine running:\n- Left display: 0.0 (Instantaneous flow in litres/hour.)\n- Right display: _ d (Flow information fault detected.)\nand -> Break in flow information.\nCheck the condition of the connector on the injection computer as well as the clear connector on the instrument panel and their connection.\nCheck the continuity and insulation of the flow information line between the injection computer track 13 (F engines) or track 50 (K engine) and track D2 on the blue module of connection R34 (dashboard/engine) then between track D2 and track 4 of the clear connector on the instrument panel.\n\n* Except diesel.",
+      "visual_description": "Diagnostic flowchart with two ADAC LCD display illustrations: '0.0' (instantaneous fuel flow in litres/hour with engine running) and '_ d' (flow information fault detected), diagnosing a break in fuel flow information. Sequential boxes trace the line from injection computer track 13 (F engines) or track 50 (K engine) to track D2 on the blue module of connection R34 (dashboard/engine), then to track 4 of the instrument panel clear connector."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "ADAC, R34, D2, track 13, track 50, track 4, clear connector (instrument panel)",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, ADAC, flashing dashes, temporary fault, fuel flow information, 16 kilometres, R34, K engine, F engine, tableau de bord, défaut fugitif, كمبيوتر الرحلات, شرط بتومض, عطل مؤقت, فيشة R34",
+      "page_number": 914,
+      "section_title": "FAULT FINDING — SEVERAL FUNCTIONS REPLACED BY FLASHING DASHES * (TEMPORARY FAULT)",
+      "transcribed_text": "WITH ADAC | INSTRUMENT PANEL / Instrument panel | 83\nFAULT FINDING\nSEVERAL FUNCTIONS REPLACED BY FLASHING DASHES *\n\nSwitch to fault finding sequence { Keep the ADAC reset/start signal/scroll button on the end of the windscreen wiper stalk pressed down and switch on the ignition.\n\nPress briefly on the button at the end of the windscreen wiper stalk to select the desired display.\nEngine running:\n- Left display: 10.6 (Instantaneous flow in litres/hour.)\n- Right display: _ d (Flow information fault detected.)\nand -> Temporary fault. Flow information fault for more than 16 consecutive kilometres.\nCheck the condition of the connector on the injection computer as well as the clear connector on the instrument panel and their connection.\nCheck the continuity and insulation of the flow information line between the injection computer track 13 (F engines) or track 50 (K engine) and track D2 on the blue module of connection R34 (dashboard/engine) then between track D2 and track 4 of the clear connector on the instrument panel.\n\n* Except diesel.",
+      "visual_description": "Diagnostic flowchart with two ADAC LCD display illustrations: '10.6' (instantaneous fuel flow in litres/hour with engine running) and '_ d' (flow information fault detected), identifying a temporary flow information fault lasting more than 16 consecutive kilometres. Boxes trace the continuity and insulation check between injection computer track 13 (F engines) or track 50 (K engine), track D2 on the blue module of R34 (dashboard/engine), and track 4 of the instrument panel clear connector."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "99299S, ADAC, A, B1, B2",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "instrument panel, speed information, speedometer, mileometer, ADAC, Hall effect sensor, vehicle speed sensor, pinout, capteur de vitesse, compteur, حساس السرعة, عداد السرعة, فيشة حساس السرعة",
+      "page_number": 915,
+      "section_title": "SPEED INFORMATION / CONNECTION",
+      "transcribed_text": "WITH ADAC | INSTRUMENT PANEL / Instrument panel | 83\nSPEED INFORMATION\nThe instrument panel (speedometer, mileometer and ADAC) receive the vehicle speed information from an electronic Hall effect sensor.\nThis information is also sent to some electronic units (injection computer).\nCONNECTION\n[Diagram 99299S]\nPinout table:\nTrack | Allocation\nA | + 12 volts after ignition\nB1 | Vehicle speed information\nB2 | Earth\n\n* For vehicles fitted with an instrument panel with ADAC",
+      "visual_description": "Technical line drawing (ref. 99299S) of the electronic Hall-effect vehicle speed sensor shown horizontally, detailing its 3-pin rectangular connector shroud on the left, hex section, cylindrical body with seal grooves, and drive tang at the right end. Below the drawing is a 3-row connector pinout table mapping tracks A (+12V after ignition), B1 (vehicle speed information), and B2 (earth)."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "98918S, Connector A (clear), Connector B (brown), ADAC, ABS",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "instrument panel, connection, pinout, Connector A clear, Connector B brown, fuel flow, fuel gauge, oil level sensor, immobiliser, airbag, ABS, fog lights, nivocode, tableau de bord, affectation voies, فيشة العداد, تخطيط بنات العداد, لمبة الإيموبلايزر, لمبة الايرباج, لمبة ABS",
+      "page_number": 916,
+      "section_title": "CONNECTION (in more detail) — Connector A (clear) & Connector B (brown)",
+      "transcribed_text": "INSTRUMENT PANEL / Instrument panel | 83\nCONNECTION (in more detail)\n[Diagram 98918S]\n\nConnector A (clear)\nTrack | Allocation\n1 | + after ignition\n2 | Instrument panel lighting\n3 | Earth\n4 | Fuel flow information\n5 | Fuel gauge information\n6 | Coolant temperature warning light\n7 | Fuel level warning light\n8 | Fuel gauge earth\n9 | + oil level sensor\n10 | - oil level sensor\n\nConnector B (brown)\nTrack | Allocation\n1 | Handbrake tell-tale and nivocode tell-tale\n2 | ADAC reset / scroll\n3 | Engine immobiliser warning light\n4 | Airbag warning light\n5 | Not used\n6 | ABS warning light\n7 | Screen wash minimum level warning light\n8 | Left hand indicator tell-tale\n9 | Rear fog lights tell-tale\n10 | Front fog lights tell-tale",
+      "visual_description": "Technical line drawing (ref. 98918S) of the rear face of the instrument panel assembly showing its arched housing, warning-lamp bulb sockets distributed along the upper and lower arcs, central connector block/module area, and left and right 10-way edge connectors. Below are two side-by-side 10-pin connector allocation tables for Connector A (clear) and Connector B (brown)."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "Connector C (black), Connector D (grey)",
+      "has_illustration": false,
+      "has_wiring_diagram": true,
+      "keywords": "instrument panel, pinout, Connector C black, Connector D grey, speed information, rev counter, coolant temperature, oil pressure, battery charge, preheating, catalytic converter, brake pad wear, tableau de bord, compte-tours, فيشة العداد, بنات العداد, عداد RPM, حرارة الموتور, لمبة البطارية, لمبة الزيت",
+      "page_number": 917,
+      "section_title": "Connector C (black) & Connector D (grey)",
+      "transcribed_text": "INSTRUMENT PANEL / Instrument panel | 83\n\nConnector C (black)\nTrack | Allocation\n1 | Speed information\n2 | Dipped beam headlights tell-tale\n3 | Main beam headlights tell-tale\n4 | Right hand indicator tell-tale\n5 | Earth\n6 | Heated rear screen tell-tale\n7 | Catalytic converter fault warning light\n8 | Heated windscreen tell-tale\n9 | Brake pad wear warning light\n10 | + after ignition\n\nConnector D (grey)\nTrack | Allocation\n1 | Coolant temperature indicator\n2 | Oil pressure warning light\n3 | Battery charge warning light\n4 | + before ignition (printed with faint horizontal bar as 'l before ignition')\n5 | Not used\n6 | Rev counter\n7 | Electronic fault warning light (various computers)\n8 | Electronic fault warning light (various computers)\n9 | Not used\n10 | Preheating warning light",
+      "visual_description": "Two 10-track connector pinout tables continuing the instrument panel wiring allocation from page 916: Connector C (black), tracks 1–10 (speed, lighting tell-tales, earth, heated screens, catalytic converter, brake pad wear, + after ignition), and Connector D (grey), tracks 1–10 (coolant temp gauge, oil pressure, battery charge, + before ignition, rev counter, electronic fault warning lights, preheating)."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "XR25, G2, E7J, K7M, R34, B5, track 12, track 48, track 43, track 6, grey connector (instrument panel)",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, rev counter, tachometer, XR25, pulse generator, injection computer, R34, E7J, K7M, F engines, compte-tours, عداد RPM, عداد الآر بي إم, جهاز XR25, فيشة R34, كمبيوتر الحقن",
+      "page_number": 918,
+      "section_title": "FAULT FINDING — REV COUNTER DOES NOT WORK",
+      "transcribed_text": "INSTRUMENT PANEL / Instrument panel | 83\nFAULT FINDING\nREV COUNTER DOES NOT WORK\n\nUse the XR25 test kit as a pulse generator (e.g.: G2) on track 12 (E7J engine) or 48 (K7M engine) or 43 (F engines) of the injection computer connector.\nDoes the needle move on the instrument panel?\n- yes -> Replace the injection computer.\n- no -> Check the continuity and the insulation of the rev counter information wire between track 12 (E7J engine) or 48 (K7M engine) or 43 (F engines) of the injection computer connector and track B5 on the black module of connector R34 then the continuity between track B5 and track 6 of the grey connector on the instrument panel\n  - faulty -> Repair.\n  - correct (clipped as 'corre') -> Check that the connector on the instrument panel and its pins are in good condition\n    - faulty -> Repair.\n    - correct -> Replace the instrument panel.",
+      "visual_description": "Diagnostic flowchart for a non-functioning rev counter. Instructs using the XR25 test kit as a pulse generator (e.g. G2) on injection computer connector track 12 (E7J), 48 (K7M), or 43 (F engines), and tracing continuity/insulation via track B5 on the black module of R34 to track 6 on the instrument panel grey connector."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "R34, C5, C4, A, B1, track 9, track 10, clear connector (instrument panel)",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, oil level receiver, oil level sensor, ohmmeter, resistance, 7 to 15 ohm, R34, clear connector, niveau d'huile, sonde niveau huile, حساس مستوى الزيت, مقاس الزيت الإلكتروني, مقاومة, فيشة R34, فيشة العداد",
+      "page_number": 919,
+      "section_title": "FAULT FINDING — OIL LEVEL RECEIVER NOT WORKING CORRECTLY",
+      "transcribed_text": "INSTRUMENT PANEL / Instrument panel | 83\nFAULT FINDING\nOIL LEVEL RECEIVER NOT WORKING CORRECTLY\n\nOil level sensor disconnected or in short-circuit\notherwise\nCheck using an ohmmeter:\n- the resistance of the oil level sensor (between tracks A and B1 of the sensor connector): correct value 7 to 15 Ω,\n- the continuity and the insulation of the oil level lines:\n  • between track B1 of the sensor connector and track C5 on the grey module of connector R34 (dashboard/engine) then between track C5 and track 9 of the clear connector of the instrument panel,\n  • between A of the sensor connector and track C4 on the grey module of connector R34 then between track C4 and track 10 of the clear connector of the instrument panel.",
+      "visual_description": "Diagnostic flowchart with three stacked rectangular boxes detailing ohmmeter checks for a faulty oil level receiver: specifies oil level sensor resistance (7 to 15 Ω between tracks A and B1) and continuity/insulation checks through the grey module of R34 (C5 to clear connector track 9; C4 to clear connector track 10)."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "R34, B6, track 1, track 2, grey connector (instrument panel)",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, coolant temperature, engine coolant temperature sensor, R34, grey connector, K engine, E engine, F engine, température eau, sonde température, حساس الحرارة, عداد الحرارة, فيشة R34, فيشة العداد",
+      "page_number": 920,
+      "section_title": "FAULT FINDING — NO ENGINE COOLANT TEMPERATURE INFORMATION",
+      "transcribed_text": "INSTRUMENT PANEL / Instrument panel | 83\nFAULT FINDING\nNO ENGINE COOLANT TEMPERATURE INFORMATION\n\nCheck that the sensor is correctly connected and check the condition of the connector terminals and wires.\n- faulty -> Repair.\n- correct -> Ignition on, earth track 1 (E and K engines) or track 2 (F engine) of the coolant temperature sensor connector. Does the needles rise to the maximum value?\n  - yes -> Replace the sensor.\n  - no -> Check the continuity of the line between track 1 (E and K engines) or track 2 (F engines) of the sensor connector and track B6 on the black module of connection R34 (engine/dashboard) then between track B6 and track 1 of the grey connector of the instrument panel.\n    - faulty -> Repair the connections and the link.\n    - correct -> Check the condition of the instrument panel connector and its pins.\n      - faulty -> Repair.\n      - correct -> Replace the instrument panel",
+      "visual_description": "Diagnostic flowchart for missing engine coolant temperature gauge indication. Guides checking sensor connection, earthing track 1 (E and K engines) or track 2 (F engine) at the coolant temperature sensor connector with ignition on to test gauge needle sweep, and checking continuity via track B6 on the black module of R34 to track 1 of the instrument panel grey connector."
+    }
+  ]
+}

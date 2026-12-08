@@ -1,0 +1,51 @@
+{
+  "batch_id": "wf_38_p0623_0626",
+  "chapter_or_system": "Brakes / ABS",
+  "notes": "Visual agent ingestion: Brakes & ABS (Electronically Controlled Hydraulic Systems) (p.623-626)",
+  "pages": [
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, G03*, G04*, G05*, G06*, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS, hydraulic assembly, pump noise, pipe vibration, rubber mounting blocks, XR25, G03*, G04*, G05*, G06*, Chart 14, brakes, freins, bruit pompe ABS, bloc hydraulique, فرامل, ABS, صوت طلمبة ABS, مواسير الفرامل, قواعد مطاطية, كشف أعطال, جهاز XR25",
+      "page_number": 623,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Fault charts - Chart 14: FAULTS NOTED DURING BRAKING WITH ABS REGULATION - Noise from the pump, pipes or hydraulic assembly",
+      "transcribed_text": "38 | ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS | Fault-finding - Fault charts\n\nChart 14 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION: Noise from the pump, pipes or hydraulic assembly\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\n- Vibration of the assembly: check the rubber mounting blocks for the assembly are fitted and are in good condition\n- Vibration of the pipes: check that the pipes are correctly clipped into their mountings and there is no contact between pipes or between pipes and the bodywork.\nTo determine the source of the noise, use functions G03*, G04*, G05* and G06* on the XR25.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\n\nRef: B64641.0",
+      "visual_description": "Text-based diagnostic fault chart page (Chart 14) with a shaded NOTES header box, a double-bordered instruction box listing physical inspection steps for hydraulic assembly rubber mounting blocks and brake pipe clipping/clearances, and a bottom AFTER REPAIR box. No mechanical illustrations or electrical schematics are present."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS warning light, computer disconnected, shunt, track 16, track 24, ABS earth, continuity, Chart 15, XR25, voyant ABS, calculateur débranché, لمبة ABS, فيشة كمبيوتر ABS, شانت, أرضي ABS, فحص استمرارية, كشف أعطال",
+      "page_number": 624,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Fault charts - Chart 15: OTHER CASES - ABS warning light does not illuminate, computer disconnected",
+      "transcribed_text": "38 | ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS | Fault-finding - Fault charts\n\nChart 15 | OTHER CASES: ABS warning light does not illuminate, computer disconnected\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nDisconnect the ABS computer.\nCheck for the shunt between tracks 16 and 24 on the computer connector.\nEnsure continuity between track 24 on the computer connector and the ABS earth.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\n\nRef: B64641.0",
+      "visual_description": "Text-based diagnostic fault chart page (Chart 15) containing a top chart title table, a shaded NOTES box, a double-bordered instruction box detailing connector track checks (tracks 16 and 24 and ABS earth continuity), and a bottom AFTER REPAIR box. No illustrations or wiring diagrams are drawn on this page."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, ISO S8, R36, R254, R255, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "no communication, ABS computer, XR25, ISO interface S8, battery voltage, 5 A fuse, R36, R254, R255, diagnostic socket, earth, track 24, track 25, track 33, track 16, track 5, track 20, track 15, track 6, track 7, Chart 16, pas de dialogue calculateur ABS, ضفيرة, فيشة كشف الأعطال, كمبيوتر ABS, فيوز 5 أمبير, أرضي, انقطاع اتصال",
+      "page_number": 625,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Fault charts - Chart 16: OTHER CASES - No communication with ABS computer",
+      "transcribed_text": "38 | ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS | Fault-finding - Fault charts\n\nChart 16 | OTHER CASES: No communication with ABS computer\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\n[Flowchart Step 1]\nEnsure the XR25 is not faulty by trying to communicate with the computer on another vehicle.\nCheck the ISO interface is set to position S8, that the latest XR25 cassette and the correct access code are being used.\nCheck the battery voltage and carry out any operations necessary to ensure a correct voltage is obtained (9.5 volts < Battery voltage < 18.5 volts).\n\n[Flowchart Step 2]\nCheck the presence and condition of the ABS fuse in the passenger compartment connection unit (5 A).\nCheck the connection of the computer connector and the condition of its connections.\nCheck the connection of the 14 track connection R36 ABS / Dashboard (R254 + R255 for RHD) in the scuttle panel near the battery and check the condition of the connections.\nCheck the ABS earths (tightness of the two earth bolts above the hydraulic assembly).\nCheck the computer is correctly fed:\n- earth on tracks 25 and 24 of the 25 track connector,\n- + after ignition on track 33 of the 25 track connector.\n\n[Flowchart Step 3]\nCheck the diagnostic socket is correctly fed:\n- + before ignition on track 16,\n- earth on track 5.\nCheck the continuity and insulation of the lines between the diagnostic socket / ABS computer:\n- between track 20 on the computer connector and track 15 on the diagnostic socket,\n- between track 6 on the computer connector and track 7 on the diagnostic socket.\n\n[Flowchart Step 4]\nIf dialogue still cannot be established after these tests, replace the ABS computer.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\n\nRef: B64641.0",
+      "visual_description": "Vertical diagnostic flowchart page (Chart 16) with four sequential rectangular text boxes linked by vertical connector lines, accompanied by a shaded NOTES box at the top and a shaded AFTER REPAIR box at the bottom. Specifies test thresholds (9.5 V to 18.5 V), fuse rating (5 A), intermediate connectors (R36, R254, R255), earth bolts above hydraulic assembly, and pin-to-pin diagnostic continuity checks between the ABS computer connector and diagnostic socket. No mechanical illustrations or circuit schematics are present."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "G03*, G04*, G05*, G06*, G0X*, G08*, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "command modes, solenoid valves, hydraulic testing, pump motor, G03*, G04*, G05*, G06*, G08*, locking unlocking cycles, XR25, électrovannes, moteur pompe, modes de commande, اختبار صمامات ABS, موتور طلمبة ABS, كشف أعطال فرامل, أوامر تشغيل",
+      "page_number": 626,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Assitance - USING THE COMMAND MODES",
+      "transcribed_text": "38 | ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS | Fault-finding - Assitance\n\nUSING THE COMMAND MODES\n\nOperating the solenoid valves for hydraulic testing : G03* to G06*\n\nLift the vehicle so the wheels may be turned and check they are free to move.\nHold the brake pedal down to prevent the wheel being tested from turning when rotated by hand (do not apply too great a pressure to the pedal - ensure the wheel is at the locking limit).\n\nEnter G0X* ---> 10 locking / unlocking cycles should be noted at the wheel concerned.\n\nOperating the pump motor: G08*\n\nEnter G08* ---> The motor should operate for 2 seconds.\n\nRef: B64641.0",
+      "visual_description": "Plain text diagnostic assistance page under section 'Fault-finding - Assitance' showing command mode test procedures with solid right-pointing arrows linking XR25 commands (G0X* and G08*) to expected actuator responses. No illustrations or wiring diagrams are present."
+    }
+  ]
+}

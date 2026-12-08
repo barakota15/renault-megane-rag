@@ -1,0 +1,40 @@
+{
+  "batch_id": "wf_40_ph2_p1914_1916",
+  "chapter_or_system": "General / Phase 2",
+  "notes": "Visual agent ingestion: Phase 2 Body & K4M Engine Identification Table (p.1914-1916)",
+  "pages": [
+    {
+      "chapter_or_system": "General / Phase 2",
+      "component_codes": "15309R, 40-1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Renault Megane I Phase 2, Estate, Break, dimensions, length 4.437m, height 1.420m, front track 1.450m, rear track 1.440m, width 1.698m, body dimensions, dimensions en mètres, أبعاد السيارة، طول، عرض، ارتفاع، رينو ميجان",
+      "page_number": 1914,
+      "section_title": "GENERAL Dimensions",
+      "transcribed_text": "GENERAL\nDimensions\n40\n\nDimensions in metres\n\nSide view overall length: 4,437\nHeight: 1,420*\nFront view track width: 1,450\nFront view overall width: 1,698\nRear view track width: 1,440\nDiagram ref: 15309R\n\n* Unladen.\n\n40-1",
+      "visual_description": "Technical dimension drawing (ref 15309R) of the Renault Mégane I Phase 2 Estate/Break body with three orthographic views: a left-side profile at the top showing overall length 4,437 m; a front view at bottom-left showing front track width 1,450 m, overall body width excluding mirrors 1,698 m, and unladen height 1,420* m; and a rear view at bottom-right showing rear track width 1,440 m."
+    },
+    {
+      "chapter_or_system": "General / Phase 2",
+      "component_codes": "KA0M, KA0V, KA0W, KA0D, KA04, KA0B, KA0J, VA0J, KA05, VA05, KA0N, VA0N, KA01, VA01, E7J, K4J, K4M, F8Q, F9Q, 40-2",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "K4M, 1.6 16V, KA04, KA0B, E7J, K4J, F8Q, F9Q, engine identification, compression ratio 10/1, multipoint injection, 1598 cm3, idle speed, unleaded 95 98, rim 6.0 J 15, tyres 185/60 R 15, tyre pressure 2.2 2.0 bar, wheel nut torque 9 daN.m, rim run-out 1.2 mm, moteur, identification, ضغط الكاوتش، عزم ربط صواميل العجل، محرك K4M، جنوط، كاوتش",
+      "page_number": 1915,
+      "section_title": "GENERAL Engine and equipment / Identification",
+      "transcribed_text": "GENERAL\nEngine and equipment\n40\n\nTable: Engine\nVehicle type | Version | Engine Type | Ratio | Injection | Capacity (cm³) | Idle speed (rpm) | Fuel type\nKA0M, KA0V | 1.4 l | E7J | 9.5/1 | Multipoint | 1390 | Non-adjustable | Unleaded 95 or 98 (1)\nKA0W, KA0D | 1.4 l 16 V | K4J | 10/1 | Multipoint | 1390 | Non-adjustable | Unleaded 95 or 98 (1)\nKA04, KA0B | 1.6 l 16 V | K4M | 10/1 | Multipoint | 1598 | Non-adjustable | Unleaded 95 or 98 (1)\nKA0J, VA0J | 1.9 l D | F8Q | 21.5/1 | Indirect | 1870 | 825±50 | Diesel\nKA05, VA05, KA0N, VA0N, KA01, VA01 | 1.9 l Dti | F9Q Turbo | 18.3/1 | Direct | 1870 | 850±50 Non-adjustable | Diesel\n\n(1) If necessary, unleaded fuel with an octane rating of 91 may be used.\n\nIdentification\n\nTable: Wheels and Tyres\nVehicle | Rim | Tyres | Tyre inflation pressure - cold (bar) (1) Front | Rear\nKA0M/KA0V, KA0W/KA0D | 5.5 J 14 | 175/70 R 14 | 2.2 | 2.0\nKA04/KA0B | 6.0 J 15 | 185/60 R 15 | 2.2 | 2.0\nKA0J/VA0J | 6.0 J 15 | 175/70 R 14 | 2.2 | 2.0\nKA0N/VA0N, KA05/VA05, KA01/VA01 | 6.0 J 15 | 185/60 R 15 | 2.2 | 2.0\n\n(1) Fully laden and motorway use.\n\nTightening torque for wheel nuts : 9 daN.m\nRim run-out: 1.2 mm\n\n40-2",
+      "visual_description": "Two structured identification and specification tables with no illustrations or schematics. The upper Engine table lists Phase 2 Estate/Van vehicle types (KA0M/KA0V, KA0W/KA0D, KA04/KA0B, KA0J/VA0J, KA05/VA05/KA0N/VA0N/KA01/VA01) with engine types (E7J, K4J, K4M, F8Q, F9Q Turbo), compression ratios, injection types, capacities, idle speeds, and fuel requirements. The lower Identification table specifies rim sizes, tyre sizes, cold inflation pressures (Front 2.2 bar, Rear 2.0 bar), wheel nut tightening torque (9 daN.m), and rim run-out (1.2 mm)."
+    },
+    {
+      "chapter_or_system": "General / Phase 2",
+      "component_codes": "11644R1, CAA11538R8, 40-3",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "bodywork symbols, panel butt welding joint, spot weld, unpicking with grinder, weldable mastic, spot welding, panel thickness e=1+1, section diagrams F G H I J, carrosserie, symboles, soudure par point, سمكرة، رموز اللحام، لحام بنطة، معجون لحام، صاروخ، سمك الصاج",
+      "page_number": 1916,
+      "section_title": "GENERAL Using symbols",
+      "transcribed_text": "GENERAL\nUsing symbols\n40\n\nLeft column:\nDiagram ref: 11644R1 (cut sections labeled F, G, H, I, J)\nThe above diagram shows parts on the vehicle for which a section of the panel butt welding joint is shown by the diagrams which follow.\nThis dashed line shows the centre line of the sections\nThe point shows the exact position of the weld join\nF - G - H - I - J: This letter designates the drawing corresponding to the section (It is given in one of the upper corners of each drawing )\nDiagram G (ref CAA11538R8): part callouts 7, 1; e = 1+1; operation sequence icons below with spot welding symbol labeled 1.\n\nRight column:\nThe following indications are found in the section diagrams :\n[black bar] The part in black is the one which will be removed in the operation\n1 and 7: are the part numbers corresponding to the list on the introduction page\ne = 1 + 1: are the thicknesses (in mm) of the panels affected by the spot weld\n[hollow arrow] This arrow on the diagram designates the access point for the unpicking of spot welds (see specific cases)\nIt also indicates the logical sequence of operations in the symbols which follow each diagram.\n\nExample :\nplace of operation and logical sequence\n- unpicking with grinder\n- weldable mastic\n- spot welding\n\n40-3",
+      "visual_description": "Body repair symbol key page containing three technical illustrations: at top-left, a rear quarter/taillamp aperture panel drawing (11644R1) marked with dashed section lines F, G, H, I, and J; at bottom-left, an example cross-section G (CAA11538R8) showing panel 7 and black-shaded removable panel 1 with thickness e = 1+1, a hollow access arrow, and two sequence icons underneath (grinder unpicking and spot welding); and on the right, symbol explanations for black-shaded removable parts, part numbers (1 and 7), panel thickness (e = 1 + 1), hollow access/sequence arrows, and a three-step operation example (unpicking with grinder, weldable mastic, spot welding)."
+    }
+  ]
+}

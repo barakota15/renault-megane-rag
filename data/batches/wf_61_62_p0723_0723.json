@@ -1,0 +1,18 @@
+{
+  "batch_id": "wf_61_62_p0723_0723",
+  "chapter_or_system": "HVAC / Air Conditioning",
+  "notes": "Visual agent ingestion: Heating & Air Conditioning (HVAC / Compressor / Blower) (p.723-723)",
+  "pages": [
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99597R1, 96175S, E7J",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, electrical control, engine connection unit, fuse box, relay box, air conditioning diode, engine functions fuse, engine functions safety fuse, air conditioning fan fuse, pump injection relay, fan slow speed relay, fan high speed relay, antipercolation relay, PTC heater relay, E7J, altimetric correction, injection locking relay, reversing light fuse, automatic transmission fuse, resistance 0.28 ohm, cooling fan resistor, coolant reservoir, climatisation, commande électrique, boîtier interconnexion moteur, résistance 0.28 ohm, motoventilateur, relais, fusible, علبة فيوزات الحوض, علبة كتاوت الموتور, دايود التكييف, كتاوت مروحة التكييف, سرعة بطيئة, سرعة عالية, مقاومة مروحة التبريد, مقاومة 0.28 أوم, قربة المياه, فيوز فتيس أوتوماتيك, فيوز مارشيدير, تكييف ميجان 1",
+      "page_number": 723,
+      "section_title": "AIR CONDITIONING — Electrical control (ENGINE CONNECTION UNIT / RESISTANCE 0.28 Ω)",
+      "transcribed_text": "AIR CONDITIONING\nElectrical control\n62\n\nENGINE CONNECTION UNIT\nThis is located on the left hand side of the vehicle, near to the coolant reservoir.\n\n1 - Air conditioning diode\n2 - Engine functions fuse\n3 - Engine functions safety fuse\n4 - Air conditioning fan fuse\n5 - Relay for pump/injection (petrol) or heating (diesel)\n6 - Fan slow speed relay\n7 - Antipercolation relay (petrol)\n8 - PTC heater relay (petrol E7J)\n9 - Altimetric correction (diesel)\n10 - Relay not used\n11 - Fan high speed relay\n12 - Injection locking relay\n13 - Reversing light fuse\n14 - + after ignition automatic transmission fuse\n15 - Not used\n\nRESISTANCE 0.28 Ω\nThis is mounted on the engine cooling fan mounting.",
+      "visual_description": "Two-column layout under section header \"AIR CONDITIONING / Electrical control\" with chapter number \"62\" in a top-right box.\nLeft column (\"ENGINE CONNECTION UNIT\"): Line-art technical illustration (ref. 99597R1) showing the engine bay fuse and relay box located on the left-hand side of the engine compartment right next to the coolant expansion reservoir and left strut tower. Callout numbers 1–15 identify fuses, relays, and the diode inside the open box: 14, 13, 12 along the top rear row; 15, 8, 7, 6, 5, 1, 2 along the left/center rows; 9, 10, 11, 4 along the right side; and 3 pointing to a large fuse at the bottom front edge near the wiring harness bundle.\nRight column (\"RESISTANCE 0.28 Ω\"): Line-art technical illustration (ref. 96175S) showing an angled engine-bay view beside a large curved radiator/coolant hose, corrugated wiring conduit, and adjacent components, indicating the 0.28 Ω blower/cooling fan resistor mounted on the engine cooling fan shroud/mounting with its electrical connector."
+    }
+  ]
+}

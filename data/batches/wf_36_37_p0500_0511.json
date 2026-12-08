@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_36_37_p0500_0511",
+  "chapter_or_system": "Steering",
+  "notes": "Visual agent ingestion: Steering Assembly, Power Steering & Mechanical Controls (p.500-511)",
+  "pages": [
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "83920R, 1, A, SMI",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, steering pushrod, rack play, SMI steering, adjusting nut, Allen key, direction, poussoir de direction, jeu crémaillère, ضبط دودة الدركسيون, بلي الدركسيون, طقطقة الدركسيون, علبة الدركسيون",
+      "page_number": 500,
+      "section_title": "STEERING ASSEMBLY - Steering pushrod (36)",
+      "transcribed_text": "STEERING ASSEMBLY\nSteering pushrod\n36\n\nADJUSTMENT\nIf the steering pushrod is noisy, before replacing the steering unit, ensure the pushrod is correctly adjusted.\n\n1. Determining the source of the noise\nTake hold of the steering rack on the pushrod side and check for transverse play (up - down). Movement followed by a click means the pushrod is clicking.\n\n2. Adjustment for SMI steering\nRelease the adjusting nut (1) straightening the folded over sections (A) of the collar on the nut.\nTighten the adjusting nut by 2 notches using a 10 mm Allen key.\nCheck to see if the steering wheel returns to the centre point while driving.\nMaximum adjustment : 3 notches.\nLock the nut in two lugs opposite each other by folding down the collar on the nut.",
+      "visual_description": "Technical line-art diagram (ref 83920R) on the right side of the page showing the steering rack housing and universal joint area. Upper view highlights the pushrod adjusting nut (1) with a hexagonal Allen socket in the center, positioned above the corrugated steering rack boot. A curved arrow points down to an enlarged detail view of the adjusting nut, showing two arrows (A) pointing to the opposite folded-over locking collar tabs/lugs around the perimeter of the nut."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "99504S, 9844351, FACOM D115",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, steering column, tightening torques, steering wheel bolt, universal joint eccentric bolt, mounting nuts, FACOM D115, horn assembly, colonne de direction, couple de serrage, volant, عمود الدركسيون, طارة الدركسيون, عزم ربط, صامولة عمود الدركسيون, زمارة الطارة",
+      "page_number": 501,
+      "section_title": "STEERING ASSEMBLY - Steering column (36)",
+      "transcribed_text": "STEERING ASSEMBLY\nSteering column\n36\n\nThe steering column is sold as a complete unit. No separate parts are available.\n\nTIGHTENING TORQUES (in daN.m)\n- Steering wheel bolt: 4.5\n- Steering column universal joint eccentric bolt: 2.5\n- Steering column mounting nuts: 2\n\nREMOVAL\nDisconnect the battery.\nSet the vehicle's wheels straight.\nRemove the steering wheel in the following manner.\n\nWithout the airbag option\nRelease the horn assembly from the steering wheel using a tool of type FACOM D115.",
+      "visual_description": "Top illustration (ref 99504S) shows a complete steering column assembly as a single unit, including upper splined shaft, tilt/adjustment lever, mounting brackets, lower shaft, and bulkhead sealing boot/gaiter. Bottom-right illustration (ref 9844351) shows a cross-sectional/side detail of releasing the horn pad behind the steering wheel hub using an angled hook-type tool (FACOM D115) rather than a flat screwdriver (shown crossed out with an X), with an arrow indicating prying motion."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "98839S, 98718S, 98843R1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, steering column, steering wheel, horn assembly, airbag cushion, pyrotechnic systems, half cowling, colonne de direction, coussin airbag, volant, demontage, طارة الدركسيون, ايرباج الطارة, فيشة الايرباج, فك الطارة, غطاء الدركسيون",
+      "page_number": 502,
+      "section_title": "STEERING ASSEMBLY - Steering column (36)",
+      "transcribed_text": "STEERING ASSEMBLY\nSteering column\n36\n\nDisconnect and remove the horn assembly.\nRemove:\n- the steering wheel bolt (this MUST be renewed on refitting),\n- the steering wheel.\n\nWith the airbag option\nIMPORTANT: do not handle the pyrotechnic systems (airbag and pretensioners) near to a source of heat or a naked flame; there is a risk they may be triggered. Removal and refitting must be carried out by a specialist.\n\nRemove:\n- the airbag cushion, mounted by two bolts behind the steering wheel and disconnect the airbag connector (white) and the horn control connector,\n- the steering wheel bolt (this MUST be renewed on refitting),\n- the steering wheel.\n\nRemove:\n- the half cowling under the steering wheel (three bolts),",
+      "visual_description": "Three technical drawings: top-left (ref 98839S) shows the non-airbag steering wheel with the circular horn assembly pulled outward and its wiring connector visible; top-right (ref 98718S) shows the airbag-equipped steering wheel with the central airbag cushion lifted up, exposing the rear white airbag connector and horn wiring inside the steering wheel hub; bottom-right (ref 98843R1) shows the underside of the steering column cowling with three vertical arrows indicating the three mounting bolts for the lower half cowling."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "98844R1, 98842R1, 98863R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, steering column, lower steering column cover, half cowling, stalk assembly, dashboard bolts, connectors, cache colonne, commodos, فيش الدركسيون, دراعات الاشارات, فك عمود الدركسيون, طبلون",
+      "page_number": 503,
+      "section_title": "STEERING ASSEMBLY - Steering column (36)",
+      "transcribed_text": "STEERING ASSEMBLY\nSteering column\n36\n\n- the lower steering column cover (two bolts),\n- the steering wheel half cowling (two bolts),\n- the stalk assembly (one bolt).\nDisconnect the connectors.\nRemove the two bolts mounting the dashboard to the steering column.",
+      "visual_description": "Three line-art diagrams showing the steering column area beneath the instrument cluster: top-left (ref 98844R1) shows two upward arrows pointing to the two bolts securing the lower steering column cover; bottom-left (ref 98842R1) shows an arrow pointing to the single central retaining bolt for the stalk/combination switch assembly; top-right (ref 98863R) shows two downward arrows pointing to the two bolts mounting the dashboard/instrument carrier to the upper steering column bracket, with disconnected wiring harness plugs hanging below."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "98864R, 98869R, 98863R2, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, steering column, rubber protector, universal joint eccentric bolt, ignition switch, bulkhead gaiter, cardan de direction, soufflet de tablier, صليبة الدركسيون, كاوتشة الصليبة, كونتاكت, مسمار الصليبة, عمود الدركسيون",
+      "page_number": 504,
+      "section_title": "STEERING ASSEMBLY - Steering column (36)",
+      "transcribed_text": "STEERING ASSEMBLY\nSteering column\n36\n\nPush the rubber protector towards the steering box and remove the steering column universal joint eccentric bolt.\nRemove the two mounting bolts and the two mounting nuts for the steering column.\nRelease:\n- the column after disconnecting the ignition switch,\n- the bulkhead gaiter (A) and remove it with the steering column.",
+      "visual_description": "Three illustrations: top-left (ref 98864R) shows the engine-bay/brake-servo side where an arrow points to pushing back the dome-shaped rubber protector on the steering column universal joint toward the steering rack; bottom-left (ref 98869R) shows the exposed steering column universal joint with a horizontal arrow pointing to the eccentric pinch bolt above the steering rack pinion boot; top-right (ref 98863R2) shows four upward arrows inside the cabin indicating the two upper mounting bolts and two lower mounting nuts securing the steering column assembly."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "98871R, 96833G, Elé. 1288, XRBAG, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, steering column, refitting, bulkhead gaiter, retractable shaft, airbag checking, XRBAG, Elé. 1288, dummy ignition module, colonne de direction, repose, contrôle airbag, تركيب عمود الدركسيون, فحص الايرباج, كاوتشة الحاجز الناري",
+      "page_number": 505,
+      "section_title": "STEERING ASSEMBLY - Steering column (36)",
+      "transcribed_text": "STEERING ASSEMBLY\nSteering column\n36\n\nREFITTING\nCheck the length of the retractable shaft (see corresponding paragraph).\nFit the steering column.\nFit the gaiter (A) to the bulkhead.\nUse string to tie the flaps together to facilitate refitting.\n\nRemount:\n- the steering column,\n- the dashboard.\nReconnect the ignition switch.\nFit:\n- the two bolts,\n- the stalk assembly and reconnect the connectors,\n- the upper and lower half cowlings for the steering wheel,\n- the lower cover under the steering wheel,\n- the steering wheel in the position marked when it was removed,\n- the eccentric bolt,\n- the rubber protector.\n\nIMPORTANT\nvehicle with airbag\nFor safety reasons, before reconnecting the airbag, check the state of the assembly using the test equipment XRBAG (Elé. 1288).\n\nCHECKING\nTurn the ignition on.\nWith the airbag connector (white) disconnected, the airbag warning light should illuminate permanently for a few seconds then begin to flash.\nTurn the ignition off.\nConnect the dummy ignition module of tool XRBAG (Elé. 1288) in place of the airbag.\nTurn the ignition on, the airbag warning light will illuminate for a few seconds before extinguishing (and remaining extinguished).\nWait for one minute.\nIf the test is correct, fit the airbag to the vehicle after replacing the steering wheel bolt, otherwise refer to section \"Fault finding\" of the \"Airbag\" Workshop Repair Manual.",
+      "visual_description": "Left illustration (ref 98871R) shows the rubber bulkhead gaiter (A) on the steering column shaft with its outer retaining flaps tied inward using string to aid installation through the bulkhead aperture. Bottom-right illustration (ref 96833G) shows the Renault XRBAG (Elé. 1288) diagnostic test case containing test harnesses and an inset close-up of the dummy ignition module plug."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "Chapter 88",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, steering column, driver's airbag, rotary switch, clock spring, centring, locking tool, contacteur tournant, airbag conducteur, شريط الايرباج, قفل الطارة, سنترة شريط الايرباج",
+      "page_number": 506,
+      "section_title": "STEERING ASSEMBLY - Steering column (36)",
+      "transcribed_text": "STEERING ASSEMBLY\nSteering column\n36\n\nSPECIAL NOTES FOR VEHICLES FITTED WITH A DRIVER'S AIRBAG\n\nIMPORTANT\nIn order to avoid all risks of damage to the rotary switch under the steering wheel, please observe the following rules:\n\n- Before separating the steering column and the steering rack, the steering wheel MUST be immobilised using a locking tool, when the wheels are straight for the duration of the operation.\n\n- If there is any doubt about the correct centring of the rotary switch, the steering wheel must be removed and the centring method in chapter 88 of the \"Airbag\" Workshop Repair Manual must be applied.\n\nREMINDER: in this case, only qualified personnel who have been appropriately trained may carry out the operation.",
+      "visual_description": "Text-only safety notice page containing a single bordered IMPORTANT box detailing precautions for the steering wheel rotary switch (clock spring) on vehicles equipped with a driver's airbag."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "92218R1, L",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, retractable shaft, steering wheel shaft, universal joint, LHD, RHD, manual steering, power assisted steering, arbre rétractable, direction assistée, عمود الدركسيون التلسكوبي, طول عمود الدركسيون, باور ستيرنج",
+      "page_number": 507,
+      "section_title": "STEERING ASSEMBLY - Retractable shaft (36)",
+      "transcribed_text": "STEERING ASSEMBLY\nRetractable shaft\n36\n\nREMOVAL - REFITTING\nThese vehicles are fitted with a retractable shaft - steering wheel shaft - steering column assembly which cannot be dismantled. If the eccentric bolt for the steering column universal joint cannot be fitted, check that the shaft length is correct otherwise replace the assembly (see steering column paragraph).\n\nCHECKING\nLEFT HAND DRIVE\n- Manual steering: L = 426.6 ± 0.5 mm\n- Power assisted steering: L = 370.4 ± 0.5 mm\n\nRIGHT HAND DRIVE\n- Power assisted steering: L = 373.5 ± 0.5 mm",
+      "visual_description": "Technical sectional drawing (ref 92218R1) of the collapsible/retractable steering shaft and universal joints. Dimension L is marked between the centerline of the lower universal joint pivot pin (left) and the centerline of the upper universal joint pivot pin (right), with the upper splined steering wheel shaft extending further to the right."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "92219R, 91101R, X, P, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "mechanical element controls, master cylinder, brake servo, tightening torques, pushrod length, M 10 X 100, seal, maître-cylindre, servofrein, ماستر فرامل عمومي, سيرفو فرامل, عزم ربط, عيار السيرفو",
+      "page_number": 508,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Master cylinder (37)",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nMaster cylinder\n37\n\nTIGHTENING TORQUES (in daN.m)\n- M 10 X 100: 1.3\n- Brake servo mounting nut: 2.3\n\nREMOVAL\nDrain and remove the brake fluid reservoir by pulling it from above (take precautions to catch the brake fluid which will run out).\n\nRemove:\n- the pipes and mark their position,\n- the two mounting nuts on the brake servo.\n\nREFITTING\nCheck the length of the pushrod.\nDimension X = 22.3 mm.\nAdjust depending on model using pin (P).\n\nNOTE : these vehicles have a master cylinder which is integral to the brake servo. Sealing of the brake servo is directly linked to that of the master cylinder. During any operation, a new seal (A) must be fitted.",
+      "visual_description": "Two illustrations: bottom-left (ref 92219R) shows the engine-bay view of the brake master cylinder mounted to the circular brake servo with four arrows pointing to the four brake hydraulic pipe unions; center-right (ref 91101R) shows a side/partial cutaway diagram of the brake servo and pedal pushrod assembly, marking dimension X from the master cylinder mounting flange face to the tip of the adjustable pushrod pin (P)."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "DI3718, DI3719, 92219R, A, B",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "mechanical element controls, master cylinder, exchange kit, ABS, plugs, seal, compensation reservoir, bleed braking circuit, maître-cylindre, échange standard, ماستر فرامل عمومي, طقم اصلاح, طبات الماستر, تنفيس الفرامل, ABS",
+      "page_number": 509,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Master cylinder (37)",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nMaster cylinder\n37\n\nFit the master cylinder in alignment with the brake servo so that pushrod pin (P) enters correctly into the master cylinder housing.\n\nReconnect:\n- the pipes in the positions marked on removal,\n- the compensation reservoir, pressing on it to ensure it clicks into position in the master cylinder.\n\nBleed the braking circuit.\n\nMASTER CYLINDER (EXCHANGE)\nThe kit sold by the Parts Department comprises :\n- one master cylinder (4 outlets),\n- two plugs (A),\n- two mounting nuts (B).\n\nFor vehicles not fitted with ABS, all four outlets are used (the two plugs (A) are not used).\nFor vehicles with ABS, fit plugs (A) into the unused outlets.",
+      "visual_description": "Three illustrations: top-left (ref DI3718) shows the master cylinder with an exploded O-ring/seal (A) at the rear servo mating flange and one top port plug; bottom-left (ref 92219R) repeats the engine-bay view showing four arrows pointing to the brake line flare nuts on the master cylinder; middle-right (ref DI3719) shows the exchange kit components consisting of a 4-outlet master cylinder with rear seal, instruction leaflet (\"NOTICE\"), two mounting nuts (B), and two threaded blanking plugs (A)."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "90383R, 91101R1, C, P, L, X",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "mechanical element controls, brake servo, tightening torques, bulkhead, vacuum union, clevis, pushrod, air filter, non-return valve, servofrein, mastervac, سيرفو فرامل, عزم ربط, ضبط السيرفو, بلف السيرفو, دواسة الفرامل",
+      "page_number": 510,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Brake servo (37)",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nBrake servo\n37\n\nTIGHTENING TORQUES (in daN.m)\n- Master cylinder on brake servo: 2.3\n- Brake servo on bulkhead: 2\n\nThe brake servo cannot be repaired. Operations are only permitted on:\n- the air filter,\n- the non-return valve.\n\nREMOVAL\nDisconnect the battery.\nRemove the master cylinder.\nDisconnect the flexible vacuum union from the brake servo.\nRemove the pin from the clevice connecting the brake pedal to the pushrod.\nSlacken the brake servo mounting nuts and remove the brake servo.\n\nREFITTING\nBefore refitting, check:\nAll types :\n- dimension L = 133 mm adjustable depending on model using rod (C),\n- dimension X = 22.3 mm adjustable depending on model using rod (P).\n\nFit the master cylinder (see advice given in corresponding section).\nBleed the braking circuit.",
+      "visual_description": "Two illustrations: bottom-left (ref 90383R) shows an interior footwell view behind the brake pedal bracket with four arrows pointing to the four brake servo mounting nuts on the bulkhead; middle-right (ref 91101R1) shows a side/cutaway diagram of the brake servo indicating dimension L (133 mm) from the rear mounting flange face to the center of the brake pedal clevis eye on adjustable rod (C), and dimension X (22.3 mm) on the front side from the mounting face to adjustable pin/rod (P)."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "DI3701, Mot. 453-01, NAUDER, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "mechanical element controls, brake servo, checking sealing, Mot. 453-01, hose clamp pliers, NAUDER vacuum pump, vacuum gauge, non-return valve, diaphragm, étanchéité servofrein, pompe à vide, اختبار سيرفو الفرامل, فاكيوم السيرفو, تسريب هواء, زرجينة خراطيم",
+      "page_number": 511,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Brake servo (37)",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nBrake servo\n37\n\nSPECIAL TOOLING REQUIRED\n- Mot 453 -01: Hose clamp pliers\n\nEQUIPMENT REQUIRED\n- NAUDER* vacuum pump\n\nCHECKING SEALING\nWhen checking the sealing of the brake servo, ensure the seal between the brake servo and the master cylinder is perfect. If there is a leak, replace the seal (A).\n\nThe sealing of the brake servo is checked on the vehicle when the hydraulic circuit is in operating condition.\nConnect the NAUDER* vacuum pump between the brake servo and the vacuum source (inlet manifold) using a \"T\" union and the shortest possible pipe.\nRun the engine at idle speed for one minute.\nClamp the pipe (clamp Mot. 453-01) between the \"T\" union and the vacuum source.\nTurn the engine off.\n\nIf the vacuum drops by more than 33 mbar (25 mm/Hg) in 15 seconds, there is a leak located either :\n- at the non-return valve (replace it),\n- or at the pushrod diaphragm (replace the brake servo).\n\nIf the brake servo is not operational the braking system will operate but the force required at the pedal to obtain the equivalent deceleration as for assisted braking is considerably higher.\n\n(*) Use as a vacuum gauge",
+      "visual_description": "Technical schematic diagram (ref DI3701) illustrating the brake servo vacuum leak test setup. The inlet manifold at the bottom connects via a hose to a T-union; hose clamp pliers Mot. 453-01 clamp the hose between the inlet manifold and the T-union. One branch of the T-union goes to the NAUDER vacuum pump/gauge on the left, and the other branch connects to the brake servo non-return valve on the upper right, with callout (A) pointing to the seal area between the master cylinder and brake servo."
+    }
+  ]
+}

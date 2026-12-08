@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_36_37_p0512_0523",
+  "chapter_or_system": "Steering",
+  "notes": "Visual agent ingestion: Steering Assembly, Power Steering & Mechanical Controls (p.512-523)",
+  "pages": [
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, 75 564, 91101G, 83 212, 74883S, A, F",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "brake servo, air filter, non-return valve, vacuum inlet pipe, rubber sealing washer, servofrein, filtre à air, clapet anti-retour, سيرفو الفرامل, فلتر هواء السيرفو, بلف عدم رجوع, كاوتشة السيرفو",
+      "page_number": 512,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Air filter - Brake servo non-return valve",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nAir filter - Brake servo non-return valve (Section 37)\n\nREPLACING THE AIR FILTER\nTo replace the air filter (F), the brake servo does not need to be removed.\nUnder the pedal mounting, use a screwdriver or a metal hook to extract the used filter (F). Cut the new filter at A (see diagram) and fit it around the rod before inserting it into position, checking that it extends to fill the bore to prevent non-filtered air from leaking round.\n\nREPLACING THE NON-RETURN VALVE\nThis operation may be carried out on the vehicle.\n\nREMOVAL\nDisconnect the brake servo vacuum inlet pipe.\nPull the non-return valve while twisting it to release it from the rubber sealing washer.\n\nREFITTING\nCheck the condition of the rubber sealing washer and the non-return valve.\nReplace any faulty parts.\nRefit the assembly into position.",
+      "visual_description": "Left illustration (75 564 / 91101G, also marked 83 212): shows the brake servo pushrod/pedal-side boot assembly with air filter (F) seated in the bore, and an enlarged view of the cylindrical foam air filter showing radial slit cut (A) and arrow indicating installation around the rod. Right illustration (74883S): shows the 90-degree barbed brake servo non-return valve next to its grooved rubber sealing washer/grommet. Inverted triangle inside a circle symbol appears at top left."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, 98759R, 98827R, 98826-2R, A, B, 1, 2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "handbrake control lever, heat shield, exhaust pipe, adjuster nut, linkage, frein à main, levier de commande, écran thermique, فرامل اليد, عصا فرامل اليد, صاج حرارة الشكمان, تيل خلفي, رجلاش فرامل اليد",
+      "page_number": 513,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Handbrake control lever",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nHandbrake control lever (Section 37)\n\nREPLACEMENT\nRelease the handbrake.\n\nUnder the vehicle:\nRemove:\n- the heat shield (A),\n- the exhaust pipe rubber mounting brackets,\n- the heat shield mountings (B) and allow it to rest on the exhaust pipe after pulling it towards the rear of the vehicle.\n\nMark the handbrake adjustment between the end of the rod and the caliper.\nSlacken then remove nut (1).\nRelease the linkage from its clip (2).",
+      "visual_description": "Three underbody technical drawings: 1) Diagram 98759R (top left) shows the underbody exhaust tunnel and exhaust pipe with arrow A pointing to the heat shield mounting bolt. 2) Diagram 98827R (bottom left) shows the exhaust system underbody with arrow B pointing to the heat shield mountings. 3) Diagram 98826-2R (right) shows the underside of the handbrake lever linkage, rubber boot, clip (2), and adjuster nut (1) on the threaded rod."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, 98860R, 98861R, 98862R, 98826R, 3, A, 5",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "handbrake control lever, central console, handbrake switch, connector, mounting nuts, console centrale, contacteur de frein à main, فرامل اليد, كونسول وسط, فيشة فرامل اليد, صواميل التثبيت",
+      "page_number": 514,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Handbrake control lever",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nHandbrake control lever (Section 37)\n\nIn the passenger compartment:\nRemove the central console.\nTo do this:\nMove the front seats forward and remove the cover (3) from the end of the console (ashtray or switch mounting panel, depending on model).\nRemove the console mounting nut (A).\nRemove the console.\nDisconnect the handbrake connector and release the wiring (if there is a switch).\nRemove the two lever mounting nuts (5).\nRemove the handbrake lever.",
+      "visual_description": "Four mechanical drawings: 1) Diagram 98860R (top left) shows the passenger compartment between the front seats with callout (3) pointing to the rear end cover of the central console. 2) Diagram 98861R (bottom left) shows the console with cover removed and arrow (A) pointing to the console mounting nut. 3) Diagram 98862R (top right) shows the exposed handbrake lever base inside the cabin with an arrow pointing to the handbrake switch connector/wiring. 4) Diagram 98826R (bottom right) shows an underbody view with arrows (5) pointing to the two handbrake lever mounting nuts."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "handbrake control lever, refitting, heat shields, lever travel, adjustment, repose, levier de frein à main, فرامل اليد, تركيب عصا فرامل اليد, صاج الحرارة, رجلاش المشوار",
+      "page_number": 515,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Handbrake control lever",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nHandbrake control lever (Section 37)\n\nREFITTING (Special notes)\nRefitting is the reverse of removal.\n- Remember to refit the heat shields.\nEnsure the handbrake linkage is set to the handbrake setting marked before removal.\nIf necessary, adjust the lever travel (see paragraph \"Adjusting the control\").",
+      "visual_description": "Text-only continuation page detailing special refitting notes for the handbrake control lever; no diagrams or tables present."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, 98826-1R, 98992-1R3, 1, D",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "handbrake, adjustment, automatic compensation, brake shoes, notched sector, rear drums, central adjuster, rattrapage automatique, secteur cranté, tambours arrière, فرامل اليد, رجلاش فرامل اليد, طنابير خلفية, تيل خلفي, تروس الرجلاش الأوتوماتيك",
+      "page_number": 516,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Handbrake",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nHandbrake (Section 37)\n\nADJUSTMENT\nIncorrect adjustment of the handbrake where the cable is too tight:\n- prevents the correct operation of the automatic compensation system for the brake shoes,\n- causes long brake pedal travel.\n\nThe cables should not be re-tensioned to correct this fault since it will quickly occur again.\nThe handbrake should not be used to adjust play, it should only be adjusted when replacing :\n- brake linings,\n- cables,\n- the control lever.\n\nAny other adjustment except in the above cases is not permitted.\n\nWith the vehicle on a lift supported under the body, slacken nut (1) so the central adjuster is completely free.\n\nRemove:\n- the two rear wheels,\n- the two drums.\n\nCheck the operation of the compensation system by rotating the notched sector (D) (ensure it turns in both directions), then turn it back by 5 to 6 teeth.",
+      "visual_description": "Two technical illustrations: 1) Diagram 98826-1R (bottom left) shows the underbody handbrake central adjuster with callout (1) pointing to the adjusting nut. 2) Diagram 98992-1R3 (right) shows the rear drum brake internal assembly (shoes, wheel cylinder, return springs, automatic compensation strut) with callout (D) and curved arrow indicating rotation of the notched adjustment sector. Inverted triangle in a circle symbol appears at top left."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, 98992-1R2, B, D, 4",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "handbrake, handbrake lever, brake shoes, central adjuster, lock nuts, notch, brake pedal, levier de frein à main, mâchoires de frein, crans, فرامل اليد, رجلاش السلك, تيل فرامل خلفي, طنابير, صواميل القفل",
+      "page_number": 517,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Handbrake",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nHandbrake (Section 37)\n\nEnsure :\n- the cables slide correctly,\n- the handbrake levers (B) are in the correct position against the brake shoes.\n\nProgressively tighten the cables at the central adjuster so that levers (B) start to move between the 1st and 2nd notch of the control lever travel and remain applied from the 2nd notch.\n\nTighten the lock nuts (4).\nRefit the drums.\n\nWith the vehicle on its wheels, adjust the brake linings by pressing the brake pedal firmly and progressively for a number of times while listening for the automatic compensation system clicking.",
+      "visual_description": "Illustration 98992-1R2 shows the rear drum brake assembly with callout (D) on the automatic compensation notched sector and callout (B) pointing to the handbrake lever inside the shoe assembly, accompanied by a circular magnified inset showing the correct positioning/contact of the lever against the brake shoe."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, 96118R, 85536R, X, Y, Z, 1, 2, 3, 4, 5",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "brake pipes, brake hose, tightening torque, union, retaining spring, splines, caliper, bleed, canalisation de frein, flexible de frein, couple de serrage, purge, مواسير الفرامل, خراطيم الفرامل, ليات الفرامل, عزم ربط, تنفيس الهواء, تيلة خرطوم الفرامل",
+      "page_number": 518,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Brake pipes",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nBrake pipes (Section 37)\n\nThese vehicles have brake pipes without a copper seal. The seal is by contact \"at the bottom of the cone\" of the shoulder (Y) on the pipe.\n\nTIGHTENING TORQUES (in daN.m)\nX = 1.5\nZ = 1.3\n\nPRECAUTIONS TO BE TAKEN WHEN REMOVING - REFITTING A BRAKE CYLINDER OR A BRAKE PIPE.\nFor safety reasons and to ensure that the brake pipe is not twisted and is not liable to touch a suspension component the following order of operations must be observed:\n\nREMOVAL\nSlacken the union (1) (pipe wrench) between the rigid pipe and the hose (2) until the spring (3) becomes slack which releases the hose from the splines (4).\nRemove the hose from the caliper and if necessary remove the caliper.\n\nREFITTING\nFit the caliper to the brake and screw the hose onto it, then torque tighten to 1.5 daN.m.\nThe brake pipes are fitted when the axle assembly is in position:\n• Wheels suspended (suspension in place)\n• Axle assembly aligned (wheels straight)\nPosition the female end of the hose on the retaining bracket (5), without twisting it and check that the end piece (4) fits freely into the splines of the bracket, then fit:\n- the spring (3),\n- the rigid pipe to the hose, checking that the hose does not turn when the assembly is screwed together.\nTorque tighten the union.\nBleed the braking circuit.",
+      "visual_description": "Two technical diagrams: 1) Diagram 96118R (top) shows a flexible brake hose with female union end (Z) on the left and male threaded hex fitting (X) with cone shoulder (Y) on the right, paired with a tightening torques box (X = 1.5 daN.m, Z = 1.3 daN.m, with inverted triangle-in-circle symbol). 2) Diagram 85536R (bottom left) shows a cross-sectional view of the hose-to-rigid-pipe connection at the bracket: union (1), brake hose (2), retaining spring clip (3), splines (4), and retaining bracket (5)."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, 85925S, I, II",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "braking compensator, load sensitive compensator, X pattern, dual compensator, pressure check, compensateur de freinage, circuit en X, ريدكشن الفرامل, موزع ضغط الفرامل الخلفي, اختبار ضغط الفرامل, دائرة X",
+      "page_number": 519,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Braking compensator",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nBraking compensator (Section 37)\n\nCHECKING PRINCIPLE\nThese vehicle are fitted with a load sensitive braking compensator.\nThe pressure is read in an X pattern, by comparing the pressure at the rear wheels with a given pressure at the front wheels.\nThe dual compensator has two totally separate bodies which act in an X pattern on one front wheel and one rear wheel.\nBoth circuits must be checked.\nI : front right/ rear left.\nII : front left/ rear right.\n\nAssisted compensators.\nFor assisted compensators, the adjustment allows alteration of the rear pressure depending on the front pressure.\nThe adjustment is made simultaneously in both bodies. If the pressure is incorrect for one of the two bodies, replace the compensator.",
+      "visual_description": "Diagram 85925S (right column) shows two X-circuit hydraulic layout diagrams labeled I (top) and II (bottom). Each diagram depicts four wheels, the dual load-sensitive rear braking compensator with its linkage spring, solid lines for the circuit being tested, dashed lines for the second circuit, and two analog pressure gauges connected in an X pattern: diagram I connects gauges to front right and rear left; diagram II connects gauges to front left and rear right."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, Fre. 244-03, Fre. 1085-01, 98828R, 98758R, P, 1, 2, 3",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "braking compensator, pressure gauge, Fre. 244-03, Fre. 1085-01, bleed screw, adjustment, rod, sleeve, compensateur de freinage, manomètre, purge, موزع الفرامل الخلفي, عداد قياس ضغط الفرامل, زرجينة قياس ضغط, رجلاش موزع الفرامل",
+      "page_number": 520,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Braking compensator",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nBraking compensator (Section 37)\n\nChecking and adjustment of the braking compensator is carried out with the vehicle on the ground with one person on board. The fuel tank must be full.\n\nSPECIAL TOOLING REQUIRED\nFre. 244 -03 or Fre. 1085-01 : Pressure gauge for checking compensator rating\n\nCHECKING\nConnect two pressure gauges Fre. 244-03 or Fre. 1085-01 :\n- one at the front right hand side,\n- one at the rear left hand side.\nBleed the pressure gauges via screw (P).\nProgressively press the brake pedal until the pressure at the front wheels is the setting pressure (see table of values). Read the corresponding pressure at the rear wheels; correct it if necessary.\nCarry out the same operation on the other circuit:\n- one at the front left hand side,\n- one at the rear right hand side.\nIf there is a large difference (values exceed tolerance ranges), replace the compensator since no repair is permitted.\n\nADJUSTMENT\nTo adjust the compensator, slacken bolt (1) and alter the position of the rod (2) in the sleeve.\nNOTE : do not alter the position of the nut (3).",
+      "visual_description": "Special tooling table at top lists Fre. 244-03 or Fre. 1085-01 (Pressure gauge for checking compensator rating). Left diagram (98828R) shows a wheel/brake caliper with the pressure gauge hose attached and arrow (P) pointing to the gauge bleed screw. Right diagram (98758R) shows an underbody view of the rear braking compensator assembly with callouts: bolt (1), rod (2), and nut (3) on the spring/sleeve linkage."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, PRG38.1, A, B, C, 1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "braking compensator, replacement, pre-adjusted, pin, rod, sleeve, compensateur de freinage, remplacement, goupille, موزع الفرامل الخلفي, تغيير موزع الفرامل, تيلة الضبط, ذراع الموزع",
+      "page_number": 521,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Braking compensator",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nBraking compensator (Section 37)\n\nREPLACEMENT\nThe Parts Department supplies pre-adjusted compensators with a pin (1).\nEnsure the vehicle meets the adjustment conditions.\nFit the new compensator with the pin (1).\nSlacken bolt (A).\nPosition the rod (B) in the connecting opening.\nTighten bolt (A) while holding sleeve (C).\nRemove the pin (1).\nBleed and check the circuit (see paragraph \"Checking - Adjustment\").",
+      "visual_description": "Illustration PRG38.1 shows the braking compensator bracket, spring, and linkage rod assembly with callouts: rod (B), clamping bolt (A), pre-adjustment retaining pin (1), and sleeve (C)."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, DI372D, PRG37.1, 89204S, S, 1, 2, A, B",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "clutch cable, adjustment sector, ratchets, notched cam ring, clutch fork, bulkhead, cable sleeve stop, câble d'embrayage, secteur cranté, fourchette d'embrayage, سلك دبرياج, كابل دبرياج, ترس الدواسة, شوكة الدبرياج, رجلاش أوتوماتيك",
+      "page_number": 522,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Clutch cable",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nClutch cable (Section 37)\n\nREMOVAL\nIn the engine compartment, release the cable from the fork.\nPress the pedal to pull the cable through.\nRemove the pedal (see \"Removing the clutch pedal\").\nRemove the cable end from its position on the adjustment sector (S).\nRemove the cable sleeve stop from the pedal mounting.\nRemove the complete cable from the engine compartment.\n\nREFITTING\nFrom the engine compartment, thread the cable through to the passenger compartment.\nIn the vehicle, check the ratchets (1) and (2) return to the rest position easily.\nThread the cable through the notched cam ring and fit the cable sleeve stop in position on the toothed sector (S).\nRefit the shaft and the pedal. Fit the cable to the clutch fork.\nCheck the alignment of the cable sleeve stop on the bulkhead.\nPress the clutch pedal to clip the cable sleeve stop to the bulkhead. The adjustment is made automatically.",
+      "visual_description": "Three technical illustrations: 1) Diagram DI372D (left) shows a side view of the clutch pedal with the toothed adjustment sector (S) and ratchets (1 and 2). 2) Diagram PRG37.1 (top right) shows an exploded view of the pedal mounting bracket, bulkhead gasket, pivot shaft, springs, bushings, clutch pedal, stiffener (A), and shaft nut (B). 3) Diagram 89204S (bottom right) shows the engine compartment view of a hand releasing/fitting the clutch cable at the transmission clutch fork."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "37, 89204S, PRG37.1, DI3721, A, B, F engine, N° 30 grease",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "clutch pedal, F engine, air filter, clutch fork, stiffener, pedal shaft, toothed sector, N° 30 grease, pédale d'embrayage, graisse N° 30, دواسة الدبرياج, شحم رقم 30, محرك F, مسمار محور الدواسة, سلك دبرياج",
+      "page_number": 523,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Clutch pedal",
+      "transcribed_text": "MECHANICAL ELEMENT CONTROLS\nClutch pedal (Section 37)\n\nREMOVAL\nDisconnect the battery.\nSpecial notes for F engine:\n- remove the air filter.\nRelease the cable from the clutch fork.\nRemove:\n- the stiffener, nut (A),\n- the pedal shaft nut (B).\nPull the shaft to release the pedal. The shaft does not need to be completely removed, the brake pedal may remain in position.\nRelease the cable from the toothed sector.\n\nREFITTING\nCoat the shaft and the toothed sector with N° 30 grease.\nFit the cable to the toothed sector.\nFit the clutch pedal into position on the pin:",
+      "visual_description": "Three technical illustrations: 1) Diagram 89204S (top left) shows the engine compartment view of releasing the clutch cable from the clutch fork. 2) Diagram PRG37.1 (bottom left) shows the exploded pedal box assembly with stiffener nut (A) and pedal shaft nut (B). 3) Diagram DI3721 (right) shows a cross-sectional assembly drawing of the clutch pedal pivot shaft, bushings, springs, and retaining pin, with a wrench icon positioned above."
+    }
+  ]
+}

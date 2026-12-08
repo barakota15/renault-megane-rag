@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_88_p1125_1136",
+  "chapter_or_system": "Wiring / Electrical",
+  "notes": "Visual agent ingestion: Wiring Schematics (Heated Screen, Mirrors, Airbags & Pretensioners) (p.1125-1136)",
+  "pages": [
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "Elé. 1288, XRBAG, D, 987155",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbag, seat belt pretensioner, computer without airbag, ECU, violet connector, white connector, XRBAG, Elé. 1288, removal, refitting, seat belt stalk, warning light, pretentionneurs, calculateur, connecteur, وسادة هوائية, شداد حزام الأمان, فيشة بنفسيجي, فيشة بيضاء, كمبيوتر إيرباج, ضفيرة الكرسي",
+      "page_number": 1125,
+      "section_title": "WIRING - Airbags and seat belt pretensioners (Removal / Refitting / Computer without airbag)",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nREMOVAL\nIMPORTANT: the pyrotechnic systems (pretensioners) must not be handled near to a heat source or flame - there is a risk that they may be triggered.\n\nRemove:\n- the violet pretensioner connector located under the front seat,\n- the seat (4 mounting bolts under the body),\n- the pretensioner assembly, after having removed its protective trim.\n\nIMPORTANT: before scrapping a non-triggered pretensioner it MUST be destroyed in accordance with the method for destruction (see section \"Destruction procedure\" in the Airbag section).\n\nREFITTING\nEnsure the wiring is correctly routed and secured under the seat.\n\nSpecial notes\nThe seat belt stalk on the driver's side is fitted with an electrical contact which allows a warning light on the instrument panel to be illuminated if the seat belt is not buckled.\n\nIMPORTANT:\n- before reconnecting the pretensioners (violet connector under the seat), check the condition of the assembly using the test tool XRBAG (Elé. 1288) for both pretensioners (see section \"Fault finding\"),\n- on the pretensioners side, ensure the white connector (D) is fully clipped in (firmly clipped).\n\nREMINDER: if the pretensioners have been triggered, the computer MUST be replaced.\nComputer without airbag",
+      "visual_description": "Diagram 987155 under the heading \"Computer without airbag\" showing an isometric line drawing of the standalone pretensioner electronic control unit (ECU) with three mounting bracket tabs/holes and an arrow indicating the multi-pin electrical connector socket housing."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "D, 77 01 204 830, Torx 30, 96310-1S, 98718R2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driver airbag, central airbag, steering wheel, rotary switch, clockspring, Torx 30, 0.5 daN.m, warning light, connector D, short circuit clip, coussin gonflable conducteur, volant, إيرباج السائق, الدركسيون, شريط الإيرباج, عزم ربط, فيشة الإيرباج, لمبة الإيرباج",
+      "page_number": 1126,
+      "section_title": "E - DRIVER'S \"CENTRAL\" AIRBAG / AIRBAG, STEERING WHEEL AND ROTARY SWITCH",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nE - DRIVER'S \"CENTRAL\" AIRBAG\nDESCRIPTION\nIt is located in the steering wheel cushion.\nIt comprises:\n- an inflatable cushion,\n- a pyrotechnic gas generator with ignition module.\nThese components cannot be separated.\nTwo models of steering wheel (2 or 4 spokes) can be fitted with an airbag.\n\nNOTE: when the airbag inflates, the steering wheel cover is torn.\nThe warning light on the instrument panel checks that the driver's airbag is working correctly.\nNOTE: this system is operational after the ignition has been turned on. A vehicle fitted with a driver's airbag may be identified by a label applied in the lower corner of the windscreen on the driver's side and the term \"Airbag\" in the centre of the steering wheel.\nIf the windscreen is replaced, remember to replace the labels showing that the vehicle is fitted with airbags (available as a set under the Part Number 77 01 204 830).\n\nAIRBAG, STEERING WHEEL AND ROTARY SWITCH\nREMOVAL\nIMPORTANT: the pyrotechnic systems (airbag and pretensioners) must not be handled near a heat source or a flame; they may be triggered.\nIMPORTANT: when the steering wheel is removed, the airbag connector (D) MUST be disconnected. The airbag has a connector which short circuits when it is disconnected to avoid accidental triggering of the system.\n\nRemove:\n- the airbag cushion by the 2 bolts (eg. Torx 30) (tightening torque 0.5 daN.m) located behind the steering wheel and disconnect the connection (D),\n- the horn connector, if fitted,\n- the steering wheel bolt,\n- the steering wheel after positioning the wheels straight.",
+      "visual_description": "Two main illustrations plus an instrument panel icon: (1) 96310-1S showing a side-profile schematic of a belted driver as the steering wheel airbag inflates; (2) instrument panel airbag warning light symbol (seated person with front circle); (3) 98718R2 showing the rear of the steering wheel airbag module pulled away from the steering wheel rim, highlighting the central igniter connector labeled D with its shorting harness and wiring routing inside the steering wheel hub."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "D, 98719R5, PRD99529",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rotary switch, clockspring, spiral cable, steering column, centring, 2.5 turns, adhesive tape, connector D, contacteur tournant, colonne de direction, شريط إيرباج, فلاتة الدركسيون, سنترة شريط الإيرباج, عمود الدركسيون",
+      "page_number": 1127,
+      "section_title": "SPECIAL NOTES FOR THE ROTARY SWITCH UNDER THE STEERING WHEEL",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nIMPORTANT: before scrapping a non-triggered airbag cushion it MUST be destroyed in accordance with the method for destruction (see chapter \"Destruction procedure\" of the airbags section: destroying the part removed from the vehicle).\n\nSPECIAL NOTES FOR THE ROTARY SWITCH UNDER THE STEERING WHEEL\nThis switch ensures the electrical connection between the steering column and the steering wheel.\nIt comprises a strip with conducting tracks (airbag) which are long enough to allow the steering wheel to be rotated 2.5 times (full lock plus an extra amount for safety) to each side.\n\nREMOVAL\nWhen removing, its position must be noted, either:\n- by ensuring the wheels are straight when the switch is removed so that the strip is positioned in the centre,\n- or by immobilising the rotor of the rotary switch with adhesive tape.\n\nIf the switch is renewed, the new part is supplied ready centred. It is held in position by a label which tears when the steering wheel is moved for the first time (fit with the wheels straight).\n\nREFITTING\nEnsure the wheels are still straight.\nEnsure the rotary switch is still immobilised before refitting.\nIf this is not the case, following the centring method described below:\n- turn the upper part of the rotary switch in an anti-clockwise direction. It will become difficult to turn as it reaches the extreme position, as shown below (do not force).",
+      "visual_description": "Two technical diagrams: (1) 98719R5 showing the dashboard/instrument cluster and exposed steering column with the steering wheel removed, exposing the rotary switch (clockspring) assembly and its wiring harness/connector labeled D; (2) PRD99529 showing a front schematic view of the circular rotary switch with a curved arrow pointing anti-clockwise to rotate the upper rotor to its extreme anti-clockwise stop position with the wire/tab at the bottom (6 o'clock)."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "PRD99530",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rotary switch, clockspring, centring, steering wheel nut, 4.5 daN.m, steering wheel locking tool, steering rack, steering column, contacteur tournant, couple de serrage, شريط الإيرباج, صامولة الدركسيون, عزم ربط, سنترة, زرجينة قفل الدركسيون",
+      "page_number": 1128,
+      "section_title": "Airbags and seat belt pretensioners - Rotary switch centring & Special cases",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\n- then turn the upper part slightly in a clockwise direction and check that the rotary switch is in the position shown below,\n- once again turn the part in a clockwise direction through two complete revolutions and, once this has been done, check that the rotary switch is in the position described above.\n\nRefit the steering wheel and renew the pre-bonded nut, observing the correct tightening torque (4.5 daN.m).\n\nSPECIAL CASES\nWhen operations to remove the steering, engine, transmission... require the rack and steering column to be disconnected:\n-> the steering wheel must be immobilised using a \"steering wheel locking\" tool.\n\nIMPORTANT: to avoid destroying the rotary switch under the steering wheel, the steering wheel MUST be kept in the locked position throughout the whole operation.\nAny doubts about whether the steering wheel is correctly centred means that it has to be removed, after having carried out the previously described centring method.\nREMINDER: in this case, only qualified, trained personnel can carry out work on the airbag.",
+      "visual_description": "Diagram PRD99530 illustrating the centred alignment of the circular rotary switch (clockspring): the upper housing/harness exit is positioned vertically at the 12 o'clock alignment mark with crosshairs centered on the bore and a curved clockwise rotation arrow around the left side."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "D, Elé. 1288, XRBAG, XR25, 98720S, 98124S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "driver airbag check, dummy ignition module, 0.5 daN.m, 3 seconds, warning light, XRBAG, Elé. 1288, XR25, passenger airbag module, dashboard, coussin gonflable passager, إيرباج الراكب, تابلوه, مقاومة اختبار إيرباج, لمبة الإيرباج, عزم ربط",
+      "page_number": 1129,
+      "section_title": "F - PASSENGER AIRBAG MODULE",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nIMPORTANT: before reconnecting the driver's airbag, the system operation must be checked:\n- check that the airbag warning light on the instrument panel illuminates when the ignition is turned on,\n- connect a dummy ignition module to the driver's airbag cushion connector and check that the warning light extinguishes,\n- turn off the ignition, connect the airbag cushion in the place of the dummy ignition module. Ensure the connector (D) is correctly clipped in (firmly clipped in),\n- screw the airbag cushion onto the steering wheel (tightening torque 0.5 daN.m)\n- turn on this ignition, check that the warning light illuminates for 3 seconds when the ignition is turned on then extinguishes and remains extinguished.\n\nIf the warning light does not operate as described above, refer to the section \"Fault finding\" and check the system using the XRBAG tool (Elé. 1288) or the XR25 test kit.\n\nIMPORTANT:\nIf these procedures are not correctly observed the systems may not operate correctly or may be accidentally triggered.\n\nF - PASSENGER AIRBAG MODULE\nDESCRIPTION\nThis is located in the dashboard, opposite the front passenger.\nIt comprises:\n- an inflatable cushion,\n- two pyrotechnic gas generators with ignition modules.\nThe components of the module cannot be separated.",
+      "visual_description": "Two illustrations for the passenger airbag module: (1) 98720S showing the passenger side of the dashboard with the rectangular passenger airbag pocket/cover positioned above the glovebox and next to the circular side air vent; (2) 98124S showing a side-profile schematic of a front passenger wearing a seat belt as the passenger airbag inflates from the dashboard."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "77 01 204 830, XRBAG, 98735R, 98721S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "passenger airbag, dashboard removal, loudspeaker grilles, hot air ducts, warning label, child seat warning, XRBAG, fault finding, coussin gonflable passager, planche de bord, إيرباج الراكب, فك التابلوه, هوايات التابلوه, سماعات التابلوه, تحذير كرسي الأطفال",
+      "page_number": 1130,
+      "section_title": "OPERATIONS TO BE CARRIED OUT DURING FAULT FINDING IN ORDER TO GAIN ACCESS TO THE PASSENGER AIRBAG IGNITION MODULES",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nNOTE: when the airbag inflates, it opens the plastic pocket of the passenger airbag module.\nThe warning light on the instrument panel shows the correct operation of the passenger airbags and pretensioners.\nNOTE: this system is operational after the ignition has been turned on. A vehicle fitted with a passenger airbag may be identified by a label applied in the lower corner on the passenger side of the windscreen and the term \"Airbag\" on the same side of the dashboard. Two other labels on the front door window and on the side of the dashboard state that it is forbidden to put a child's seat in the front passenger seat. Likewise, the passenger must not put his feet or attach objects by gluing or drilling to the dashboard (refer to the vehicle handbook).\nIf the windscreen is replaced, remember to replace the labels showing that the vehicle is fitted with airbags (available as a set, Part Number 77 01 204 830).\n\nOPERATIONS TO BE CARRIED OUT DURING FAULT FINDING IN ORDER TO GAIN ACCESS TO THE PASSENGER AIRBAG IGNITION MODULES.\nRemove:\n- the 2 loud speaker grilles on the dashboard,\n- the upper part of the dashboard (2 bolts),\n- the two hot air ducts to facilitate access to the passenger airbag module wiring connections.\nCheck the two ignition modules with the XRBAG test kit as described in the fault finding section.",
+      "visual_description": "Three visuals: (1) instrument panel warning light symbol for passenger airbag/pretensioners; (2) 98735R showing the upper dashboard pad/cap with straight downward arrows pointing to the two outer mounting bolts under the loudspeaker grilles and curved arrows showing lifting/removing the upper dashboard pad; (3) 98721S showing a cutaway view of the passenger side of the dashboard with the upper pad removed, revealing the passenger airbag module housing and underlying air ducts/wiring connections."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "98721R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "passenger airbag replacement, dashboard replacement, refitting, 0.2 daN.m, 5 mounting bolts, section 83, remplacement coussin gonflable passager, إيرباج الراكب, تغيير التابلوه, عزم ربط, مسامير التثبيت",
+      "page_number": 1131,
+      "section_title": "REPLACING THE PASSENGER AIRBAG MODULE / REFITTING",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nREPLACING THE PASSENGER AIRBAG MODULE\nTo remove the passenger airbag, the dashboard has to be removed (see section 83).\n\nIMPORTANT: when a passenger airbag module is triggered, the distortion and damage caused to the mountings means that the dashboard has to be systematically replaced.\n\nIMPORTANT: before scrapping a non-triggered airbag cushion it MUST be destroyed in accordance with the method for driver's airbag all types: \"destroying the part removed from the vehicle\".\n\nREFITTING\nIMPORTANT: the safety instructions MUST be complied with when refitting or replacing the passenger airbag module. If these procedures are not correctly observed the systems may not operate correctly and may even present a risk to the vehicle occupants.\n\nIMPORTANT: work in the reverse order to removal, ensuring that the correct tightening torque is used for the 5 module mounting bolts (0.2 daN.m).\n\nReplace the dashboard",
+      "visual_description": "Diagram 98721R showing the passenger airbag module installed in the dashboard frame with five arrows pointing to the module mounting bolts (three along the upper mounting flange and two along the lower mounting points)."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "Elé. 1288, XRBAG, XR25",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "passenger airbag check, dummy ignition module, Elé. 1288, XRBAG, XR25, 3 seconds, warning light, two ignition modules, fault recognition, إيرباج الراكب, اختبار الإيرباج, مقاومة اختبار, لمبة الإيرباج, جهاز XRBAG",
+      "page_number": 1132,
+      "section_title": "Airbags and seat belt pretensioners - Passenger airbag pre-reconnection check",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nIMPORTANT: before reconnecting the passenger airbag module, the system operation must be checked:\n- Check that the airbag warning light on the instrument panel illuminates when the ignition is on.\n- Connect a dummy ignition module (Elé. 1288) to each of the two passenger airbag module connectors and check that the warning light extinguishes. The second dummy ignition module is distributed at the same time as the update of the XRBAG test kit instruction manual or can be ordered from the After Sales Department.\n- Disconnect and then successively reconnect each of the 2 dummy ignition modules and check that the passenger airbag fault is recognised by the computer.\n- Turn the ignition off, connect the passenger airbag ignition modules in the place of the two dummy ignition modules.\n- Turn the ignition on again and check that the warning light illuminates for 3 seconds when the ignition is turned on and the extinguishes and remains extinguished.\n\nIf the warning light does not operate as described above, refer to the section \"Fault finding\" and check the system using the XRBAG tool (Elé. 1288) or the XR25 test kit.",
+      "visual_description": "Full-page text inside a single heavy rectangular warning/procedure box; no illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, XRBAG, G0**, att64 1.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, XR25, cassette 15, XRBAG, update 3, 30 track adapter, dummy ignition module, 1.8 to 2.5 ohms, G0**, bargraph, memorised fault, permanent fault, diagnostic, كشف الأعطال, جهاز XR25, جهاز XRBAG, مسح الأعطال, مقاومة 1.8 إلى 2.5 أوم",
+      "page_number": 1133,
+      "section_title": "FAULT FINDING - INTRODUCTION",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nFAULT FINDING - INTRODUCTION\nCONDITIONS FOR APPLYING THE CHECKS DEFINED IN THIS FAULT FINDING SECTION\nThe checks defined in this fault finding section are only to be applied if the fault bargraph is permanently illuminated, showing that the fault is present on the vehicle at the time of checking. Only a computer fault requires the computer to be replaced, whether the bargraph is illuminated permanently or flashing.\nIf the fault is not present but simply memorised, the bargraph flashes and carrying out the checks recommended in the fault finding section will not allow the reason why the fault was memorised to be located. In this case, only the wiring and the connections of the faulty component should be checked (the wiring in question can be used in the fault finding mode in order to try and illuminate the bargraph permanently).\n\nSPECIAL TOOLING REQUIRED FOR WORKING ON AIRBAG AND SEAT BELT PRETENSIONER SYSTEMS\n- XR25 test kit (with cassette N° 15 minimum).\n- XRBAG test kit with update N° 3 (with the new measuring wire and its adapters as well as the 30 track adapter for working on the computer wiring).\n\nREMINDERS\nNever take measurements on airbag and pretensioner triggering lines with a device other than the XRBAG.\nBefore using a dummy ignition module, check that is resistance is between 1.8 and 2.5 ohms.\nThe XR25 test kit can only be used to carry out fault finding operations on computers with the airbag function. Computers with the \"pretensioner\" function should be checked with the XRBAG and in accordance with the checks described in the fault finding section.\nThe ignition has to be turned off and then turned on again so that the warning light extinguishes after the fault memory has been erased using the command G0**.\natt64 1.0",
+      "visual_description": "Text-only procedural introduction page detailing fault-finding prerequisites, special tooling, resistance limits, and memory erase command; no diagrams or illustrations."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, N°48, S8, D49, 1.Ab, G0**, G13*, G70*, V9, FI21549, att64 1.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "XR25 fiche, N°48, S8, D49, bargraph, airbag pretensioners, computer locked, configuration, G0**, G13*, G70*, V9, resistance, insulation, short circuit, leakage, كارت XR25, كشف أعطال, بارغراف, كمبيوتر إيرباج, قفل الكمبيوتر, شورت, دائرة مفتوحة",
+      "page_number": 1134,
+      "section_title": "FAULT FINDING - XR25 FICHE",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nFAULT FINDING - XR25 FICHE\nN°48 | S8 | code: D 4 9 | read: 1.Ab\nBargraphs:\n1: COMPUTER | CODE PRESENT\n2: *02 FEED VOLTAGE\n3: (blank)\n4: (blank)\n5: *05 RESISTANCE | DRIVER'S AIRBAG CIRCUIT | INSULATION *25\n6: *06 LINE 1 RESISTANCE | PASSENGER AIRBAG CIRCUIT | LINE 2 RESISTANCE *26\n7: (blank) | PASSENGER AIRBAG CIRCUIT | LINES 1 OR 2 INSULATION *27\n8: *08 DEFECT IN LINE ON DRIVER'S SIDE | PRE-TENSIONER CIRCUITS | DEFECT IN LINE ON PASSENGER SIDE *28\n9: (blank) | PRE-TENSIONER CIRCUITS | LINE INSULATION *29\n10: SHORT CIRCUIT LEAKAGE AT +12V | FAULTY WARNING LIGHT CIRCUIT | CIRCUIT OPEN LEAKAGE AT 0V\n\nAIRBAG PRETENSIONERS\nMemory del.: G 0 * *\nEnd of test: G 13 *\nADDITIONAL CHECKS: 01 Computer feed v.\n\n11: (blank)\n12: (blank)\n13: Computer STATUS\n14: (solid bar) COMPUTER LOCKED\n15: (blank)\n16: COMPUTER CONFIGURATION (fixed display)\n17: (solid bar) WITH PASSENGER AIRBAG\n18: WITH SEATBELT PRETENSIONERS\n19: WITH DRIVER'S SIDE AIRBAG\n20: (blank)\n\nCONTROL MODE: G..*\n72 Writ. after-sales date\n73 Read. after-sales date\nHelp: V 9\nReturn to diag. mode: D\nPart No.: G 70 *\n15 ANG\nFI21549\natt64 1.0",
+      "visual_description": "Reproduction of XR25 diagnostic fiche N°48 (FI21549, cassette 15 ANG) for AIRBAG PRETENSIONERS, showing selector position S8, code D 4 9, 7-segment display readout 1.Ab, numbered bargraph rows 1 to 20 with fault codes (*02, *05, *06, *08, *25, *26, *27, *28, *29), initial status indicators for rows 14, 17, 18, 19, and right-hand command reference columns (01, G 0**, G 13*, G..*, 72, 73, V 9, D, G 70*)."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, att64 1.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "XR25 fiche, bargraph, fault present, fault memorised, status bargraph, dialogue, asterisk command, initial status, بارغراف, لمبة العطل, عطل حالي, عطل مسجل, حالة الكمبيوتر, جهاز XR25",
+      "page_number": 1135,
+      "section_title": "FAULT FINDING - XR25 FICHE (REPRESENTATION OF THE BARGRAPHS)",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nFAULT FINDING - XR25 FICHE\nREPRESENTATION OF THE BARGRAPHS\n\nREPRESENTATION OF A FAULT (always on a coloured background)\nIf illuminated, there is a fault with the product tested. The associated text defines the fault.\nThis bargraph can be:\n- Permanently illuminated : fault present\n- Flashing : fault memorised.\n- Extinguished : fault absent or not tested.\n\nREPRESENTATION OF A STATUS (always on a white background)\nBargraph always located at the top on the right.\nIlluminates when dialogue is established with the computer for the product.\nIf it remains extinguished:\n- the code does not exist,\n- there is a fault on the tool, the computer or the XR25 / computer link.\nThe following representation of the bargraphs shows their initial status:\nInitial status: (ignition on, engine stopped, no operator action).\nUndefined | is illuminated if the function or condition on the fiches is met.\nExtinguished | extinguishes when the function or condition on the fiches is no longer met.\nIlluminated | extinguishes when the function or condition on the fiches is no longer met.\n\nADDITIONAL INFORMATION\nSome bargraphs have a *. The * command, when the bargraph is illuminated, allows additional information about the type of fault or current status to be displayed.\natt64 1.0",
+      "visual_description": "Legend diagrams showing XR25 bargraph box representations: a fault bargraph on a shaded/coloured cell, a status bargraph on the top-right white cell, and the three initial-status cell symbols (diagonal half-filled for Undefined, blank rectangle for Extinguished, and solid black rectangle for Illuminated)."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XRBAG, DI8811, A, B, C, D, C0, C1, C3, A1, A3",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "XRBAG fiche, DI8811, independent computer, pretensioner, C0, C1, C3, A1, A3, +12 Volts, Masse, 1.6 to 4.6 ohms, insulation, 100.h, 9999 flashing, left hand seat, right hand seat, ضفيرة الشداد, فيشة C0, فيشة C1, فيشة C3, قياس مقاومة, أوم, أرضي, كهرباء 12 فولت, جهاز XRBAG",
+      "page_number": 1136,
+      "section_title": "FAULT FINDING - XRBAG FICHE",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners (88)\n\nFAULT FINDING - XRBAG FICHE\nDI8811\n+12 Volts -> A1\nMasse -> A3\nA Independent computer (C0)\nB To the left hand seat\nC To the right hand seat\nD Pretensioner\nConnectors: C0, C1 (M / F), C3 (M / F)\n\nPRETENSIONERS\nMeasuring point | Correct value\nC0, C1 and C3 | 1.6 to 4.6 ohms\n\nCorrect insulation value:\ndisplay > 100.h or 9999 flashing",
+      "visual_description": "Schematic wiring and test-point diagram DI8811 for the XRBAG test kit on an independent pretensioner computer (A): computer A has main connector C0 and a dotted side power connector with +12 Volts at pin A1 and Masse (ground) at pin A3. Two two-wire harnesses exit C0 down to inline connectors C1 (labeled M and F) at the left-hand seat (B) and right-hand seat (C), continuing into connectors C3 (labeled M and F) at each seat belt pretensioner unit (D). Below the legend is a measurement table specifying 1.6 to 4.6 ohms at measuring points C0, C1, and C3, and insulation display > 100.h or 9999 flashing."
+    }
+  ]
+}

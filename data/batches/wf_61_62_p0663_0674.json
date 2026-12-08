@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_61_62_p0663_0674",
+  "chapter_or_system": "HVAC / Air Conditioning",
+  "notes": "Visual agent ingestion: Heating & Air Conditioning (HVAC / Compressor / Blower) (p.663-674)",
+  "pages": [
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98853R, 98854R, 56 F, 55 G",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating, distribution unit, heater box, engine compartment, scuttle panel, wiring harness, mudguard, battery, windscreen wiper motor, fan motor, blower, chauffage, bloc de répartition, tablier, faisceau, تكييف, تدفئة, علبة التوزيع, ضفيرة, حوض الموتور, مروحة, مساحات, بطارية",
+      "page_number": 663,
+      "section_title": "61 HEATING - Distribution unit",
+      "transcribed_text": "In the engine compartment.\nOn the left hand side:\nDisconnect the engine wiring connectors.\nRemove the front left hand mudguard (see 56 F).\nUnclip the wiring mounting clips.\nDisconnect the wing mounted indicator repeater.\nThread the wiring through to the passenger compartment.\n\nIn the scuttle panel.\nRemove:\n– the right hand scuttle panel grille (see 55 G),\n– the battery.\nDisconnect the fuse mountings.\nDisconnect the connections for the windscreen wiper motor and the fan motor.\nThread the wiring through to the passenger compartment.",
+      "visual_description": "Two technical line illustrations showing wiring harness disconnection steps for removing the heating distribution unit. Left diagram (98853R): view of the left-hand engine compartment beside the coolant expansion tank, air filter housing, and strut tower; two black arrows point to the engine wiring harness connectors inside the relay/fuse box housing. Right diagram (98854R): view into the right-hand scuttle panel area with the grille removed, showing the wiper linkage and an arrow pointing to the fuse/wiring connector mountings near the blower/wiper motor area."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "645, 444, 207, DI98463, 98884R, 98851R, 98852R, 71 B, 71 E, P",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating, distribution unit, fuse box, ignition switch, steering column, door wiring, earth wires, windscreen pillar, inner sill, blanking plugs, boîte à fusibles, colonne de direction, masse, تكييف, تدفئة, علبة الفيوزات, ضفيرة, أرضي, عمود الدركسيون, قوايم",
+      "page_number": 664,
+      "section_title": "61 HEATING - Distribution unit",
+      "transcribed_text": "Disconnect the connectors under the fuse box, then the ignition switch connector. Remove the steering column.\n\nRemove the two bolts for the front door wiring connectors and thread the wiring through to the passenger compartment.\n\nRemove the trim from the inner sills and the right and left hand windscreen pillars (see 71 B and 71 E).\nDisconnect the wiring and remove bolts (P) from the earth wires.\n\nRemove the two lower blanking plugs.",
+      "visual_description": "Four technical line drawings detailing interior and door wiring disconnection for distribution unit removal. Top-left (DI98463): passenger compartment fuse/control unit (labeled 645) with corrugated wiring looms routed above it (callouts visible include 444, 207, and loom labels near the top-left/left). Top-right (98884R): front door A-pillar hinge area with two arrows pointing to the two bolts securing the front door wiring connector. Bottom-left (98851R): lower sill and A-pillar footwell with trim removed, showing the wiring connector and earth bolt labeled P. Bottom-right (98852R): lower footwell area above the pedals showing a flat-blade tool prying out a lower blanking plug (indicated by an arrow)."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98885R, 98855R, 1, Q",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating, distribution unit, front seats, seat belt pretensioner, airbag computer, dashboard removal, windscreen pillars, tableau de bord, prétensionneur, calculateur airbag, طبلون, كراسي أمامية, إيرباج, شداد حزام, علبة التوزيع",
+      "page_number": 665,
+      "section_title": "61 HEATING - Distribution unit",
+      "transcribed_text": "Remove the front seats.\nDisconnect the seat belt pretensioner wiring harness.\nRelease the wiring.\nDisconnect the connector (1) for the airbag computer.\n\nRemove the trim from the windscreen pillars.\nRemove the four dashboard mounting nuts (Q).\nRemove the dashboard with care (two people required).\n\nMark the position of and if possible replace the various mountings and clips for the wiring to facilitate refitting.",
+      "visual_description": "Two technical line drawings for interior disassembly before distribution unit removal. Left (98885R): floor tunnel and handbrake/gearshift area showing the seat belt pretensioner wiring harness routed along the center tunnel to the airbag computer connector labeled 1. Right (98855R): side view of the dashboard end and A-pillar with two arrows labeled Q pointing to the upper and lower dashboard mounting nuts."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "Elé. 1288, XR BAG, 99065R, 98817R, R, S, T",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating, distribution unit, scuttle panel, fan assembly, heater radiator, refitting, steering wheel, airbag, rotary switch, XR BAG, Elé. 1288, bloc de répartition, radiateur de chauffage, طبلون, علبة التوزيع, سربنتينة سخنة, إيرباج, طارة, فك وتركيب",
+      "page_number": 666,
+      "section_title": "61 HEATING - Distribution unit",
+      "transcribed_text": "Remove the upper scuttle panel seal and the external air inlet grilles.\nRemove:\n– the fan assembly (see page 61-8),\n– the distribution unit mounting bolt (R).\n\nIn the passenger compartment\nRemove:\n– the 2 distribution unit mounting bolts (S),\n– the bracket retaining bolt (T).\nRemove the heater radiator (see page 61-30).\n\nREFITTING\nRefit:\n– first of all, bolt (R) ,\n– the distribution unit in the passenger compartment.\nWhen refitting the following must be observed:\n– the correct routing for all wiring\n– adequate spacing to allow the dashboard to be correctly positioned.\n\nRefitting the steering wheel with airbag\nEnsure the rotary switch under the steering wheel is correctly positioned.\nIf this switch is suspected to be incorrectly positioned, the method described in section 88 of the \"AIRBAG\" Workshop Repair Manual must be followed.\nRenew the steering wheel nut after each removal (pre-bonded nut) (on vehicle with an airbag).\n\nIMPORTANT : as a safety precaution, before reconnecting the airbag, check the status of the system using the tool XR BAG (Elé. 1288) ( see section 88 of the \"AIRBAG\" Workshop Repair Manual).\n\nRefit the fan assembly.",
+      "visual_description": "Two technical line drawings showing the mounting fasteners of the heating distribution unit. Top-left (99065R): view into the scuttle panel plenum opening showing mounting bolt R securing the distribution unit from the engine/scuttle side. Bottom-left (98817R): view inside the passenger compartment under the dashboard showing the distribution unit housing with two mounting bolts labeled S and the bracket retaining bolt labeled T."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98821R1, 99066S, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating, resistance unit, blower resistor, fan speed resistor, scuttle panel, air inlet grille, résistance de chauffage, pulseur, مقاومة مروحة, مقاومة التكييف, مروحة الصالون, حوض المساحات",
+      "page_number": 667,
+      "section_title": "61 HEATING - Resistance unit",
+      "transcribed_text": "REMOVAL\nThe scuttle panel upper seal and the external air inlet grille must be removed to reach the resistance unit.\nDisconnect connectors (A) and remove the two mounting bolts.\nRemove the resistance unit.\n\nNOTE : if the resistances are removed after being damaged, check that the fan rotates freely, otherwise replace it.\n\nThere are no special notes for refitting.",
+      "visual_description": "Two technical line drawings of the heater blower resistance unit. Left (98821R1): view inside the scuttle panel area with arrows pointing to the resistance unit housing and electrical connectors labeled A. Right (99066S): detailed isometric view of the blower resistor pack showing the coiled wire resistor elements, thermal cut-out/fuse, and multi-pin terminal blades inside its plastic flange housing."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "91096-1R, A, B, C, D, E, F, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, AC circuit, refrigeration cycle, compressor, condenser, evaporator, expansion valve, dehydrating bottle, trifunction pressostat, R134a, climatisation, circuit frigorifique, compresseur, condenseur, évaporateur, دورة التكييف, كمبريسور, سربنتينة تكييف, ثلاجة تكييف, فلتر دراير, بلف أكسبنشن, بلف ثلاجة, حساس ضغط ثلاثي",
+      "page_number": 668,
+      "section_title": "62 AIR CONDITIONING - General",
+      "transcribed_text": "(Diagram callouts: A, B, C, D, E, F, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15; legend on page 669)",
+      "visual_description": "Full-page schematic diagram (91096-1R) of the air conditioning refrigeration circuit divided between passenger compartment (A, above horizontal line) and engine compartment (B, below horizontal line), with scuttle panel grille E and air outlet arrows D. Shows airflow C through condenser 2, engine radiator 12, and dual cooling fans 11; cutaway compressor 1 pumping high pressure vapour (15) to condenser 2; high pressure liquid (13) flowing from condenser 2 through dehydrating bottle 3, trifunction pressostat 4, and high pressure bleed 5 to expansion valve 6; low pressure vapour (14) flowing through evaporator 8 (with ventilation fan 10 and intake F), regulated by expansion valve thermostatic regulation bulb 7, past low pressure bleed 9 back to compressor 1."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "R134a, SANDEN SP 10, P.A.G., A, B, C, D, E, F, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, consumables, compressor oil, SANDEN SP 10, PAG oil, 135 cm3, R134a, 750 g, refrigerant fluid, condenser, evaporator, dehydrating bottle, trifunction pressostat, expansion valve, climatisation, huile compresseur, fluide réfrigérant, فريون, R134a, زيت كمبريسور, شحن تكييف, 750 جرام, 135 سم3",
+      "page_number": 669,
+      "section_title": "62 AIR CONDITIONING - General",
+      "transcribed_text": "A Passenger compartment\nB Engine compartment\nC External air\nD To air mixing unit\nE Scuttle panel grille\nF External air or recycled air\n\n1 Compressor\n2 Condenser\n3 Dehydrating bottle\n4 Trifunction pressostat\n5 High pressure bleed\n6 Expansion valve\n7 Expansion valve thermostatic regulation\n8 Evaporator\n9 Low pressure bleed\n10 Ventilation fan\n11 Cooling fan\n12 Engine radiator\n13 High pressure liquid\n14 Low pressure vapour\n15 High pressure vapour\n\nConsumables:\n– Compressor oil\n  SANDEN SP 10 (P.A.G.)\n  135 cm³\n– Refrigerant fluid\n  R134a\n  750 g",
+      "visual_description": "Text-only legend and consumables specification page corresponding to the air conditioning circuit diagram (91096-1R) on page 668."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "R134a, R12, SANDEN SP 10, P.A.G. SP 10",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "R134a, R12, refrigerant fluid, compressor oil, SANDEN SP 10, PAG SP 10, variable displacement compressor, milky emulsion, inspection window, climatisation, fluide réfrigérant, huile PAG, فريون R134a, زيت كمبريسور, زيت PAG, زجاجة بيان الفريون",
+      "page_number": 670,
+      "section_title": "62 AIR CONDITIONING - General",
+      "transcribed_text": "INFORMATION CONCERNING REFRIGERANT FLUID R134a\n\nDue to concerns about protecting the environment, the authorities now impose the use of refrigerant fluid R134a in air conditioning systems.\n\nThe presence of chlorine in refrigerant fluid R12 means that it is no longer able to be used since it damages the ozone layer.\n\nThe use of the new product has led to design changes in the various components in the air conditioning system.\n\nA label in the engine compartment shows the specification of the refrigerant fluid.\n\nSection \"Air conditioning - new refrigerant R134a\" gives more details on this development.\n\nThe most important recommendation is for the use of SANDEN SP 10 oil for the variable displacement compressor and the fitting of the pipes in the circuit.\n\nIMPORTANT: if P.A.G. SP 10 oil is spilt on plastic parts or paintwork, wipe it off immediately using an absorbent cloth.\n\nNOTE : in the circuits for R134a, the oil forms an emulsion with the refrigerant fluid, giving the mixture a \"milky\" appearance which no longer allows fault finding using the inspection window.",
+      "visual_description": "Text-only technical bulletin and precautions page regarding R134a refrigerant fluid and SANDEN SP 10 (P.A.G.) compressor oil."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99064R, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, ventilation fan unit, particle filter, cabin filter, evaporator temperature sensor, recycling motor, expansion valve, recycling flap, evaporator unit, pulseur, filtre à particules, détendeur, évaporateur, مروحة تكييف, فلتر تكييف, حساس ثلاجة, بلف ثلاجة, بوابة هواء, ريسيركوليشن",
+      "page_number": 671,
+      "section_title": "62 AIR CONDITIONING - General",
+      "transcribed_text": "1 Ventilation fan unit\n2 Ventilation fan\n3 Particle filter\n4 Evaporator temperature sensor\n5 Recycling motor\n6 Expansion valve\n7 Component unit\n8 Recycling flap\n9 Evaporator unit",
+      "visual_description": "Exploded cutaway technical illustration (99064R) showing the air conditioning evaporator unit (9) separated from the ventilation fan unit (1). Callouts identify the ventilation fan (2), particle/cabin filter (3) visible inside the cutaway housing, evaporator temperature sensor (4), recycling motor (5) mounted atop the fan housing, expansion valve (6) on the side of the evaporator box, component unit (7), and recycling flap (8)."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98114R, A, C, D",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, operating principle, temperature control knob, air flow knob, recycling position, recirculation button, AC button, 6 speed fan, commande de climatisation, recyclage, لوحة تكييف, بكرة الحرارة, زرار التكييف, ريسيركوليشن, سرعات المروحة",
+      "page_number": 672,
+      "section_title": "62 AIR CONDITIONING - Operating principle",
+      "transcribed_text": "TEMPERATURE CONTROL KNOB (A)\nThis control has the same function as described in the heating section, as long as the air conditioning control (D) is turned off.\n\nWhen the air conditioning control (D) is ON the air is first cooled then dried by the evaporator, then a greater or lesser amount is warmed by passing through the heater radiator depending on the position of knob (A).\n\nIN THE RECYCLING POSITION : air is not taken from outside the vehicle but is taken continuously from inside the passenger compartment. It therefore has the minimum possible temperature.\n\nMoving knob (A) to the right allows the temperature of the air to be adjusted .\n\nAIR FLOW KNOB (C)\nThis control has the same function as described in the heating section.\n\n6 positions are used to adjust the speed of the fan, in contrast to 4 for the heating version.\n\nRecycling is only active when button (C) is depressed.",
+      "visual_description": "Technical line drawing (98114R) of the dashboard A/C control panel featuring three rotary dials (temperature control knob A on the left, air distribution dial in the center, and 6-position fan speed dial marked 0, 2, 4, 6 on the right) and two push buttons between the center and right dials: the upper air recycling button labeled C and the lower AC button labeled D."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98114R2, 99060R1, A, B, C, D, S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, operating principle, AC control, air flow control, evaporator icing, temperature sensor, mixing flap, recycling position, capteur de température évaporateur, volet de mixage, زرار AC, حساس ثلاجة التكييف, منع تجمد الثلاجة, بوابة الخلط, ريسيركوليشن",
+      "page_number": 673,
+      "section_title": "62 AIR CONDITIONING - Operating principle",
+      "transcribed_text": "AIR CONDITIONING CONTROL KNOB (D)\nThis control turns the air conditioning system on and off.\nIts use permits:\n– the temperature of the air inside the passenger compartment to be lowered,\n– the humidity of the air blown into the passenger compartment to be decreased (assists demisting).\n\nDEACTIVATED : the air conditioning system is not operational, the system has the same functions as a vehicle without air conditioning.\n\nACTIVATED : the air conditioning system is operational. This is the normal position of use. Air is taken from outside the vehicle and is constantly renewed.\n\nRECYCLING POSITION : the air conditioning system is operational. Air is taken from inside the passenger compartment and is recycled with no external air being admitted.\nThis position allows the temperature in the passenger compartment to be lowered quickly and isolates the passenger compartment from the external atmosphere (driving in polluted areas).\nProlonged use of this position may cause slight misting of the windows due to the air in the passenger compartment becoming stale (smokers).\nIt is therefore preferable to turn the recycling mode off as soon as the polluted area is left or the required temperature is reached.\n\nNOTE : The air conditioning control will only start the system if the air flow control (B) is set to a position other than 0.\n\nSPECIAL SYSTEM FEATURES\nThe temperature of the air leaving the evaporator is not adjustable. The temperature sensor (S) has an additional \"safety\" function to prevent the evaporator from icing up.\n\nMoving control knob (A) which operates the mixing flap ensures the required air temperature is obtained.",
+      "visual_description": "Two technical line drawings. Top (98114R2): A/C control panel highlighting the 6-position air flow/fan speed knob (B) on the right, the AC button (D) below center-right, and temperature knob (A/C mark) on the left. Bottom-right (99060R1): view of the evaporator housing with an arrow pointing to the evaporator temperature sensor labeled S mounted on the upper housing."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, customer complaints, diagnostic charts, air distribution fault, air flow fault, no heating, ventilation fan, recycling flap, no cold air, cooling fans, recherche de pannes, effets client, أعطال التكييف, تشخيص أعطال, مفيش ساقعة, مروحة الصالون, مروحة الريداتير, تسخين",
+      "page_number": 674,
+      "section_title": "62 AIR CONDITIONING - Fault finding - Customer complaints",
+      "transcribed_text": "Air distribution fault (cable controlled flaps) — Chart 1\nAir flow fault — Chart 2\nLack of heating efficiency — Chart 3\nNo heating — Chart 4\nToo much heating — Chart 5\nInsufficient heat to the rear seats — Chart 6\nLack of demisting - de-icing efficiency — Chart 7\nLack of ventilation efficiency — Chart 8\n\nTHE PASSENGER COMPARTMENT VENTILATION FAN DOES NOT OPERATE — Chart 9\n\nPASSENGER COMPARTMENT FAULTS\nControls stiff — Chart 10\n\nTHE RECYCLING FLAP DOES NOT OPERATE — Chart 11\n\nAIR CONDITIONING FAULTS\nNo cold air — Chart 12\nToo much cold air — Chart 13\nLack of efficiency — Chart 14\n\nTHE COOLING FANS DO NOT OPERATE\nGeneral fan fault — Chart 15\nSlow speed fan fault — Chart 16\n\ne64640.1",
+      "visual_description": "Structured text-only diagnostic index table mapping heating, ventilation, recycling flap, air conditioning, and cooling fan customer complaints to fault finding Charts 1 through 16 (reference e64640.1)."
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "batch_id": "wf_83_p0921_0926",
+  "chapter_or_system": "Instrument Panel",
+  "notes": "Visual agent ingestion: Instrument Panel, Dashboard & Level/Temp Sensors (p.921-926)",
+  "pages": [
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "R34, track 1, track 2, track B6",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, fault finding, engine coolant temperature needle, maximum, engine cold, short circuit to earth, coolant temperature sensor, R34, track B6, black module, grey connector, K engine, E engine, F engine, tableau de bord, sonde température eau, aiguille au maximum, court-circuit à la masse, بحث أعطال, تابلوه, عداد الحرارة, أمبير الحرارة, حساس الحرارة, قفلة أرضي, فيشة R34, موتور K4M",
+      "page_number": 921,
+      "section_title": "FAULT FINDING — THE ENGINE COOLANT TEMPERATURE NEEDLE STAYS ON MAXIMUM (IGNITION ON), ENGINE COLD",
+      "transcribed_text": "INSTRUMENT PANEL\nInstrument panel — 83\n\nFAULT FINDING\n\nTHE ENGINE COOLANT TEMPERATURE NEEDLE STAYS ON MAXIMUM (IGNITION ON), ENGINE COLD\n-> Short circuit of the coolant temperature sensor through earth.\n-> Check that the sensor is correctly connected and check the condition of the connector terminals and the wires.\n- If faulty -> Repair.\n- If correct -> Ignition on, disconnect the connector on the coolant temperature sensor. Does the needle return to the cold engine position?\n  - If yes -> Replace the sensor.\n  - If no -> Check the insulation of the line between track 1 (E and K engines) or track 2 (F engines) of the sensor connector and track B6 on the black module of connection R34 (engine/dashboard) then between track B6 and track 1 of the grey connector on the instrument panel\n    - If faulty -> Repair the connections and the link.\n    - If correct -> Check the condition of the instrument panel connector and its pins.\n      - If faulty -> Repair.\n      - If correct -> Replace the instrument panel",
+      "visual_description": "Full-page diagnostic fault-finding flowchart with rectangular boxes and directional decision arrows (correct, faulty, yes, no). Traces diagnosis of a coolant temperature gauge needle stuck at maximum when cold due to a short circuit to earth, testing sensor disconnection, wiring insulation between sensor track 1 (E/K engines) or track 2 (F engines), intermediate engine/dashboard connector R34 (black module, track B6), and instrument panel grey connector (track 1), down to replacing the instrument panel."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "Mot. 1264-01, Mot. 1265, Mot. 1265-01, 97163R6, 96420R2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "fuel level sensor, sender-gauge assembly, special tooling, Mot. 1264-01, Mot. 1265, Mot. 1265-01, quick release unions, green supply pipe, red return pipe, rear seat flap, gauge nut, jauge à carburant, dépose, outil spécial, طرمبة بنزين, عوامة بنزين, الكنبة الخلفية, لاكور بنزين, بنسة لاكور, صامولة العوامة, فيشة طرمبة البنزين",
+      "page_number": 922,
+      "section_title": "Fuel level sensor — SPECIAL TOOLING / REMOVING THE SENDER-GAUGE ASSEMBLY",
+      "transcribed_text": "INSTRUMENT PANEL\nFuel level sensor — 83\n\nSPECIAL TOOLING\nMot. 1264-01: Wrench for removing gauge nut\nMot. 1265 or Mot. 1265-01: Pliers for removing quick release unions\n\nIMPORTANT:\nBefore working on the fuel level sender unit, the following precautions must be observed:\n- Do not smoke.\n- Keep all flames or incandescent materials away from the working area.\n\nREMOVING THE SENDER-GAUGE ASSEMBLY\nThe sender-gauge assembly can be removed through the flap located under the rear seat and does not require the tank to be removed.\n\nDisconnect the battery.\nLift the rear seat.\nRemove the plastic cover from the fuel gauge.\nDisconnect the electrical connector (1).\nRelease the clips (2).\nThen disconnect the fuel supply pipe (3) (identified by a green quick release union) and the fuel return pipe (4) (identified by a red quick release union) using the special pliers Mot. 1265 or Mot. 1265-01.\n\nATTENTION : when removing the pipes, fuel may splash out due to the residual pressure. Use protective covers.",
+      "visual_description": "Two technical line illustrations: Left (97163R6) shows a top-down view of the fuel sender-gauge assembly through the access opening under the rear seat with callouts 1 (electrical connector), 2 (clips), 3 (fuel supply pipe), 4 (fuel return pipe), 5 (mounting ring nut), B (housing orientation arrow), E (tank opening rim), and F (reference alignment arrow). Right (96420R2) shows special pliers Mot. 1265 / Mot. 1265-01 engaging a quick-release fuel line union with arrows indicating handle compression and pull direction."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "Mot. 1264-01, A1, A2, B1, B2, C1, C2, 97163R7, 97162R1",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "fuel level sensor, refitting, mounting nut, 3.5 daN.m, Mot. 1264-01, reference arrow F, O-rings, seal, connection, A1, A2, B1, B2, C1, C2, jauge à carburant, repose, couple de serrage, ربط صامولة العوامة, عزم ربط, جوان العوامة, طرمبة بنزين, عوامة, ترتيب بنات الفيشة, فيشة طرمبة البنزين",
+      "page_number": 923,
+      "section_title": "Fuel level sensor — REFITTING THE SENDER-GAUGE ASSEMBLY / CONNECTION",
+      "transcribed_text": "INSTRUMENT PANEL\nFuel level sensor — 83\n\nRelease the connector and the pipes on the gauge side.\nRemove the mounting nut (5) from the sender-gauge assembly using tool Mot. 1264-01.\nRelease the nut, remove the tool, slacken the nut by hand and remove it.\nRemove the sender-gauge assembly.\nNOTE: if several hours are to elapse between removing and refitting the sender-gauge assembly, replace the nut onto the tank to prevent distortion.\n\nREFITTING THE SENDER-Gauge ASSEMBLY\nSpecial features\nCheck that the seal is not damaged and renew it if necessary.\nReplace the seal on the tank before fitting the assembly.\nRefit the sender-gauge assembly onto the tank, rotating it so that it lines up with the reference arrow (F) along the longitudinal axis of the vehicle facing backwards.\nTighten the mounting nut of the sender-gauge assembly to a torque of 3.5 daN.m using tool Mot. 1264-01 whilst holding the gauge to prevent it from rotating.\nEnsure that the connector is clipped in correctly and that the quick release unions are correctly clipped on the pipes (presence of 2 O-rings).\nReconnect the battery.\n\nCONNECTION",
+      "visual_description": "Two technical illustrations: Bottom-left (97163R7) shows the top of the installed fuel sender-gauge module aligned so its housing arrows point toward reference arrow F on the tank opening along the vehicle's longitudinal axis. Right (97162R1) shows an exploded assembly of wrench Mot. 1264-01, threaded mounting nut, fuel sender-gauge/pump unit with float arm, and lower tank seal, plus an inset diagram of the 6-pin electrical connector identifying pins A1, B1, C1 (lower row) and A2, B2, C2 (upper row)."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "A1, A2, B1, B2, C1, C2",
+      "has_illustration": false,
+      "has_wiring_diagram": true,
+      "keywords": "fuel level sensor, connector pinout, A1, A2, B1, B2, C1, C2, earth, fuel level warning light, gauge information, pump, resistance check, ohms, float height H, mm, jauge à carburant, brochage, résistance, hauteur flotteur, فيشة العوامة, قياس مقاومة العوامة, أوم, ارتفاع العوامة, لمبة البنزين, طرمبة بنزين",
+      "page_number": 924,
+      "section_title": "Fuel level sensor — CONNECTION / Check / Measuring the height H",
+      "transcribed_text": "INSTRUMENT PANEL\nFuel level sensor — 83\n\nCONNECTION\nTrack | Allocation\nA1 | Earth\nA2 | Fuel level warning light\nB1 | Gauge information to instrument panel\nB2 | Not used\nC1 | + Pump\nC2 | - Pump\n\nCheck\nIndication | Value between terminals A1 and B1 (in Ω)\n4/4 | 7 maximum\n3/4 | 54.5 ± 7\n1/2 | 98 ± 10\n1/4 | 155 ± 16\nMinimum level | 300 ± 20\n\nCheck that the resistance varies by moving the float.\n\nIndication | Height H (in mm)\n4/4 | 161\n3/4 | 142\n1/2 | 120\n1/4 | 100\nMinimum level | 23\n\nMeasuring the height H\nWith the gauge removed, place it on a flat surface. H is the height measured between the float pin and the work surface.\nNOTE: all these values are given for information only.",
+      "visual_description": "Text and three reference tables: 1) 6-pin connector track allocation table (A1 Earth, A2 Fuel level warning light, B1 Gauge information, B2 Not used, C1 + Pump, C2 - Pump); 2) Resistance specification table in Ohms between terminals A1 and B1 from 4/4 (7 Ω max) to Minimum level (300 ± 20 Ω); 3) Float height H table in mm from 4/4 (161 mm) to Minimum level (23 mm). No diagrams present."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "9889BR1, 83-35",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "oil level sensor, filament, resistivity, 30 seconds, combined indicator, coolant temperature, fault finding, F engines, location, 83-35, sonde niveau d'huile, moteur F, voyant niveau mini, حساس مستوى الزيت, قياس الزيت بالتابلوه, لمبة الزيت, مكان حساس الزيت, عطل حساس الزيت",
+      "page_number": 925,
+      "section_title": "Oil level sensor — OPERATION / LOCATION / FAULT FINDING / CHECK",
+      "transcribed_text": "INSTRUMENT PANEL\nOil level sensor — 83\n\nOPERATION\nThe sensor consists of a filament with a high resistivity coefficient. A wire with a current passing through it does not have the same thermal conductivity when immersed in a liquid as it does in air.\nAfter a certain time, a difference in voltage at the sensor terminals is obtained depending on the depth to which the filament is immersed. This voltage difference is recorded by an electronic card which then sends this information to the level indicator.\nWhen the ignition is switched on, the oil level scale illuminates and the needle moves.\nAfter approximately 30 seconds, the scale extinguishes and the needle then indicates the coolant temperature.\n\nFAULT FINDING\nIf the scale on the combined indicator does not illuminate when the ignition is switched on, this means that the oil level sensor is faulty (disconnected or short-circuited). The coolant temperature is displayed straight away.\nNOTE: where the oil level function is associated to a minimum level warning light (depending on the engine), this light will illuminate if there is a fault (short circuit or open circuit).\n\nCHECK\nSee fault finding page 83-35 \"oil level receiver not working correctly\".\n\nLOCATION\nF engines",
+      "visual_description": "Line drawing (9889BR1) of the F engine block near the oil filter and engine wiring harness, with a vertical black arrow pointing to the oil level sensor mounted on the lower engine block next to the oil filter."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "99221S, 98711S, track 1, track 2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "coolant temperature sensor, thermistor, 115 C, overheating warning light, combined indicator, ohmmeter, 60 to 1250 ohms, track 1, K engine, E engine, track 2, F engine, location, sonde température eau, thermistance, moteur K, moteur E, moteur F, حساس حرارة المياه, ثرموستات, لمبة السخونة, قياس مقاومة حساس الحرارة, K4M, مكان حساس الحرارة",
+      "page_number": 926,
+      "section_title": "Coolant temperature sensor — OPERATION / LOCATION / FAULT FINDING / CHECK",
+      "transcribed_text": "INSTRUMENT PANEL\nCoolant temperature sensor — 83\n\nOPERATION\nA thermistor transmits a variation in resistance to the receiver as a function of the temperature of the coolant and an overheating switch illuminates the warning light on the instrument panel if the temperature reaches 115° C.\n\nSPECIAL NOTE\nWhen the instrument panel is fitted with a combined coolant temperature and oil level indicator, when the ignition is switched on, the oil level scale illuminates and the needle moves.\nAfter approximately 30 seconds, the scale extinguishes and the needle then indicates the coolant temperature.\n\nFAULT FINDING\nRefer to the \"instrument panel fault finding\" section.\n\nCHECK\nConnect an ohmmeter between track 1 (K and E engines) or track 2 (F engines) of the sensor and vehicle earth.\nCorrect value: 60 to 1 250 Ω.\n\nLOCATION\nF engines\nE and K engines",
+      "visual_description": "Two technical line drawings showing coolant temperature sensor locations: Top-right (99221S) shows F engines cylinder head coolant housing with hoses, harness, and sensor. Bottom-right (98711S) shows E and K engines coolant outlet housing with radiator/heater hoses and two mounted sensors/connectors on the left side of the housing."
+    }
+  ]
+}

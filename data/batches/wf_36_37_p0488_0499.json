@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_36_37_p0488_0499",
+  "chapter_or_system": "Steering",
+  "notes": "Visual agent ingestion: Steering Assembly, Power Steering & Mechanical Controls (p.488-499)",
+  "pages": [
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "Dir. 1306, Dir. 1306-01, DI3601, SMI, TRW",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, axial ball joint, inner tie rod, steering rack, steering box, SMI, TRW, Dir. 1306, Dir. 1306-01, boitier de direction, rotule axiale, biellette, علبة الدريكسيون, بارة داخلية, كوز الدريكسيون, تيش دريكسيون داخلي",
+      "page_number": 488,
+      "section_title": "36 STEERING ASSEMBLY - Axial ball joint",
+      "transcribed_text": "STEERING ASSEMBLY\nAxial ball joint\n36\n\nThe axial ball joint may be replaced with the steering box on the vehicle. Tool Dir. 1306 or Dir. 1306-01 is used to lock the steering rack to the steering box.\n\nIMPORTANT : to avoid damaging the gear and the rack during this operation, it is VITAL to hold the rack using tool Dir. 1306 for an SMI unit or tool Dir. 1306-01 for a TRW unit.",
+      "visual_description": "Exploded mechanical diagram (ref. DI3601) showing the central steering rack assembly in dashed lines with left and right axial ball joints (inner tie rods), stop washers/locking rings, and outer track rod end ball joints enclosed in dashed boxes, alongside detached outer ball joint ends with lock nuts."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "Dir. 1305, Dir. 1306, Dir. 1306-01, T.Av. 476, 85965R, 95670R, SMI, TRW",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, axial ball joint, tightening torques, special tooling, Dir. 1305, Dir. 1306, Dir. 1306-01, T.Av. 476, track rod end, gaiter, parallelism, SMI, TRW, couple de serrage, rotule axiale, souflet, بارة طرف, بارة داخلية, زرجينة بيض, كاوتشة اسكترا, ضبط زوايا, عزم ربط",
+      "page_number": 489,
+      "section_title": "36 STEERING ASSEMBLY - Axial ball joint",
+      "transcribed_text": "STEERING ASSEMBLY\nAxial ball joint\n36\n\nSPECIAL TOOLING REQUIRED\nDir. 1305: Tool for removing - refitting the axial ball joint\nDir. 1306: Tool for retaining the rack - SMI unit\nDir. 1306-01: Tool for retaining the rack - TRW unit\nT.Av. 476: Ball joint extractor\n\nTIGHTENING TORQUES (in daN.m)\nAxial ball joint:\n- SMI: 5\n- TRW: 8\nBall joint nut: 3.5\nBolt on parallelism adjustment sleeve (tangential tightening): 2\nWheel bolts: 9\n\nREMOVAL\nDisconnect the track rod end using tool T.Av. 476.\nSlacken the parallelism adjustment sleeve and unscrew the ball joint unit while holding the axial ball joint with an open wrench at point \"P\".\nCount the number of threads used so the parallelism may be preset when refitting.\nRemove the plastic gaiter clip and remove the gaiter (cannot be re-used) (two metal clips for the TRW unit).",
+      "visual_description": "Two mechanical drawings: bottom-left (ref. 85965R) shows the front hub, brake disc, caliper, and stub axle carrier with ball joint extractor T.Av. 476 pressing out the track rod end ball joint; right (ref. 95670R) shows two open-ended wrenches separating the outer ball joint unit from the axial ball joint while holding flat \"P\" (marked with an arrow)."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "Dir. 1305, Dir. 1306, Dir. 1306-01, 97468R, 97468R1, 97469R, 83510-1R3, SMI, TRW",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, axial ball joint, Dir. 1305, Dir. 1306, Dir. 1306-01, 12 x 100 tap, LOCTITE, stop washer, locking ring, SMI, TRW, crémaillère, rondelle butée, taraud, اسكترا, جريدة مسننة, بارة داخلية, ورده لوك, لوك تايت",
+      "page_number": 490,
+      "section_title": "36 STEERING ASSEMBLY - Axial ball joint",
+      "transcribed_text": "STEERING ASSEMBLY\nAxial ball joint\n36\n\nTurn the wheels to release the rack teeth on the valve end.\nFit tool Dir. 1306 or Dir. 1306-01 engaging it into the pushrod housing (B), and tighten the two bolts (A).\nIn this position, slacken the axial ball joint using tool Dir. 1305.\n\nREFITTING\nNOTE : for SMI steering only, before refitting the new track rods, use a 12 X 100 tap in the threads at the end of the steering rack to remove all traces of LOCTITE from the original fitting and avoid any danger of the threaded parts seizing on refitting.\nRenew the assembly (2) - THIS IS ESSENTIAL.\nNOTE : this assembly (2) is not used for the TRW unit.",
+      "visual_description": "Four mechanical drawings: top-left (ref. 97468R) shows tool Dir. 1306 positioned on the steering rack teeth with two locking bolts (A); bottom-left (ref. 97468R1) shows an arrow sliding Dir. 1306 into the pushrod housing (B); top-right (ref. 97469R) shows axial ball joint wrench Dir. 1305 engaged on the inner tie rod; bottom-right (ref. 83510-1R3) shows an exploded rack end with (3) steering rack and flat (B), (2) stop washer and locking ring assembly, and (1) axial ball joint."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "Dir. 1305, 86111G1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, axial ball joint, LOCTITE FRENBLOC, stop washer, locking ring, air evacuation hole, gaiter, grease, Dir. 1305, soufflet, rondelle arrêt, اسكترا, بارة داخلية, شحم, كاوتشة اسكترا, ورده زنق",
+      "page_number": 491,
+      "section_title": "36 STEERING ASSEMBLY - Axial ball joint",
+      "transcribed_text": "STEERING ASSEMBLY\nAxial ball joint\n36\n\nRefit to the steering rack (3) :\n- the stop washer with the locking ring (2),\n- the new axial ball joint (1) after lightly coating the threads with LOCTITE FRENBLOC, so that the air evacuation hole is not blocked.\n\nChecking\nGently press on the gaiter to check the inflation of the other gaiter to verify the correct air circulation.\n\nBefore finally tightening the axial ball joint using tool Dir. 1305, check the tabs on the stop washer (2) fit correctly in the flats (B) on the steering rack.\nTighten the axial ball joint to the recommended torque.\nSet the steering to the centre point to equalise the air in the gaiters.\nFit a new gaiter and secure it with a new clip (after coating the gaiter seat on the axial ball joint with grease).",
+      "visual_description": "Technical diagram (ref. 86111G1) illustrating the stop washer and locking ring assembly in two views: (1) front circular face view showing inner locking tabs and outer slots, and (2) side cross-sectional profile view."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "T.Av. 476, PRJ3601, 85965R, 92215R1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "manual steering rack, steering box, tightening torques, T.Av. 476, track rod end, universal joint eccentric bolt, rubber protector, direction mécanique, boitier de direction, اسكترا عادية, علبة دريكسيون عادة, بارة طرف, مسمار صليبة الدريكسيون, عزم ربط",
+      "page_number": 492,
+      "section_title": "36 STEERING ASSEMBLY - Manual steering rack",
+      "transcribed_text": "STEERING ASSEMBLY\nManual steering rack\n36\n\nSPECIAL TOOLING REQUIRED\nT.Av. 476: Ball joint extractor\n\nTIGHTENING TORQUES (in daN.m)\nTrack rod end nuts: 3.5\nAxial ball joint: 5\nSteering box mounting bolts: 5.5\nSteering column universal joint eccentric bolt: 2.5\n\nREMOVAL\nDisconnect the track rod ends using tool T.Av. 476.\nCut the clip (2) securing the rubber protector.",
+      "visual_description": "Three technical illustrations: top (ref. PRJ3601) shows a complete manual steering rack assembly with pinion housing, gaiters, and tie rods; bottom-left (ref. 85965R) shows ball joint extractor T.Av. 476 removing the track rod end at the brake disc/stub axle carrier; bottom-right (ref. 92215R1) shows the engine bay steering pinion area with an arrow pointing to clip (2) securing the rubber protector boot."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "92216R, 85879R, 95670R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "manual steering rack, eccentric bolt, steering column universal joint, steering box, parallelism, reference marks, cardan de direction, boitier de direction, اسكترا عادية, صليبة الدريكسيون, مسمار صليبة, ضبط زوايا, بارة طرف",
+      "page_number": 493,
+      "section_title": "36 STEERING ASSEMBLY - Manual steering rack",
+      "transcribed_text": "STEERING ASSEMBLY\nManual steering rack\n36\n\nPush the protector back towards the bulkhead and remove:\n- the eccentric bolt (1) from the steering column universal joint,\n- the two bolts (2),\n- the steering box.\nNever unscrew the axial ball joints from the steering rack unless they are to be renewed.\nIf the steering box is to be replaced, the ball joint units at the stub axle carrier end must be retained.\nTo do this, slacken the parallelism adjustment sleeve and unscrew the ball joint unit while holding the axial ball joint with an open wrench at point \"P\".\n\nREFITTING\nRefitting is the reverse of removal.\nIf the steering box is new, fit the ball joint units in the position marked on removal.\nRefit the steering box and track rods to the vehicle.\nPosition the steering column universal joint and tighten the eccentric bolt.\nFit the rubber protector and secure it with a new plastic clip.\nCheck the parallelism.\nNOTE : the ball joint reference marks MUST be observed (one mark on the right hand unit, two marks on the left hand unit).",
+      "visual_description": "Three illustrations: top-left (ref. 92216R) shows the steering pinion and column universal joint with the rubber protector pushed back, pointing to eccentric bolt (1); bottom-left (ref. 85879R) shows the underside of the subframe with two arrows indicating steering box mounting bolts (2); top-right (ref. 95670R) shows two open wrenches removing the outer ball joint unit while holding flat \"P\" on the axial ball joint."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "M.S. 583, T.Av. 476, PRJ3602, 85965R, SMI, TRW",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "power assisted steering unit, power steering rack, M.S. 583, T.Av. 476, tightening torques, high pressure pipe, low pressure pipe, valve cylinder pipe, SMI, TRW, direction assistée, اسكترا باور, دريكسيون باور, مواسير باور, طلمبة باور, عزم ربط",
+      "page_number": 494,
+      "section_title": "36 STEERING ASSEMBLY - Power assisted steering unit",
+      "transcribed_text": "STEERING ASSEMBLY\nPower assisted steering unit\n36\n\nSPECIAL TOOLING REQUIRED\nM.S. 583: Hose clamp pliers\nT.Av. 476: Ball joint extractor\n\nTIGHTENING TORQUES (in daN.m)\nTrack rod end nut: 3.5\nAxial ball joint:\n- SMI: 5\n- TRW: 8\nSteering rack mounting bolts: 5\nSteering column universal joint eccentric bolt: 2.5\nHigh pressure pipe on valve and pump: 2.4\nLow pressure pipe on valve:\n- aluminium: 2.2\n- steel: 2.8\nValve / cylinder pipe: 1.4 to 1.7\n\nREMOVAL\nDisconnect the track rod ends using tool T.Av. 476.",
+      "visual_description": "Two illustrations: top (ref. PRJ3602) shows a complete power-assisted steering rack assembly with rotary control valve, rigid valve-to-cylinder hydraulic lines, mounting brackets, and gaiters; bottom-right (ref. 85965R) shows ball joint extractor T.Av. 476 disconnecting the track rod end at the brake disc/stub axle carrier."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "M.S. 583, 98869R, 92121R1, 92122R, 98868R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "power assisted steering unit, eccentric bolt, M.S. 583, oil reservoir, high pressure pipe, low pressure pipe, retaining bracket, air filter unit, direction assistée, réservoir huile, اسكترا باور, قربة زيت الباور, مواسير باور, مسمار صليبة, عمة الهوا",
+      "page_number": 495,
+      "section_title": "36 STEERING ASSEMBLY - Power assisted steering unit",
+      "transcribed_text": "STEERING ASSEMBLY\nPower assisted steering unit\n36\n\nRemove the eccentric bolt from the steering column universal joint.\nFit a clamp M.S. 583 to each of the pipes from the oil reservoir.\nNever clamp the high pressure pipes.\nRemove:\n- the air filter unit,\n- the high pressure pipe retaining bracket mounting,\n- the low pressure pipe retaining bracket mounting,",
+      "visual_description": "Four illustrations: top-left (ref. 98869R) shows the steering column universal joint near the bulkhead with an arrow pointing to the eccentric bolt; bottom-left (ref. 92121R1) shows the power steering oil reservoir above the alternator with two M.S. 583 hose clamp pliers clamping the reservoir hoses; top-right (ref. 92122R) shows an arrow pointing to the high-pressure pipe retaining bracket bolt near the steering valve; bottom-right (ref. 98868R) shows an arrow pointing to the low-pressure pipe retaining bracket mounting under the vehicle near the exhaust pipe."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "98867R, 90200R, 98866R, 98865R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "power assisted steering unit, low pressure pipe, flexible union, exhaust downpipe, manifold, central connection, tuyau basse pression, descente échappement, اسكترا باور, ماسورة راجع باور, علبة شكمان, فرن الشكمان, وصلة مرنة",
+      "page_number": 496,
+      "section_title": "36 STEERING ASSEMBLY - Power assisted steering unit",
+      "transcribed_text": "STEERING ASSEMBLY\nPower assisted steering unit\n36\n\n- the low pressure pipe flexible union,\n- the exhaust downpipe at the manifold and the central connection under the vehicle (different types).",
+      "visual_description": "Four underbody illustrations: top-left (ref. 98867R) shows an arrow pointing to the low-pressure power steering pipe flexible union near the steering boot; bottom-left (ref. 90200R) shows two arrows pointing to spring-loaded bolts on the exhaust manifold downpipe flange; top-right (ref. 98866R) shows two arrows pointing to clamp bolts on an exhaust downpipe with a braided flex joint; bottom-right (ref. 98865R) shows two arrows pointing to the two bolts at the central exhaust flange under the vehicle."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "92125R, 92126R1, 98868-1R, 900605",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "power assisted steering unit, steering supply pipes, valve cylinder pipes, cradle bolts, right hand mounting, scuttle panel, boitier direction assistée, berceau, اسكترا باور, قنطرة, قفيز الاسكترا, مواسير زيت الباور, فك الاسكترا",
+      "page_number": 497,
+      "section_title": "36 STEERING ASSEMBLY - Power assisted steering unit",
+      "transcribed_text": "STEERING ASSEMBLY\nPower assisted steering unit\n36\n\nUnder the vehicle, unscrew then remove the steering supply pipes (take precautions to catch the oil which will run out).\nDo not remove the valve - cylinder pipes.\nNOTE : fit plugs to the steering pipe openings to avoid the entry of impurities.\n\nRemove:\n- the bolt (2) from the steering rack right hand mounting,\n- the four bolts mounting the steering box to the cradle.\nLower the unit and remove the right hand mounting.\nRemove the unit via the left hand scuttle panel by successive rotations to release the steering with the valve - cylinder pipes.",
+      "visual_description": "Four illustrations: top-left (ref. 92125R) shows two arrows pointing to the steering supply pipe unions on the rotary valve; bottom-left (ref. 92126R1) shows the right-hand steering rack mounting clamp with an arrow pointing to bolt (2); top-right (ref. 98868-1R) shows four arrows pointing to the four steering box mounting bolts on the subframe/cradle; bottom-right (ref. 900605) shows the left-hand wheel arch opening (C) through which the power steering unit is withdrawn."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "M.S. 583, 95670R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "power assisted steering unit, refitting, M.S. 583, rotary valve, bleed circuit, reservoir filter, parallelism, reference marks, axial ball joint, purge direction assistée, parallélisme, اسكترا باور, تركيب الاسكترا, اخد هواء الباور, زيت باور, ضبط زوايا, بارة طرف",
+      "page_number": 498,
+      "section_title": "36 STEERING ASSEMBLY - Power assisted steering unit",
+      "transcribed_text": "STEERING ASSEMBLY\nPower assisted steering unit\n36\n\nNever unscrew the axial ball joints from the steering rack unless they are to be renewed.\nIf the steering box is to be replaced, the ball joint units at the stub axle carrier end must be retained.\nTo do this, slacken the parallelism adjustment sleeve and unscrew the ball joint unit while holding the axial ball joint with an open wrench at point \"P\".\n\nREFITTING\nIf new steering is to be fitted:\n- fit the ball joint units in the position marked on removal,\n- remove the right hand mounting for the unit and the cylinder supply pipes, plugging the openings to prevent the entry of impurities.\nFit the steering unit.\nPosition the right hand mounting and refit bolt (2).\nFit:\n- the cylinder supply pipes on the valve and the body without tightening them,\n- the four unit mounting points and torque tighten them.\nTighten the cylinder supply pipes and the right hand mounting bolt.\nReconnect the rotary valve supply pipes, positioning the low pressure pipe.\nTighten the mountings for the support brackets for the supply pipes and the flexible union.\nPosition the steering column universal joint and tighten the eccentric bolt.\nRefit:\n- the exhaust downpipe,\n- the ball joints on the stub axles,\n- the air filter unit.\nRemove clamps M.S. 583.\nFill the circuit with oil up to the marker on the reservoir filter.\nTurn the wheels from left to right (engine not running) to distribute the oil in the circuit.\nRepeat the operation when the engine is running then top up the level.\nCheck the parallelism and adjust it if necessary.\nNOTE : the ball joint reference marks MUST be observed (one mark on the right hand unit, two marks on the left hand unit).",
+      "visual_description": "Mechanical illustration (ref. 95670R) showing two open-ended wrenches separating the outer track rod end ball joint from the axial ball joint while holding flat \"P\" (marked with an arrow)."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "steering assembly, gaiter, VAMAC, silicon, rubber, axial ball joint, cone, grease, centre point, soufflet de direction, كاوتشة اسكترا, كاوتشة دودة, سيليكون, شحم, قفيز كاوتشة",
+      "page_number": 499,
+      "section_title": "36 STEERING ASSEMBLY - Gaiter",
+      "transcribed_text": "STEERING ASSEMBLY\nGaiter\n36\n\nThe gaiter must be RENEWED each time an axial ball joint is removed.\n\nIdentification of the gaiter\n- black gaiter -> rubber or VAMAC\n- grey gaiter -> silicon\n\nFitting the gaiter\nUse a cone on the axial ball joint to avoid damaging the gaiter on fitting.\nCoat the gaiter seat on the axial ball joint with grease to avoid the gaiter twisting.\nSecure the gaiter with a new clip (supplied with the gaiter).\nNOTE : the steering MUST be put in the centre point to ensure the air is evenly distributed.",
+      "visual_description": "Text-only page detailing gaiter material identification and installation precautions; no diagrams or illustrations are present."
+    }
+  ]
+}

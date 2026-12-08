@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_38_p0611_0622",
+  "chapter_or_system": "Brakes / ABS",
+  "notes": "Visual agent ingestion: Brakes & ABS (Electronically Controlled Hydraulic Systems) (p.611-622)",
+  "pages": [
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, R36, R255, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS, warning light, Chart 2, fault chart, XR25, shunt, 25 track connector, track 16, track 24, track 10, R36, R255, continuity, short circuit to earth, RHD, LHD, voyant ABS, tableau de bord, calculateur ABS, connecteur 25 voies, masse, لمبة ABS، لمبة الفرامل، كمبيوتر ABS، قفلة، ضفيرة، فيشة R36، فيشة R255، اختبار استمرارية، جهاز فحص XR25",
+      "page_number": 611,
+      "section_title": "Chart 2 - FAULTS NOTED BY WARNING LIGHT OPERATION - ABS warning light permanently illuminated when ignition is on",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 2 | FAULTS NOTED BY WARNING LIGHT OPERATION\nABS warning light permanently illuminated when ignition is on\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nStep 1: Disconnect the computer and check the position of the shunt in the 25 track connector (between track 16 and track 24). Check the shunt opening pin between tracks 16 and 24 on the computer connector is present at the computer end.\nStep 2: Reconnect the computer. Check if there is continuity between track 10 of connection R36 14 tracks on the engine compartment side (close to the battery) and earth. On right hand drive vehicles, the test is made between track 10 of R255 ABS / scuttle panel. Is the continuity correct?\n- yes: Look for a fault at the shunt or a short circuit to earth on the line between track 16 on the computer connector and Track 10 on R36 (Track 10 on R255 for right-hand drive vehicles).\n- no: Look for a short circuit to earth of the line between track 10 of connection R36 and the ABS warning light (track 10 of R255 for a right hand drive vehicle).\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Diagnostic fault-finding flowchart (Chart 2) in chapter 38. Contains header box, NOTES banner, a double-bordered starting instruction box connected vertically to a decision box with two branches: 'yes' arrow pointing right to a fault-isolation box for the shunt/line between track 16 and R36/R255 track 10, and 'no' arrow pointing down to a fault-isolation box for the line between R36/R255 track 10 and the ABS warning light. Footer contains AFTER REPAIR banner. No mechanical drawings or wiring schematics."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, R36, R254, R256, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS, warning light, engine started, Chart 3, feed voltage, 9.5 volts, 18.5 volts, battery charge, battery terminals, ABS earths, earth bolts, hydraulic assembly, shunt, 25 track connector, track 16, track 24, R36, R254, R256, XR25, voyant ABS, tension alimentation, masse ABS, لمبة ABS، جهد التغذية، بطارية، أرضي ABS، كتلة هيدروليك، فيشة 25 طرف، جهاز XR25",
+      "page_number": 612,
+      "section_title": "Chart 3 - FAULTS NOTED BY WARNING LIGHT OPERATION - ABS warning light illuminates again when the engine has been started",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 3 | FAULTS NOTED BY WARNING LIGHT OPERATION\nABS warning light illuminates again when the engine has been started\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nCheck the computer feed voltage : 9.5 volts < correct voltage < 18.5 volts.\nIf necessary, carry out the following operations:\n- check the battery charge (check the charging circuit if necessary),\n- check the tightness of the battery terminals,\n- check the ABS earths (tightness of the two earth bolts above the hydraulic assembly).\nDisconnect the computer and check the condition of the connections and the positioning of the shunt in the 25 track connector (between track 16 and track 24).\nOn the computer end, check the shunt opening pin between tracks 16 and 24 on the connector.\nAlso check the connections on connection R36 near to the battery (R254 + R256 for right hand drive vehicles).\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Single-box diagnostic fault-finding procedure (Chart 3) in chapter 38, with header, NOTES banner, a double-bordered procedure box detailing voltage limits (9.5 V < V < 18.5 V), battery/charging/earth checks, and connector shunt/pin inspection (25-track connector tracks 16 and 24, R36, R254 + R256), and an AFTER REPAIR banner at the bottom. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, R36, R254, R256, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS, warning light, intermittent, while driving, Chart 4, feed voltage, 9.5 volts, 18.5 volts, battery terminals, ABS earths, 25 track connector, shunt, track 16, track 24, R36, R254, R256, speed sensor circuits, low speed, 25 mph, 40 km/h, intermittent short circuit, open circuit, capteur de vitesse, voyant intermittent, حساس سرعة العجل، لمبة ABS متقطعة، تلامس ضعيف، قطع سلك، 40 كم/ساعة",
+      "page_number": 613,
+      "section_title": "Chart 4 - FAULTS NOTED BY WARNING LIGHT OPERATION - ABS warning light illuminates intermittently while driving",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 4 | FAULTS NOTED BY WARNING LIGHT OPERATION\nABS warning light illuminates intermittently while driving\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nBox 1:\nCheck the computer feed voltage : 9.5 volts < correct voltage < 18.5 volts.\n- check the battery charge (check the charging circuit if necessary),\n- check the tightness of the battery terminals,\n- check the ABS earths (tightness of the two earth bolts above the hydraulic assembly).\n\nBox 2:\nDisconnect the computer and check the condition of the connections and the positioning of the shunt in the 25 track connector (between track 16 and track 24).\nOn the computer end, check the shunt opening pin between tracks 16 and 24 on the connector.\nAlso check the connections on connection R36 near to the battery (R254 + R256 for right hand drive vehicles).\n\nBox 3:\nCarry out a complete check of the speed sensor circuits (condition of connections, wiring, ...) looking for an intermittent short circuit or open circuit at low speed ( < 25 mph (40 km/h)).\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Sequential three-box diagnostic chart (Chart 4) connected by vertical lines, under chapter 38 header and NOTES banner, ending with AFTER REPAIR banner. Box 1 covers feed voltage and battery/earth checks; Box 2 covers 25-track connector shunt and R36/R254/R256 checks; Box 3 covers speed sensor circuit inspection below 25 mph (40 km/h). No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, #01, #02, #03, #04, G03*, G04*, G05*, G06*, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS regulation, wheels lock, Chart 5, 3.75 mph, 6 km/h, tyre squeal, speed sensor connection, XR25 functions #01 #02 #03 #04, pipe inversion, hydraulic assembly, G03* G04* G05* G06*, 10 locking unlocking cycles, ABS targets, sensor gap, front 0.3 mm 1.5 mm, rear 0.2 mm 1.5 mm, disc brakes, blocage roues, cible ABS, entrefer capteur, bloc hydraulique, قفل العجل، كلبشة فرامل، خلوص حساس ABS، ترس ABS، مواسير البلوك، جهاز XR25",
+      "page_number": 614,
+      "section_title": "Chart 5 - FAULTS NOTED DURING BRAKING WITH ABS REGULATION - One or more wheels lock",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 5 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION\nOne or more wheels lock\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nBox 1:\nReminder: Locking of the wheels on a vehicle fitted with ABS or tyre squeal, which the driver perceives to be the wheels locking, may be due to the normal reactions of the system and should not be automatically considered as a fault:\n- locking permitted below 3.75 mph (6 km/h) (system is not active),\n- braking with ABS regulation on a very poor road (high degree of tyre squeal).\n\nBox 2:\nOn the other hand, if the wheels really are locking, lift the vehicle so that the wheels may be turned and check :\n- For a possible incorrect speed sensor connection.\nUse functions #01, #02, #03 and #04 while turning the respective wheels and check the results are coherent.\nIf the value measured is zero, turn the other wheels to confirm an incorrect sensor electrical connection and repair the wiring.\n- For a possible inversion of the pipes at the hydraulic assembly.\nUse functions G03*, G04*, G05* and G06* while pressing the brake pedal and check for the 10 locking / unlocking cycles at the appropriate wheel.\nIf the 10 cycles are not performed at the wheel tested (wheel remains locked), check to see if they are being performed at another wheel (confirmation of an incorrect connection : repair).\nIf the 10 cycles are not performed at a wheel and the pipe connections are correct, replace the hydraulic assembly.\nCheck the condition of the ABS targets and their conformity.\nAlso check the target / sensor gap over one rotation of each of the wheels:\nFront 0.3 mm < gap over one rotation < 1.5 mm\nRear 0.2 mm < gap over one rotation < 1.5 mm (for disc brakes)\nIf the fault persists after these tests, replace the hydraulic assembly.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Two-box diagnostic chart (Chart 5) connected by a vertical line, with chapter 38 header, NOTES banner, and AFTER REPAIR banner. Box 1 gives normal-operation reminders (wheel locking permitted below 6 km/h); Box 2 gives step-by-step lift tests with XR25 functions (#01–#04 and G03*–G06*) and front/rear target-to-sensor air gap specifications. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, 5A ABS fuse, Chart 5, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS regulation, pulling, Chart 6, 5A ABS fuse, passenger compartment connection unit, brake pedal travel, bleed braking circuit, tyre inflation pressures, front axle assembly, leaks, speed sensor connection, hydraulic assembly, ABS targets, sensor gap, tirage au freinage, fusible 5A ABS, purge freins, train avant, حدفة فرامل، حذفة يمين أو شمال، فيوز 5 أمبير ABS، تنفيس فرامل، عفشة أمامية، ضغط الكاوتش",
+      "page_number": 615,
+      "section_title": "Chart 6 - FAULTS NOTED DURING BRAKING WITH ABS REGULATION - Pulling",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 6 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION\nPulling\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nStart box: Remove the 5A ABS fuse from the passenger compartment connection unit and carry out a road test with the ABS non operational. Does the fault persist under these conditions?\n- yes: If the brake pedal travel is relatively long, bleed the braking circuit. If the brake pedal travel is normal, check the tyre inflation pressures, the front axle assembly and check for any leaks in the circuit.\n- no: Lift the vehicle so the wheels may be turned and check for :\n  - a possible incorrect speed sensor connection,\n  - a possible incorrect pipe connection on the hydraulic assembly.\n  For both these tests, use the methods described in Chart 5.\n  Check the condition of the ABS targets and their conformity. Also check the target / sensor gap over one rotation of each wheel. If the fault persists, replace the hydraulic assembly.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Branching diagnostic flowchart (Chart 6) with header, NOTES banner, decision box regarding removing the 5A ABS fuse and road testing, 'yes' arrow pointing right to mechanical/hydraulic checks (bleed circuit, tyre pressures, front axle, leaks), and 'no' arrow pointing down to ABS electrical/hydraulic checks referencing Chart 5, ending with AFTER REPAIR banner. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, 5A ABS fuse, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS regulation, wandering, Chart 7, 5A ABS fuse, passenger compartment connection unit, road holding, brake linings, tyre inflation pressures, front axle assembly, asymmetrical adherence, poor road surfaces, tenue de route, garnitures de frein, adhérence asymétrique, عومان العربية، ثبات، فيوز 5 أمبير ABS، تيل فرامل، عفشة أمامية، طريق مكسر، تماسك غير متساوي",
+      "page_number": 616,
+      "section_title": "Chart 7 - FAULTS NOTED DURING BRAKING WITH ABS REGULATION - Wandering",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 7 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION\nWandering\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nStart box: Remove the 5A ABS fuse from the passenger compartment connection unit and carry out a road test with the ABS non operational. Does the fault persist under these conditions?\n- yes: Road holding fault not connected with the ABS system. Check the condition and conformity of the brake linings, check the tyre inflation pressures and front axle assembly, ...\n- no: Normal behaviour connected to the operation of the system during the regulation phase, mainly under conditions of asymmetrical adherence or on poor road surfaces.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Branching diagnostic flowchart (Chart 7) with header, NOTES banner, decision box for testing with the 5A ABS fuse removed, 'yes' arrow pointing right to non-ABS road holding checks (brake linings, tyre pressures, front axle), and 'no' arrow pointing down explaining normal ABS behaviour on asymmetrical adherence or poor surfaces. Footer has AFTER REPAIR banner. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS regulation, unexpected ABS operation, low speed, low pedal effort, Chart 8, vibration, jerky pedal, speed bumps, tight bends, inner rear wheel lifts, speed sensor connections, micro-cuts, gaps, dos d'âne, micro-coupures, entrefer, تشغيل ABS مفاجئ، مطب، ملف ضيق، رعشة دواسة الفرامل، فصل متقطع، خلوص الحساس",
+      "page_number": 617,
+      "section_title": "Chart 8 - FAULTS NOTED DURING BRAKING WITH ABS REGULATION - Unexpected ABS operation at low speed and low pedal effort",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 8 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION\nUnexpected ABS operation at low speed and low pedal effort\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nVibration or jerky pedal action may be experienced at the brake pedal. This is connected to the reactions of the system under particular circumstances :\n- crossing speed bumps,\n- tight bends when the inner rear wheel lifts.\nIf the fault occurs under other circumstances, check the speed sensor connections (micro-cuts) and the gaps.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Single double-bordered diagnostic box (Chart 8) under chapter 38 header and NOTES banner, with AFTER REPAIR banner at the bottom. Explains normal ABS pedal vibration over speed bumps or tight bends and instructs checking speed sensor connections (micro-cuts) and sensor gaps if occurring elsewhere. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS regulation, unexpected ABS operation, poor road surfaces, Chart 9, vibrations, jerky pedal action, tyre squeal, variation in efficiency, normal, mauvaise route, crissement pneus, vibration pédale, طرق وعرة، طريق مكسر، صوت كاوتش، رعشة بدال الفرامل، طبيعي",
+      "page_number": 618,
+      "section_title": "Chart 9 - FAULTS NOTED DURING BRAKING WITH ABS REGULATION - Unexpected ABS operation on poor road surfaces",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 9 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION\nUnexpected ABS operation on poor road surfaces\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nOn poor road surfaces it is normal to notice vibrations and jerky pedal action as well as a higher than normal degree of tyre squeal than for good road surfaces.\nThe resulting impression of a variation in efficiency is normal.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Single double-bordered diagnostic note box (Chart 9) under chapter 38 header and NOTES banner, with AFTER REPAIR banner at the bottom, confirming that vibrations, jerky pedal action, and increased tyre squeal on poor roads are normal. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS regulation, unexpected ABS operation, special equipment, radio telephone, CB, Chart 10, original wiring, ABS system, radiotéléphone, faisceau d'origine, تداخل كهرباء، جهاز لاسلكي، تليفون سيارة، تعديل ضفيرة، ضفيرة ABS، تشويش",
+      "page_number": 619,
+      "section_title": "Chart 10 - FAULTS NOTED DURING BRAKING WITH ABS REGULATION - Unexpected ABS operation when using special equipment (radio telephone, CB, ...)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 10 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION\nUnexpected ABS operation when using special equipment (radio telephone, CB, ...)\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nCheck that this equipment has been correctly fitted with no modification to the original wiring, especially that for the ABS system.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Single double-bordered diagnostic box (Chart 10) under chapter 38 header and NOTES banner, with AFTER REPAIR banner at the bottom, instructing to verify no modifications were made to original ABS wiring when fitting radio/CB equipment. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, G03*, G04*, G05*, G06*, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS regulation, brake pedal travel increases, irregular pedal, Chart 11, air in hydraulic assembly, regulation pipes, bleed brake circuits, G03*, G04*, G05*, G06*, XR25, replace hydraulic assembly, course pédale frein, purge, bloc hydraulique, هواء في دورة الفرامل، مشوار دواسة طويل، تنفيس فرامل، جهاز XR25، تغيير كتلة هيدروليك ABS",
+      "page_number": 620,
+      "section_title": "Chart 11 - FAULTS NOTED DURING BRAKING WITH ABS REGULATION - Brake pedal travel increases after regulation (with irregular pedal when regulation began)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 11 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION\nBrake pedal travel increases after regulation (with irregular pedal when regulation began)\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nBox 1:\nAir in the hydraulic assembly regulation pipes to the braking circuits.\nBleed the brake circuits following the procedure in the Workshop Repair Manual, then use commands G03* to G06* on the XR25.\nAfter the operation carry out a road test with ABS regulation.\n\nBox 2:\nIf the fault persists, repeat the operation once or twice more.\nIf the customer complaint is particularly serious, and bleeding has not improved the situation, replace the hydraulic assembly.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Two-box sequential diagnostic chart (Chart 11) connected by a vertical line, under chapter 38 header and NOTES banner, ending with AFTER REPAIR banner. Box 1 diagnoses air in hydraulic assembly regulation pipes and specifies bleeding plus XR25 commands G03* to G06* followed by road test; Box 2 directs repeating bleeding or replacing the hydraulic assembly. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS regulation, spongy pedal, Chart 12, air in braking circuits, bleed system, Workshop Repair Manual, pédale spongieuse, purge circuit freinage, هواء في الفرامل، دواسة فرامل طرية، بدال بيسفنج، تنفيس دورة الفرامل",
+      "page_number": 621,
+      "section_title": "Chart 12 - FAULTS NOTED DURING BRAKING WITH ABS REGULATION - Spongy pedal",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 12 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION\nSpongy pedal\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nAir in the braking circuits.\nBleed the system following the instructions in the Workshop Repair Manual.\nRepeat the operation if necessary.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Single double-bordered diagnostic box (Chart 12) under chapter 38 header and NOTES banner, with AFTER REPAIR banner at the bottom, attributing a spongy pedal to air in the braking circuits and directing bleeding per the Workshop Repair Manual. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS regulation, vibrations, jerky operation, brake pedal, Chart 13, normal reaction, vibrations pédale, fonctionnement normal ABS, رعشة دواسة الفرامل، نبضات بدال الفرامل، عمل ABS طبيعي",
+      "page_number": 622,
+      "section_title": "Chart 13 - FAULTS NOTED DURING BRAKING WITH ABS REGULATION - Vibrations / jerky operation of the brake pedal",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nFault-finding - Fault charts\n38\n\nChart 13 | FAULTS NOTED DURING BRAKING WITH ABS REGULATION\nVibrations / jerky operation of the brake pedal\n\nNOTES: Only consult this customer complaint chart after a complete check using the XR25.\n\nNormal brake pedal reaction during ABS regulation.\n\nAFTER REPAIR: Carry out a road test then check using the XR25.\nDocument ref: B64641.0",
+      "visual_description": "Single double-bordered diagnostic note box (Chart 13) under chapter 38 header and NOTES banner, with AFTER REPAIR banner at the bottom, stating that vibrations/jerky brake pedal operation is a normal reaction during ABS regulation. No illustrations or wiring diagrams."
+    }
+  ]
+}

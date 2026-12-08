@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_30_31_p0419_0430",
+  "chapter_or_system": "Suspension / Axles",
+  "notes": "Visual agent ingestion: Chassis General & Front Axle (Subframe, Wishbones, Struts) (p.419-430)",
+  "pages": [
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "81940R, 95671R, X, A, 1, 2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, wheel alignment, castor, kingpin, camber, parallelism, track rod end, steering centre point, floating plates, train avant, parallélisme, chasse, carrossage, pivot, rotule de direction, ضبط زوايا، زوايا العجل، تيش دركسيون، مقصات، كاستر، كامبر، توي ان، عفشة أمامية",
+      "page_number": 419,
+      "section_title": "GENERAL - Checking - adjusting the front axle assembly",
+      "transcribed_text": "GENERAL\nChecking - adjusting the front axle assembly\n30\n\nORDER OF OPERATIONS\nBecause of the design of front axle assemblies, a modification to one of the angles (castor, camber, kingpin, parallelism and variation) has a greater or lesser effect on the values of the other angles. (The castor angle has the most influence).\n\nThe following order must therefore be strictly observed:\n- fit the measuring equipment to the vehicle, following the manufacturer's instructions,\n- determine the steering centre point (see previous paragraph) and lock the steering wheel,\n- lift the vehicle under the body,\n- compensate for wheel run-out,\n- put the vehicle on floating plates,\n- fit the brake pedal press,\n- bounce the suspension to return the vehicle to free height,\n- ensure the symmetry of the track rod end lengths X is observed,\n- note the values A on the measuring scales.\n\n(1) Symmetry of lengths X correct:\n- dimension (A) should be equal.\n\n(2) Symmetry of lengths X incorrect:\n- measure dimensions (A) on the right and left hand sides, subtract and apply half of the result to each side.\n\nExample :\nRight hand side value: 16\nLeft hand side value: 10\n16 - 10 = 6\n6 : 2 = 3\n\nAdjust the track rods to balance dimensions (A) on each side:\nA = 13\n\n- in this position, set the floating plates to zero,\n- check in the following order:\n  • castor,\n  • kingpin,\n  • camber,\n  • parallelism.",
+      "visual_description": "Two technical illustrations on page 419. Top right (81940R): front wheel fitted with an alignment measuring gauge having a horizontal graduated scale (marked 0, 5, 10, 15, 20) where dimension A is measured from the 0 reference mark on the vertical gauge bar to the scale pointer. Bottom left (95671R): detail drawing of a steering track rod end (tie rod end) and lock nut/clamp bolt, with dimension X indicating the exposed thread length on the tie rod shaft."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "1, 2, 3, A",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "parallelism, distribution, front axle fault finding, castor, camber, kingpin, arm bent, side member, axle mounting, stub axle carrier, train avant, diagnostic, parallélisme, bras tordu, porte-fusée, عيوب العفشة، تشخيص أعطال، مقص معووج، شاسيه، ركبة، زوايا العجل، ضبط توي ان",
+      "page_number": 420,
+      "section_title": "GENERAL - Checking - adjusting the front axle assembly / Fault finding for the front axle assembly",
+      "transcribed_text": "GENERAL\nChecking - adjusting the front axle assembly\n30\n\nADJUSTING PARALLELISM\nSeveral cases may arise:\n\n1 | Parallelism: CORRECT | Distribution: INCORRECT | Correction to apply: Adjust the adjusting sleeve (or end) by the same number of turns, but in opposite directions on each side to obtain the same value (A) on both sides.\n2 | Parallelism: INCORRECT | Distribution: CORRECT | Correction to apply: Adjust the parallelism by the same value on each side, ensuring that the values (A) remain identical on both sides.\n3 | Parallelism: INCORRECT | Distribution: INCORRECT | Correction to apply: Make an initial adjustment to equalise values (A) on each side then adjust the parallelism as for case n° 2.\n\nFault finding for the front axle assembly\n\nFAULTS | POSSIBLE CAUSES\nIncorrect castor | - Arm bent / - Side member or axle mounting bent\nCamber + kingpin correct but Camber incorrect Kingpin incorrect | - Arm bent / - Side member or axle mounting bent\nCamber correct but Kingpin incorrect | - Stub axle carrier bent\nKingpin correct but Camber incorrect | - Stub axle carrier bent\nVariation in parallelism incorrect | - See castor: Arm bent / Side member bent\nParallelism incorrect by more than 6 mm | - Left or right hand stub axle carrier bent",
+      "visual_description": "Structured text tables only, no mechanical illustrations or wiring diagrams. Top table outlines three cases (circled 1, 2, 3) for adjusting parallelism and steering distribution using value (A). Bottom table pairs front axle alignment faults with possible bent structural/suspension causes."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "section 38",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "braking fault finding, non-ABS, hard pedal, soft pedal, brake servo, pads, brake shoes, piston seized, brake pipe crushed, air in circuit, bleeding, freinage, pédale dure, pédale molle, purge, فرامل، بدال فرامل ناشف، بدال واطي، هواء في دورة الفرامل، سيرفو، تيل، ماستر فرامل، تشخيص أعطال الفرامل",
+      "page_number": 421,
+      "section_title": "GENERAL - Fault finding for braking",
+      "transcribed_text": "GENERAL\nFault finding for braking\n30\n\nThis fault finding information covers all types of circuits and braking components for the current range of vehicles without ABS.\nFor vehicles with ABS, refer to section 38.\nOnly components belonging to the vehicle described in this Workshop Repair Manual should be examined during fault finding.\nThis fault finding information has two separate parts to aid repair.\nI Faults noted at the pedal\nII Faults noted in behaviour\n\nI FAULTS NOTED AT THE PEDAL\n\nFAULTS | POSSIBLE CAUSES\nHard pedal: high degree of force required for low deceleration. | - Assistance fault\n- Pads and Brake Shoes:\n  - greasy,\n  - frozen, non conforming,\n  - overheating, prolonged braking with the pedal constantly applied (descending a hill), non conforming.\n- Piston seized\n- Brake pipe crushed\n\nSoft pedal\nNote : since the amount of assistance in modern vehicles is high, this may give the impression of a soft pedal. To determine if there is a fault or if it is a question of normal use, two tests should be carried out.\n1. Vehicle moving — Judgment test: ratio of pedal travel to deceleration\n2. Vehicle stationary, engine not running — Complementary test to the pedal travel test: depress the brake pedal 5 times to empty the brake servo, before noting the results of the test. | - Air in the circuit : incorrect bleeding.\n- Internal leak in braking circuit\n- Lack of fluid in the reservoir (external leak in braking circuit)",
+      "visual_description": "Text and two-column diagnostic table only, no illustrations or wiring diagrams. Covers braking fault finding for vehicles without ABS under Part I (Faults noted at the pedal: Hard pedal and Soft pedal)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "spongy pedal, pedal goes to floor, brakes stick, brakes judder, brake shoe adjustment, handbrake cable, master cylinder, oval drums, disc run-out, freinage, pédale élastique, broutement, فرامل، بدال سفنجي، بدال ينزل للأرض، تيل بيقفش، رجة في الفرامل، طنابير بيضاوية، ديسكات، ماستر عمومي",
+      "page_number": 422,
+      "section_title": "GENERAL - Fault finding for braking",
+      "transcribed_text": "GENERAL\nFault finding for braking\n30\n\nFAULTS | POSSIBLE CAUSES\nSpongy pedal\nTest to be carried out vehicle stationary, engine not running.\nNote : depress the brake pedal 5 times to empty the brake servo, before noting the results of the test. | - Incorrect brake shoe adjustment\nDisc and drum brakes\nAutomatic adjustment: handbrake cable too tight.\nNote : the automatic adjustment is made using the brake pedal if the handbrake cable is not abnormally tight when at rest.\n- High degree of asymmetrical wear to the linings (concave or convex)\n- Master cylinder clearance too large\n- Fluid bubbling or overheating\n\nPedal goes to the floor\nTest to be carried out vehicle stationary, engine not running.\nNote : depress the brake pedal 5 times to empty the brake servo, before noting the results of the test. | - Hydraulic leak (check sealing)\n- Sealing cup between two master cylinder circuits is faulty\n- Fluid bubbling\n\nII FAULTS NOTED IN BEHAVIOUR\n\nFAULTS | POSSIBLE CAUSES\nBrakes stick | - Linings need backing off\n- Linings slightly greasy\n- Springs require replacing\n\nBrakes judder | - Oval drums\n- Disc run-out too great\n- Disc thickness not constant\n- Abnormal deposits on the discs (oxidation between the pads and disc)",
+      "visual_description": "Text and two-column diagnostic tables only, no illustrations or wiring diagrams. Continues Part I (Spongy pedal, Pedal goes to the floor) and starts Part II (Faults noted in behaviour: Brakes stick, Brakes judder)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "pulling under braking, negative offset front axle, offset braking rear, braking compensator, limiter, brakes overheat, handbrake control, master cylinder clearance, freinage, tirage au freinage, surchauffe freins, فرامل، العربية بتحدف مع الفرامل، سخونة الفرامل، كابح خلفي، ماستر فرامل، فرامل اليد، سحب أمامي",
+      "page_number": 423,
+      "section_title": "GENERAL - Fault finding for braking",
+      "transcribed_text": "GENERAL\nFault finding for braking\n30\n\nFAULTS | POSSIBLE CAUSES\nPulling under braking (front) | - Suspension front axle assembly, steering must be checked\n- Piston seized *\n- Tyres (wear - inflation pressures)\n- Brake pipe crushed *\n*IMPORTANT: on vehicles with a negative offset front axle assembly, pulling to one side results from a fault on the circuit on the opposite side\n\nOffset braking (rear) | - Braking compensator or limiter (adjustment - operation)\n- Piston seized\n- Incorrect adjustment of the brake shoes\n  Automatic adjustment : handbrake cable too tight\n  Note : the automatic adjustment is made using the brake pedal if the handbrake cable is not abnormally tight when at rest.\n- Return springs\n\nBrakes overheat | - Master cylinder clearance too small, which does not permit the master cylinder to return to the rest position\n- Piston seized or does not return correctly\n- Brake pipe crushed\n- Handbrake control seized\n- Handbrake control incorrectly adjusted",
+      "visual_description": "Text and two-column diagnostic table only, no illustrations or wiring diagrams. Continues Part II (Faults noted in behaviour: Pulling under braking (front), Offset braking (rear), Brakes overheat)."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "M.S. 815, section 38",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "brake bleeding, M.S. 815, X type brake circuit, brake servo, compressed air 5 bars, master cylinder, compensator, ABS bleeding section 38, purge des freins, circuit en X, أخذ هواء الفرامل، تسييل الفرامل، جهاز M.S. 815، ماستر عمومي، دورة فرامل X، ضغط هواء 5 بار",
+      "page_number": 424,
+      "section_title": "GENERAL - Bleeding the brake circuit",
+      "transcribed_text": "GENERAL\nBleeding the brake circuit\n30\n\nSPECIAL TOOLING REQUIRED\nM.S. 815 | Bleeding equipment\n\nAs these vehicles are fitted with a brake servo, it is important that the assistance device is not activated during the bleeding operation, regardless of the method used.\n\nThe brake circuit should be bled using equipment M.S. 815, with the vehicle on a four post lift, with all four wheels on the ground.\n\nConnect the pipes of equipment M.S. 815 to the bleed screws of the :\n- master cylinder\n- brake cylinder\n- compensator.\n\nConnect the equipment to a source of compressed air (minimum pressure 5 bars).\n\nConnect the filling system to the brake fluid reservoir.\n\nOpen:\n- the supply, wait for the reservoir to fill (both sections) .\n- the compressed air valve.\n\nThese vehicles are fitted with X type brake circuits. Proceed as follows:\n\nOpen:\n- the bleed screw on the rear right hand wheel and allow fluid to run out for approximately 20 seconds,\n- the bleed screw on the front left hand wheel and allow fluid to run out for approximately 20 seconds.\n\nIgnore any air bubbles in the bleeding equipment pipes.\n\nCarry out the same operation for the rear left hand wheel and the front right hand wheel.\n\nCheck there is pressure at the brake pedal when it is depressed (press it several times).\n\nRepeat the bleeding operation if necessary.\n\nTop up the fluid level in the reservoir after disconnecting the equipment.\n\n(For bleeding the ABS braking circuit, refer to section 38).",
+      "visual_description": "Text and special tooling box only, no illustrations or wiring diagrams. Details the pressure-bleeding procedure for X-type non-ABS brake circuits using special tool M.S. 815 at minimum 5 bars compressed air pressure."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "M.S. 815, 86037R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "bleeding equipment, M.S. 815, brake fluid reservoir, master cylinder, brake caliper, wheel cylinder, purge des freins, schéma purge, دورة الفرامل، جهاز M.S. 815، قربة زيت الفرامل، كليبر، سلندر عجل خلفي، أخذ هواء الفرامل",
+      "page_number": 425,
+      "section_title": "GENERAL - Bleeding the brake circuit",
+      "transcribed_text": "GENERAL\nBleeding the brake circuit\n30\n\nM.S. 815\n86037R",
+      "visual_description": "Full-page schematic mechanical illustration (86037R) showing special tool M.S. 815 connected to the vehicle brake system. On the upper left, the auxiliary fluid supply bottle hangs from a hook on the raised bonnet/hood structure and feeds the brake fluid reservoir mounted atop the master cylinder via a braided hose with an inline valve. In the center bottom, the M.S. 815 bleed collector tank connects via four branched hoses to the bleed screws of the two front disc brake calipers and the two rear drum wheel cylinders."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "85886R, 90130R, 85875R, 1, 2, 3, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, lower arm, wishbone, cradle, anti-roll bar, lower ball joint, stub axle carrier, tightening torques, daN.m, bras inférieur, triangle, barre stabilisatrice, rotule inférieure, couple de serrage, مقص أمامي، مقص سفلي، بيضة مقص، بار التوازن، شاسيه القنطرة، ركبة أمامية، عزم ربط، عفشة أمامية",
+      "page_number": 426,
+      "section_title": "FRONT AXLE - Lower arm",
+      "transcribed_text": "FRONT AXLE\nLower arm\n31\n\nTIGHTENING TORQUES (in daN.m)\nLower wishbone nuts on cradle: 9\nKey nuts on stub axle carrier: 8\nAnti-roll bar bearing nuts: 3.2\nLower ball joint nuts: 6\nWheel bolts: 9\n\nREMOVAL\nWith the vehicle on its wheels, remove the bearings (1) from the anti-roll bar on the lower arms.\n\nRelease the anti-roll bar towards the rear.\n\nWith the vehicle on axle stands, remove:\n- the nut and the key (2),\n- the two mounting bolts (3) from the arm on the cradle,\n- the arm.",
+      "visual_description": "Three mechanical illustrations on page 426. Left (85886R): underside view of the front lower wishbone showing the anti-roll bar clamp/bearing bracket (1) bolted to the arm near the ball joint and driveshaft boot. Top right (90130R): front hub/caliper and driveshaft CV boot view highlighting the lower ball joint pinch bolt nut and key (2) on the stub axle carrier. Bottom right (85875R): underside view of the lower wishbone showing the two cradle mounting bolts (3) at the inner bushings and the plastic protective washer (A) fitted onto the lower ball joint stud."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "90404R1, A, 2, 3, ø 44",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "lower arm refitting, rubber bushes, steel lower arm, unladen tightening, press, drift 44 mm, 147 mm, silentbloc, bras inférieur acier, remise en place, جلب مقصات، جلبة مقص، كاوتش مقص، تركيب مقص أمامي، كبس جلب، مقاسات جلب المقص",
+      "page_number": 427,
+      "section_title": "FRONT AXLE - Lower arm / Rubber bushes for stell lower arms",
+      "transcribed_text": "FRONT AXLE\nLower arm / Rubber bushes for stell lower arms\n31\n\nREFITTING\nNote : ensure the plastic protective washer (A) is present on the lower ball joint shaft.\n\nFit:\n- the arm,\n- the two bolts (3) but do not tighten them,\n- the ball joint shaft in the stub axle carrier and tighten nut (2) for the key to the recommended torque.\n\nReturn the vehicle to its wheels.\n\nRefit the anti-roll bar without tightening the bearings.\n\nBounce the suspension and tighten the nuts for the arm mountings and the anti-roll bar bearings to the recommended torques (tightening position: unladen).\n\nRubber bushes for steel lower arms\n\nREPLACEMENT\nIn order to preserve the central positioning of the bushes in relation to the arm shaft, they are replaced one after the other.\n\nUsing a press, drift out one of the old bushes using a tube of external diameter 44mm .\n\nRefit a new bush to obtain:\ndimension A = 147 ± 0.5 mm.\n\nUse a press to remove the remaining old bush and then proceed in the same manner as for the first bush to conserve the measurement:\nA = 147 ± 0.5 mm.",
+      "visual_description": "Technical sectional diagram (90404R1) at the bottom right for replacing rubber bushes in steel lower arms. Top portion shows a press drift tube of external diameter ø 44 mm pushing the bush vertically through the arm sleeve. Bottom portion shows a cross-section of both inner wishbone pivot bushes installed in the arm, with dimension A (147 ± 0.5 mm) marked between the outer faces of the two inner steel sleeves."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "85875R1, 3, 4, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "lower arm ball joint, gaiter, plastic protective washer, mounting bolts, rotule de bras inférieur, soufflet, rondelle de protection, بيضة مقص سفلي، كاوتش بيضة مقص، مسامير بيضة المقص، وردة حماية بلاستيك، تغيير بيضة المقص",
+      "page_number": 428,
+      "section_title": "FRONT AXLE - Lower arm ball joint",
+      "transcribed_text": "FRONT AXLE\nLower arm ball joint\n31\n\nREMOVAL\nIf the gaiter has been damaged, the complete ball joint must be replaced.\nProceed in the same manner as for removing the lower arm.\nSlacken but do not remove the two bolts (3) mounting the arm to the cradle.\n\nRemove:\n- the two ball joint mounting bolts (4) ,\n- the ball joint.\n\nREFITTING\nNote : ensure the plastic protective washer (A) is present on the lower ball joint shaft.\nRefit the ball joint and torque tighten the mountings.\nRefitting is then the same as for refitting the lower arm.",
+      "visual_description": "Mechanical drawing (85875R1) showing the lower wishbone assembly from underneath. Callout (3) points to the two cradle mounting bolts, callout (4) points to the two bolts/nuts securing the lower ball joint to the wishbone arm, and callout (A) indicates the plastic protective washer seated on the lower ball joint shaft."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Fre. 823, 90130-2R, 82160R, 81589, 90130-1G, 7, 8",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front brake pads, LUCAS, Girling, Fre. 823, caliper guide bolt, wear warning wire, dust seal, tightening torques, daN.m, plaquettes de frein avant, étrier coulissant, تيل فرامل أمامي، كليبر لوكاس جيرلنج، مسمار بنز كليبر، زرجينة Fre. 823، لمبة التيل، كاوتش تراب، عزم ربط",
+      "page_number": 429,
+      "section_title": "FRONT AXLE - Brake pads (LUCAS / Girling)",
+      "transcribed_text": "LUCAS (Girling)\nFRONT AXLE\nBrake pads\n31\n\nSPECIAL TOOLING REQUIRED\nFre. 823 | Tool for pushing caliper piston back\n\nTIGHTENING TORQUES (in daN.m)\nWheel bolts: 9\nBrake caliper guide bolt: 3.2\n\nREMOVAL\nDisconnect the brake pad wear warning light wire.\nPush the piston back, sliding the caliper by hand towards the outside.\nRemove the guide bolts (7) using two wrenches.\nDo not re-use these bolts.\n\nRemove:\n- the sliding caliper,\n- the brake pads.\n\nVerification\nCheck:\n- the condition and mounting of the dust seal on the piston and its retaining spring,\n- the condition of the dust seal (8) for the guides.\n\nREFITTING\nPush the caliper piston back using tool Fre. 823.\nFit the new pads with their springs, taking care to observe the correct fitting direction.",
+      "visual_description": "Three technical illustrations on page 429 for LUCAS (Girling) front brakes. Left (90130-2R): front brake caliper mounted on stub axle carrier showing upper and lower guide bolts (7) being loosened with two wrenches, and guide dust seals (8). Top right (82160R): sliding caliper body with special tool Fre. 823 screwed into place to push the caliper piston back. Bottom right (81589 / 90130-1G): caliper view pointing to lower guide bolt (7) and an enlarged inset showing the correct orientation/fitting direction of the brake pad retaining spring."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "7",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "front brake pads, LUCAS, Girling, wear warning light wire, lower guide bolt, upper guide bolt, torque tighten, plaquettes de frein, fil témoin d'usure, تيل فرامل أمامي، تركيب تيل، سلك حساس التيل، مسمار بنز كليبر سفلي، مسمار بنز علوي، تحضير بدال الفرامل",
+      "page_number": 430,
+      "section_title": "FRONT AXLE - Brake pads (LUCAS / Girling)",
+      "transcribed_text": "LUCAS (Girling)\nFRONT AXLE\nBrake pads\n31\n\nThe pads with the wear warning light wire is fitted on the inner side.\n\nRefit the caliper and fit a new lower guide bolt (7).\n\nPress on the caliper and fit the new upper guide bolt.\n\nTorque tighten the guide bolts, tightening the lower bolt first.\n\nReconnect the wear warning light indicator wire.\n\nPress the brake pedal several times to ensure the piston is in contact with the pads.",
+      "visual_description": "Text only, no illustrations or wiring diagrams. Completes the refitting procedure for LUCAS (Girling) front brake pads, specifying inner placement for the wear-sensor pad, replacement of guide bolts (7), tightening lower guide bolt first, reconnecting the wear indicator wire, and pumping the brake pedal."
+    }
+  ]
+}

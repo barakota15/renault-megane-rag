@@ -1,0 +1,113 @@
+{
+  "doc_id": "k4m_overhaul",
+  "doc_title": "K4M 1.6 16V Engine Overhaul & Reassembly",
+  "batch_id": "wf_k4m_overhaul_p0031_0038",
+  "chapter_or_system": "Engine K4M",
+  "notes": "Visual agent ingestion: K4M Overhaul (p.31-38)",
+  "pages": [
+    {
+      "chapter_or_system": "Engine K4M / Maintenance & Tuning",
+      "component_codes": "K4M, H4M, HR16DE, K7M, K7J, PC-23, ABIT",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Renault K4M, 1.6 16V, timing belt 60000 km, crankshaft position sensor, ignition coil, H4M, HR16DE, chip tuning, PC-23 compressor, ABIT ECU, turbo, سير كاتينة K4M, حساس الكرنك, مبينة إشعال, تقطيع المحرك, تذبذب السلانسيه, تعديل محرك K4M",
+      "page_number": 31,
+      "section_title": "Renault K4M 16 Valve Engine Tuning. / Chip tuning, engine firmware K4M 1.6 16 valves / Compressor on Renault K4M / Turbine on Renault K4M 16 valves",
+      "transcribed_text": "By minuses 16. valve motor We will take the highning of the spare parts, the timing belt K4M when the valve turns is cut, so every 60 thousand km need to change the rollers, the belt itself and drivingwith a calm soul. In addition, there are failures in work, from embossed fuel Floate speed. Compared with 8 valve Engine, 16V works quieter, more economical, no vibrations and many other advantages. If you choose with which engine to take Logan / Sandero / Largus, then definitely 16 valve K4M your choice. In the case of cars more - Duster, Megan, etc. look at 2.0 liter motor .\nIt is worth saying about frequently occurring faults, the engine K4M is not rarely troit, the problem is usually in the ignition coil, nozzles, candles, measure compression and proceed already from this. Unstable, floating turns on K4M Logan 1.6 Engine are usually caused by the crankshaft position sensor or the ignition coil.\nSince 2006, a successor to K4M has been produced, called H4M, on Nissanovsky labeling HR16DE, look for details about it.\n\nRenault K4M 16 Valve Engine Tuning.\nChip tuning, engine firmware K4M 1.6 16 valves\nAn ordinary engine chipovka, simultaneously with the replacement of the exhaust on the barn, is able to slightly improve the danimic indicators of the motor, + \\\\ - 120 hp Get quite possible. You can supplement it. You can install the drives of the drive 10 phase 270, a little wider than the standard, go a little more fun and gives some more hp. To move on, you need to come up with something else.\n\nCompressor on Renault K4M\nExactly as on K7M or K7J., with a big desire, the Motor can be attached to the PC-23 compressor and inflated about 140-150 hp. The degree of compression of standard K4M is not too high, 0.5 bar will withstand. There are no ready-made whales on this motor, but by contacting the manufacturer, you will collect the desired configuration for a specific car. To implement the project, you will use Volgov nozzles, straight-flow exhaust, shafts phase 270-280, and to configure all this online, the ABIT motor control unit will be required.\n\nTurbine on Renault K4M 16 valves",
+      "visual_description": "Text-only web article page featuring blue section headings (\"Renault K4M 16 Valve Engine Tuning.\", \"Chip tuning, engine firmware K4M 1.6 16 valves\", \"Compressor on Renault K4M\", \"Turbine on Renault K4M 16 valves\") and blue inline text hyperlinks (\"valve motor\", \"embossed fuel\", \"valve Engine\"). Contains no diagrams, tables, or photos.",
+      "doc_id": "k4m_overhaul",
+      "doc_title": "K4M 1.6 16V Engine Overhaul & Reassembly"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Specifications",
+      "component_codes": "K4M, K7M, TD04, PC-23",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Renault K4M, 1.6 16V specifications, 1598 cc, bore 79.5 mm, stroke 80.5 mm, compression ratio 9.8, DOHC, 16V, phase regulator, 115 hp, 102 hp, hydrocompensators, Megane, مواصفات محرك K4M, قطر البستم 79.5, مشوار 80.5, نسبة الانضغاط 9.8, كاتينة مزدوجة DOHC, كوستبانات زيت, ميجان 1.6 16 صباب",
+      "page_number": 32,
+      "section_title": "Engine Characteristics Renault K4M 1.6 16V Logan, Sandero, Megan, Almer",
+      "transcribed_text": "System 1 in 1 as a compressor, only instead of PC-23, we put the turbine TD04, all the nozzles, shafts, etc. We put the same thing. In practice, such configurations give a little over 150 hp. It will be difficult to get outstanding dynamic indicators, but the fact that the car will go faster for sure. As for the resource ... Someone thinks about the resource when it comes to superfluous? :)\n\nRenault K4M 1.6 16V engine is used to install Renault Logan 1.6, Renault Sandero 1.6, Renault Megan 2 and 3, Renault Lagoon, Renault Scenic.\nFeatures. The main difference engine Renault. K4M from and this is the head of the cylinder block with two camshafts for intake and exhaust valves (GBC 16V). Cylinder block, crankshaft, Flywheel K4M and K7M are identical. The engine is produced with a phase regulator (115 hp) and without it (102 hp). Unlike eight-smelled engines, K4M works quieter (including due to the presence of hydrocompensators), it is more elastic, it is more powerful and more economical. The engine resource is still high - 350-450 thousand km. It is worth paying more attention to the fuel filled, due to poor-quality gasoline, turns on idlingThere are failures on the go.\n\nEngine Characteristics Renault K4M 1.6 16V Logan, Sandero, Megan, Almer\nParameter | Value\nConfiguration | L.\nNumber of cylinders | 4\nVolume, L. | 1,598\nCylinder diameter, mm | 79,5\nPiston stroke, mm | 80,5\nCompression ratio | 9,8\nNumber of valves on the cylinder | 4 (2-inlet; 2-edition)\nGas distribution mechanism | Dohc.",
+      "visual_description": "Web article page with descriptive paragraphs at the top (including an inline smiley icon and blue hyperlinks \"engine Renault.\", \"exhaust valves\", \"idling\"), a blue heading \"Engine Characteristics Renault K4M 1.6 16V Logan, Sandero, Megan, Almer\", and a 2-column Parameter/Value specification table showing 8 rows of engine geometry and configuration data. No mechanical drawings or wiring diagrams.",
+      "doc_id": "k4m_overhaul",
+      "doc_title": "K4M 1.6 16V Engine Overhaul & Reassembly"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Design & Cylinder Head",
+      "component_codes": "K4M, MPI",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "K4M firing order 1-3-4-2, 77 kW, 105 hp, 145 Nm, MPI injection, Euro 4, cylinder head aluminum alloy, roller rockers, valve dimensions, inlet valve 32.5 mm, exhaust valve 28 mm, valve stem 5.5 mm, forged connecting rod, ترتيب الإشعال 1-3-4-2, عزم 145 نيوتن متر, وش سلندر ألومنيوم, مقاسات الصبابات K4M, بيل حديد مطروق",
+      "page_number": 33,
+      "section_title": "Design / Head block cylinder / Inlet and exhaust valves / Shatun.",
+      "transcribed_text": "The order of the cylinders | 1-3-4-2\nMotor rated power / speed crankshaft | 77 kW - (105 hp) / 5750 rpm\nMaximum torque / at the rotational speed of the crankshaft | 145 N M / 3750 rpm\nSupply system | distributed fuel injection MPI\nRecommended minimum octane number Gasoline | 92\nEnvironmental norms | Euro 4.\nWeight, kg | -\n\nDesign\nFour-stroke four-cylinder gasoline with electronic system Control of fuel injection and ignition, with inline positioning of cylinders and pistons rotating one common crankshaft, with the upper arrangement of two camshafts. The engine has a liquid cooling system of a closed type with forced circulation. Combined lubrication system: under pressure and splashing.\n\nHead block cylinder\nThe head of the K4M cylinder block is made of aluminum alloy. Switchgears are driven by a toothed belt. K4M engine valves are powered by distribution shafts with roller rollers (rockers) and hydrotherapists that automatically provide a fist-proof contact distribution Vala. with valve.\n\nInlet and exhaust valves\nDiameter of plates inlet valve Engine K4M - 32.5 mm, graduation - 28 mm. The diameter of the rod of both valves is 5.5 mm. The length of the intake valve is -109.32 mm, and the graduation is 107.64.\n\nShatun.\nSteel rods applied steel forged.",
+      "visual_description": "Continuation of the 2-column Parameter/Value table from page 32 (7 rows) at the top, followed by four blue section headings (\"Design\", \"Head block cylinder\", \"Inlet and exhaust valves\", \"Shatun.\") with explanatory text and blue inline hyperlinks (\"crankshaft\", \"octane number\", \"electronic system\", \"distribution Vala.\", \"inlet valve\"). No diagrams or photos.",
+      "doc_id": "k4m_overhaul",
+      "doc_title": "K4M 1.6 16V Engine Overhaul & Reassembly"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Pistons & Service Intervals",
+      "component_codes": "K4M, K7M, 7700500155, RFC58LZ2E, RFN58LZ, RC87YCL",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "K4M piston diameter 79.465-79.475 mm, compression height 31.7 mm, piston pin 20 mm, oil capacity 4.8 L 4.5 L, 5W-40, Elf Excellium 5W40, timing belt 60000 km, air filter 30000 km, spark plugs 7700500155, EYQUEM RFC58LZ2E, Sagem RFN58LZ, Champion RC87YCL, مقاس بستم K4M, بنز البستم 20 مم, سعة زيت المحرك 4.8 لتر, زيت 5W-40, بوجيهات K4M, جدول صيانة ميجان",
+      "page_number": 34,
+      "section_title": "Piston / Service",
+      "transcribed_text": "Piston\nPistons K4M have, in contrast to K7M, the original design.\n\nParameter | Value\nDiameter, mm. | 79,465 - 79,475\nCompression height, mm | 31,7\nWeight, G. | 450\n\nPiston fingers are pressed with tension to the top heads of the connectors, in the bosses of the pistons are installed with a gap. The outer diameter of the piston finger is 20 mm, internal - 11.6 mm. The length of the piston finger is 62 mm.\n\nService\nReplacing the oil engine Renault K4M 1.6 16V. Replacement of oil on Renault Logan, Sandero, Megan, Duster with Renault K4M 1.6 engine is needed in 15000. km or the year of operation.\nWhat oil pour into the engine: type 5W-40, 5W-30, from the factory into the engine poured eLF oil Excellium 5W40.\nHow many oil pour into the engine: with the replacement of the filter element - 4.8 liters of oil; Without replacing the filter - 4.5 liters.\nReplacing belt timber It is carried out every 60 thousand km along with the tensioner rollers. When the valve belt break will fit and turn into expensive repairs.\nAir filter It is replaced once every 30 thousand km of run or 2 years of operation. In the conditions of increased dusting, it is recommended to replace air filter More often.\nReplacing candles. Original spark plugs are driven number 7700500155, or EYQUEM RFC58LZ2E or Sagem RFN58LZ, as well as Champion RC87YCL. When changing the spark plugs - every 30 thousand km of mileage.\n\nRenault and in the second decade of the 21st century continues to produce engines that were created in the past century. In this article we will talk about a very common 1.6-liter engine K4M.",
+      "visual_description": "Web article page with blue headings \"Piston\" and \"Service\", a 2-column Parameter/Value table for K4M piston measurements (Diameter, Compression height, Weight), piston pin dimension notes, and bolded maintenance intervals/part numbers under Service (with blue hyperlinks \"eLF oil\" and \"air filter\"). No illustrations or wiring diagrams.",
+      "doc_id": "k4m_overhaul",
+      "doc_title": "K4M 1.6 16V Engine Overhaul & Reassembly"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Timing & VVT Variants",
+      "component_codes": "K4M, K7M, K9K, K4M 800, K4M 801, K4M 804, K4M 862",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Renault K4M 1999, K7M, K9K, cylinder numbering from flywheel, timing belt 60000 km, keyless pulley, crankshaft camshaft locking clamps, phasemator, dephaser, K4M 800, K4M 801, K4M 804, K4M 862, ترس الديفازر, تقسيمة سير الكاتينة K4M, بدون خابور, زرجمات تقسيمة الكرنك والكامات, ترقيم السلندرات من جهة الفولان",
+      "page_number": 35,
+      "section_title": "Renault 1.6 K4M engine versions with a phasemator",
+      "transcribed_text": "Renault 1.6 (K4M) engine is manufactured since 1999.\n\nTo date, it is widely used on Renault cars, which are collected on Renault conveyors in Moscow and Tolyatti. Also this force aggregate You can meet under the hoods of some LADA models.\nThis motor is the successor of the K7M engine. It differs from it the 16-valve head of the block, in which two camshafts are located and full set hydrocomathers of thermal gaps. As with the entire K-series of Renault engines (which also belongs to the diesel K9K), at the K4M cast-iron cylinder block. The drive of the gas dispersion mechanism is carried out by a gear strap. Injection is distributed, in the intake manifold. Cylinders, of course, 4. At the same time, you should not forget that in the French tradition, the countdown of cylinders begins on the side of the flywheel.\n\nTiming belt On the RENAULT 1.6 K4M engine must be changed every 60,000 km. At the same time, the replacement of the timing belt on this motor is made \"as uncomfortable\". That is, there is no key on the pulley, there is no key (though, not on all versions of this engine), and the fixing bolt must be tightened with the right moment. There are no labels on the shafts, therefore the crankshaft, and the camshafts must be set using clamps.\n\nSome versions of the engine Renault 1.6 K4M are equipped with a vase stacker located on the inlet camshaft. All versions of the engine K4M atmospheric - cost without a turbocharger.\n\nRenault 1.6 K4M engine versions with a phasemator\nEngine designation | Power | What models installed\nK4M 800, 801, 804, 862 | 88, 109, 112, 128 hp | RENAULT CLIO 3, FLUENCE\n| | RENAULT TWINGO 2 / WIND",
+      "visual_description": "Web article page starting with a double-bordered blue callout box (\"Renault 1.6 (K4M) engine is manufactured since 1999.\"), followed by paragraphs explaining K4M architecture and keyless timing belt setting with locking clamps, a blue heading \"Renault 1.6 K4M engine versions with a phasemator\", and the upper portion of a 3-column engine version table. No illustrations or wiring diagrams.",
+      "doc_id": "k4m_overhaul",
+      "doc_title": "K4M 1.6 16V Engine Overhaul & Reassembly"
+    },
+    {
+      "chapter_or_system": "Engine K4M / VVT Variants & Fault Symptoms",
+      "component_codes": "K4M, K4M 760, K4M 761, K4M 766, K4M 782, K4M 812, K4M 813",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "K4M 760, K4M 761, K4M 766, K4M 782, K4M 812, K4M 813, Megane 2, Scenic 2, Laguna 2, phase regulator, VVT dephaser, 100000 km, rattle noise, stalls on startup, ترس التقسيمة المتغير ديفازر, صوت خشونة عند الدوارة, زيادة استهلاك البنزين, تبطيل الموتور بعد الدوارة",
+      "page_number": 36,
+      "section_title": "Renault 1.6 K4M engine versions with a phasemator (continued) / Phase regulator faults",
+      "transcribed_text": "| | Renault Scenic 2.\nK4M 761, 766, 782, 812 | | RENAULT SCENIC 2 / Grand Scenic\n| | Renault Laguna 2.\n| | Renault Laguna 3.\nK4M 760, 761, 812, 813 | | Renault Megane 2.\n| | RENAULT MEGANE 3 / SCENIC 3\n\nThe phase regulator (phase management) on the engine Renault 1.6 (K4M) does not usually go more than 100,000 km.\n\nThe fault of the phase management is manifested by the following symptoms:\ndragonflies when operating the engine;\nincreased gasoline consumption;\nreduction of engine power;\nthe engine stalls immediately after launch.",
+      "visual_description": "Continuation of the 3-column phasemator engine-designation table from page 35, followed by a double-bordered blue callout box noting the 100,000 km typical lifespan of the phase regulator, and a 4-line indented symptom list. No illustrations or wiring diagrams.",
+      "doc_id": "k4m_overhaul",
+      "doc_title": "K4M 1.6 16V Engine Overhaul & Reassembly"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Engine Bay & Common Malfunctions",
+      "component_codes": "K4M",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "K4M engine bay, RENAULT 16v intake manifold, ignition coils, fuel injectors, crankshaft position sensor, intake manifold seals, vacuum leak, Dacia Rombat battery, حوض محرك K4M, مانيفولد سحب الهواء, مبينات الإشعال, رشاشات الوقود, حساس الكرنك, تسريب هواء مانيفولد, فاكوم",
+      "page_number": 37,
+      "section_title": "Also, the Renault 1.6 engine (K4M) engine malfunctions can be attributed:",
+      "transcribed_text": "Also, the Renault 1.6 engine (K4M) engine malfunctions can be attributed:\nfailure of ignition coils;\npollution of fuel injectors;\nmalfunction of the crankshaft position sensor;\nair drums through cracks or intake manifold seals;",
+      "visual_description": "Top-down color photograph of a Renault K4M 1.6 16V engine compartment in a brown car. Visible components include the central black 4-runner \"RENAULT 16v\" intake manifold, four individual pencil ignition coils across the valve cover, yellow oil filler cap on the front-left, green coolant expansion reservoir on the upper-right, \"DACIA ROMBAT CALCIU\" 12V battery with red positive terminal cover on the right, air intake ducting, and front radiator slam panel warning labels. Below the photograph is a bold heading and 4 listed common malfunctions.",
+      "doc_id": "k4m_overhaul",
+      "doc_title": "K4M 1.6 16V Engine Overhaul & Reassembly"
+    },
+    {
+      "chapter_or_system": "Engine K4M / Common Failures & Longevity",
+      "component_codes": "K4M",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "K4M oil leak, crankshaft seal, valve cover, water pump antifreeze leak, damper pulley failure, timing belt ice skip, pistons hit valves, 400000 km, 800000 km, تسريب زيت أويل سيل الكرنك, طلمبة مياه, بكرة الكرنك الدامبر, تفويت سير الكاتينة, اعوجاج صبابات K4M, عمر محرك K4M",
+      "page_number": 38,
+      "section_title": "Specific and rare dams of the Renault 1.6 engine (K4M) also include:",
+      "transcribed_text": "leak oils by crankshaft oil or valve cover;\nleak antifreeze to seal pumps.\n\nSpecific and rare dams of the Renault 1.6 engine (K4M) also include:\nThe destruction of the damper pulley. This trouble took place not a small number of Motors of the Spanish assembly.\nThe intention of moisture on the timing belt due to snow that has fallen under the hood and melted on the Timing Cover. Water flows on the timing belt, and then per night freezes on it. When starting the motor, due to ice, the rod ride skips. As a result, the pistons hit valves.\n\nRenault 1.6 (K4M) engine is simple and reliable, it easily runs at least 400,000 km. With proper maintenance, even in harsh environments, this engine is capable of passing and twice as much (800,000 km), as there is an extensive experience in its operation on Renault Logan in the taxi service.\n\nContacts   site `s map\n© 2021 CFRS.ru - Automotive Portal",
+      "visual_description": "Final text-only page of the web article showing the continuation of the malfunction list, a bold heading for specific/rare failures (damper pulley failure and timing belt icing/skipping), a closing paragraph on K4M engine longevity (400,000–800,000 km), and a light-gray footer (\"Contacts\", \"site `s map\", \"© 2021 CFRS.ru - Automotive Portal\"). No illustrations or wiring diagrams.",
+      "doc_id": "k4m_overhaul",
+      "doc_title": "K4M 1.6 16V Engine Overhaul & Reassembly"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_33_35_p0476_0487",
+  "chapter_or_system": "Suspension / Axles",
+  "notes": "Visual agent ingestion: Rear Axle (Torsion Bars), Wheels & Tyres (p.476-487)",
+  "pages": [
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Emb. 880, T. Ar. 1362, T.Ar. 1362, 99169R, 98872R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, torsion bars, four bar rear axle, suspension arms, anti-roll bars, splines, extraction, Emb. 880, T. Ar. 1362, essieu arrière, barres de torsion, train arrière 4 barres, bras de suspension, barres antidévers, عفشة خلفية, دونجل خلفي, برات عفشة, بارات التوازن, مسمار الميزان, زرجينة سحب, سحب البارات",
+      "page_number": 476,
+      "section_title": "REAR AXLE — Torsion bars for four bar rear axle (Section 33)",
+      "transcribed_text": "REAR AXLE\nTorsion bars for four bar rear axle | 33\n\nEXTRACTING THE BARS FROM THEIR SPLINES\nRemove the wheels.\n\nSPECIAL TOOLING REQUIRED:\n- Emb. 880: Inertia extraction tool\n- T. Ar. 1362: Tool for removing suspension arms from the vehicle\n\nSUSPENSION ARMS\nRelease the suspension arms from their splines using tool T. Ar. 1362 and the inertia extraction tool Emb. 880.\nThese bars may not be completely removed with the rear axle assembly in place.\n\nANTI-ROLL BARS\nRelease the bars form their splines using the inertia extraction tool Emb. 880.",
+      "visual_description": "Two technical line drawings on a split-column page:\n- Left diagram (ref 99169R): Shows the rear suspension trailing arm and drum brake assembly on the vehicle with special tool T.Ar. 1362 coupled to the inertia slide-hammer extraction tool pulling the suspension arm torsion bar out of its splines.\n- Right diagram (ref 98872R): Shows the rear axle trailing arm, upper shock absorber mount, and drum brake assembly with the inertia extraction tool Emb. 880 threaded directly into the end of the anti-roll bar to extract it from its splines."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "H4, H5, 98336, 98870G",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, underbody heights, four bar rear axle, ride height, H4, H5, left right difference, 5 mm, hauteur sous coque, train arrière 4 barres, ارتفاع العفشة الخلفية, ظبط ارتفاع السيارة, دونجل خلفي, فرق يمين وشمال",
+      "page_number": 477,
+      "section_title": "REAR AXLE — Underbody heights for four bar rear axle (Section 33)",
+      "transcribed_text": "REAR AXLE\nUnderbody heights for four bar rear axle | 33\n\nCHECKING\nVehicle unladen, fuel tank full, on a flat surface.\n\nH4: Wheel axis to ground\nH5: Suspension arm axis.\n(see values in the section \"values and settings\")\n\nMeasure dimensions H4 and H5 and subtract.\nMaximum right / left difference : 5 mm.\n\nThree cases which require adjustments may arise:\n- height correct on one side but left / right difference too large,\n- height incorrect and left / right difference too large,\n- height incorrect but left / right difference correct.",
+      "visual_description": "Two technical illustrations:\n- Top diagram (ref 98336): Side silhouette of a Renault Mégane I 5-door hatchback resting on a flat surface, showing vertical measurement arrows for H5 (underbody/suspension arm axis point ahead of the rear wheel) and H4 (rear wheel axis/underbody reference at the rear).\n- Bottom-right diagram (ref 98870G): Detailed view of the rear axle suspension arm pivot, shock absorber, and brake drum, indicating dimension H5 measured vertically from the ground up to the suspension arm axis."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "X = 465 mm, 88636-75, 88637R2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, underbody heights, adjustment, torsion bar, anti-roll bar, suspension arms, X = 465 mm, headlight setting, réglage hauteur sous coque, barre antidévers, ظبط ارتفاع الدونجل الخلفي, تعديل البارات, بار التوازن, مسمار ظبط الارتفاع",
+      "page_number": 478,
+      "section_title": "REAR AXLE — Underbody heights for four bar rear axle (Section 33)",
+      "transcribed_text": "REAR AXLE\nUnderbody heights for four bar rear axle | 33\n\nADJUSTMENT\n1. REPLACING THE REAR AXLE ASSEMBLY\n\nA Height correct on one side but left / right difference too large\nThe adjustment to the left / right difference is always made by altering the anti-roll bar on the lower side.\nNOTE : always act on the lower side to bring it back up to the higher side.\nMark the position of the suspension arms in the bearings and the shackle.\nSet the tools to dimension \"X\" for the vehicle*.\nX = 465 mm\nRelease:\n- the suspension arms,\n- the anti-roll bar on the lower side.\nMeasure from the centre of the wheel to ground (side without anti-roll bar).\nReduce this dimension by the value of the left / right difference previously noted by increasing the dimension \"X\" on the tool.\nNOTE : do not alter the tool on the other side.\n* Local manufacture of the two tools (see paragraph \"Suspension arms for tubular rear axle\") is required.\n\nIn this new position, refit:\n- the anti-roll bar - free sliding,\n- the two suspension arms in accordance with the reference marks.\nFit:\n- the shock absorbers,\n- the wheels.\nWith the vehicle on its wheels, check and adjust the headlight setting if necessary.\n\nB Height incorrect and left / right difference too large\nThe adjustment to the left / right difference is always made by altering the anti-roll bar on the lower side.\nNOTE : always act on the lower side to bring it back up to the higher side.\nSet the tools to dimension \"X\" for the vehicle.\nRelease:\n- the suspension arms,\n- the anti-roll bar on the lower side.\nMeasure from the centre of the wheel to ground (side without anti-roll bar).",
+      "visual_description": "Two technical illustrations showing rear axle height setting tools:\n- Left diagram (ref 88636-75): Side view of the rear suspension arm and brake drum with the fabricated threaded adjustment tool fitted in place of the shock absorber, and a vertical measuring scale from the ground to the centre of the rear hub.\n- Right diagram (ref 88637R2): Angled rear/underbody view of the drum brake, suspension arm, and threaded adjustment rod mounted between the upper and lower shock absorber anchor points, showing dimension X between the tool mounting centres."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "X = 465 mm, Y, 88637R1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, underbody heights, adjustment, shock absorbers, braking compensator, headlight setting, X = 465 mm, dimension Y, réglage hauteur, compensateur de freinage, ظبط ارتفاع العفشة, صمام توزيع الفرامل الخلفي, ميزان التحميل, ظبط البارات",
+      "page_number": 479,
+      "section_title": "REAR AXLE — Underbody heights for four bar rear axle (Section 33)",
+      "transcribed_text": "REAR AXLE\nUnderbody heights for four bar rear axle | 33\n\nReduce this dimension by the value of the left / right difference previously noted by increasing the dimension \"X\" on the tool.\nNOTE : do not alter the tool on the other side.\nIn this new position, refit the anti-roll bar - free sliding.\nThen, by adjusting the two tools, reduce or increase the dimension from the wheel axis to the ground, at the same time on both sides, by the height difference on the higher side noted when the vehicle was checked.\nIn this position, refit the suspension arms - free sliding.\nFit:\n- the shock absorbers,\n- the wheels.\nWith the vehicle on its wheels, check and adjust the headlight setting and the braking compensator if necessary.\n\nC Height incorrect but left / right difference correct\nThe underbody height is adjusted by altering the suspension arms.\nMark the position of the suspension arms in the bearings and the shackle.\nSet the tools to dimension \"X\" for the vehicle.\nX = 465 mm\nRelease the suspension arms.\nMeasure the dimension from the wheel axis to the ground (on both sides).\nBy adjusting the two tools, reduce or increase this dimension, at the same time on both sides, by the height difference noted when the vehicle was checked.\n\nRefit the suspension arms - free sliding.\nFit:\n- the shock absorbers,\n- the wheels.\nWith the vehicle on its wheels, check and adjust the headlight setting and the braking compensator if necessary.\n\n2. ADJUSTING A VEHICLE\nWhen adjusting a vehicle which has already been driven, the free insertion position of the bars must be determined.\nRemove the wheels and the shock absorbers.\nPosition the tools in place of the shock absorbers, setting them to dimension \"Y\" corresponding to the free position taken by the arms.",
+      "visual_description": "One technical illustration in the lower-right column:\n- Diagram (ref 88637R1): Angled rear view of the brake drum and trailing arm with the threaded adjustment tool fitted in place of the shock absorber, indicating dimension Y measured between the upper body mount and the lower arm mount corresponding to the free position of the suspension arms."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "Y, X, 88636-75",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rear axle, underbody heights, adjusting a vehicle, dimension Y, anti-roll bar, suspension arms, braking compensator, headlight adjustment, réglage véhicule, hauteur sous coque, ظبط ارتفاع العربية, بار التوازن, مسمار ظبط الارتفاع, بلنس الفرامل الخلفي",
+      "page_number": 480,
+      "section_title": "REAR AXLE — Underbody heights for four bar rear axle (Section 33)",
+      "transcribed_text": "REAR AXLE\nUnderbody heights for four bar rear axle | 33\n\n2.1 Left / right difference too large\nNOTE : always act on the lower side to bring it back up to the higher side.\nMark the position of the suspension arms in the bearings and the shackle.\nSet the tools to dimension \"Y\" noted previously.\nRelease:\n- the suspension arms,\n- the anti-roll bar on the lower side.\nMeasure from the centre of the wheel to ground (side without anti-roll bar).\nReduce this value by the left / right difference noted previously by increasing the dimension \"Y\" on the tool.\nNOTE : do not alter the tool on the other side.\nIn this new position, refit:\n- the anti-roll bar - free sliding,\n- the two suspension arms in accordance with the reference marks.\nFit:\n- the shock absorbers,\n- the wheels.\nWith the vehicle on its wheels, check and adjust the heights, headlight setting and the braking compensator if necessary.\n\n2.2 Height incorrect but left / right difference correct\nThe underbody height is adjusted by altering the suspension arms.\nSet the tools to dimension \"Y\" noted previously.\nRelease the suspension arms.\nMeasure the dimension from the wheel axis to the ground (on both sides).\nBy adjusting the two tools, reduce or increase this dimension , at the same time on both sides, by the height difference noted when the vehicle was checked.\nIn this position refit the suspension arms - free sliding.\nFit:\n- the shock absorbers,\n- the wheels.\nWith the vehicle on its wheels, check the heights and check and adjust if necessary:\n- the braking compensator,\n- the headlight adjustment.\nIMPORTANT: when readjusting, dimension \"Y\" is used for the adjustment, not dimension \"X\" given in this Workshop Repair Manual.",
+      "visual_description": "One technical illustration in the left column:\n- Diagram (ref 88636-75): Side view of the rear suspension arm and brake drum with the adjustment rod tool fitted in place of the shock absorber and a vertical measuring scale from the ground to the wheel hub centre."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "DI3303, 85909S, 75362S, 85910R, X = 37 mm",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "tubular rear axle, suspension arm bearings, rubber bush, brake fluid, claw extractor, press, stub axle shaft, X = 37 mm, train arrière tubulaire, paliers de bras, roulement, جلب دونجل خلفي, كاوتش دنجل, زرجينة, مكبس, بلي الدونجل الخلفي",
+      "page_number": 481,
+      "section_title": "REAR AXLE — Suspension arm bearings (Tubular Rear Axle) (Section 33)",
+      "transcribed_text": "TUBULAR REAR AXLE | REAR AXLE — Suspension arm bearings | 33\n\nThis operation is carried out after removing the rear arms and the suspension arms.\n\nREMOVAL\nSubmerge the bearing completely in brake fluid to soften the rubber bush.\nUsing a two or three claw extractor, extract the exterior section of the bearing by removing the rubber.\nSaw through the inner ring taking care not to damage the tube.\n\nREFITTING\nRefitting of the bearing in the arm is carried out on the press, ensuring the alignment and distance from the arm are correct.\n\nOrientation\nObserve dimension \"X\" between the pressure face of the bearing and the stub axle shaft:\nX = 37 mm",
+      "visual_description": "Four technical illustrations for tubular rear axle suspension arm bearing replacement:\n- Top-left diagram (ref DI3303): Cross-section showing the suspension arm end and bearing bush completely submerged in a bath of brake fluid to soften the rubber.\n- Bottom-left diagram (ref 85909S): Perspective drawing of a three-claw puller/extractor removing the outer bearing sleeve from the suspension arm journal.\n- Top-right diagram (ref 75362S): Drawing of a hacksaw cutting through the inner bearing sleeve/ring on the tube.\n- Bottom-right diagram (ref 85910R): Side/plan drawing of the suspension arm showing orientation dimension X (37 mm) between the bearing pressure face and the stub axle shaft centreline."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "DI3304, Y = 1268 ± 1 mm",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "tubular rear axle, suspension arm bearings, gap, press, Y = 1268 mm, train arrière tubulaire, paliers de bras, écartement, جلب الدونجل الخلفي, مكبس, مسافة الكبس, مقاس التركيب",
+      "page_number": 482,
+      "section_title": "REAR AXLE — Suspension arm bearings (Tubular Rear Axle) (Section 33)",
+      "transcribed_text": "TUBULAR REAR AXLE | REAR AXLE — Suspension arm bearings | 33\n\nGap\nIn this position, press on the bearing until the dimension between the bearings is obtained :\nY = 1268 ± 1 mm\n\nRefit the arm to the vehicle.",
+      "visual_description": "One technical drawing (ref DI3304): Plan view of the tubular rear axle suspension arm and cross-tube assembly in cross-section at the bearing journal, showing dimension Y (1268 ± 1 mm) measured across the axle width between the bearings."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "90241, 92220G, 92220-1R, 92220R, X = 37 mm, Y = 1268 ± 1 mm",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "four bar rear axle, suspension arm bearings, bush, weld nut spacer, press, X = 37 mm, Y = 1268 mm, train arrière 4 barres, paliers de bras, silentbloc, جلب دونجل خلفي 4 بارات, كاوتش مقص خلفي, لحام صامولة, مكبس",
+      "page_number": 483,
+      "section_title": "REAR AXLE — Suspension arm bearings (Four Bar Rear Axle) (Section 33)",
+      "transcribed_text": "FOUR BAR REAR AXLE | REAR AXLE — Suspension arm bearings | 33\n\nThis operation is carried out after removing the rear axle assembly and the suspension arms.\n\nREMOVAL\nWeld a spacer (example : nut) in the central tube of the bush.\nExtract the bush - bearing assembly using a press.\n\nREFITTING\nRefitting of the bearing in the arm is carried out on the press, ensuring the alignment and distance from the arm are correct.\n\nOrientation\nObserve dimension \"X\" between the pressure face of the bearing and the stub axle shaft:\nX = 37 mm\n\nGap\nIn this position, press on the bearing until the dimension between the bearings is obtained :\nY = 1268 ± 1 mm\n\nRefit the rear axle assembly to the vehicle and refit the suspension arms (see corresponding paragraph).",
+      "visual_description": "Three technical illustrations for four-bar rear axle suspension arm bearings:\n- Left diagram (ref 92220G with inset 90241): Shows a cross-section of the bush-bearing assembly in the suspension arm and an enlarged circular inset (90241) showing a nut welded inside the central tube of the bush to allow press extraction.\n- Top-right diagram (ref 92220-1R): Plan/side view of the suspension arm showing orientation dimension X (37 mm) between the bearing pressure face and the stub axle shaft.\n- Bottom-right diagram (ref 92220R): Plan view of the four-bar rear axle arm and cross-member showing gap dimension Y (1268 ± 1 mm) measured between the bearings."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "DI3501, 5 1/2 J 14 4 CH 36",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "wheels, tyres, specifications, rim marking, steel rim, alloy rim, PCD 100 mm, 4 mounting bolts, run-out 1.2 mm, eccentricity 0.8 mm, offset, jantes, déport, voile, جنوط, مقاس الجنط, أوفسيت, رفة الجنط, مسامير العجل 4x100",
+      "page_number": 484,
+      "section_title": "WHEELS AND TYRES — Specifications (Section 35)",
+      "transcribed_text": "WHEELS AND TYRES\nSpecifications | 35\n\nWHEELS\nThere are two forms of wheel identification marking:\n- stamped marking for steel rims,\n- cast marking for alloy rims.\nThe marking gives the main dimensional specifications of the wheel.\nThe marking may be complete:\nExample : 5 1/2 J 14 4 CH 36\nor simplified\nExample : 5 1/2 J 14\n\nTable:\nTYPE OF WHEEL: 5 1/2 J 14 4 CH 36\n- A | WIDTH (in inches): 5 1/2\n- B | RIM PROFILE: J\n- C | NOMINAL DIAMETER (in inches). under tyre bead: 14\n- D | Number of holes: 4\n- E | Tyre bead profile: CH\n- F | Offset (in mm): 36\n\nWheel bolts are of diameter 100 mm (4 mounting bolts).\nMaximum run-out: 1.2 mm measured on the rim edge (at G).\nMaximum eccentricity: 0.8 mm measured on the pressure face of the tyre beads.",
+      "visual_description": "One technical cross-sectional diagram (ref DI3501) of half a wheel rim profile with callout letters A through G:\n- A: Rim width between inner flange faces\n- B: Rim flange profile (circled detail)\n- C: Nominal rim diameter under the tyre bead seat\n- D: Mounting bolt circle / holes\n- E: Tyre bead seat profile (circled detail)\n- F: Wheel offset (distance from hub mounting face to rim centreline)\n- G: Rim edge point where maximum run-out (1.2 mm) is measured."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "85920R2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "tyres, specifications, tyre marking, 185/70 R 14, load index, speed index, radial, diagonal, bias belted, pneus, indice de charge, indice de vitesse, كاوتش, إطارات, مقاس الكاوتش, معامل السرعة, معامل الحمولة, راديال",
+      "page_number": 485,
+      "section_title": "WHEELS AND TYRES — Specifications (Section 35)",
+      "transcribed_text": "WHEELS AND TYRES\nSpecifications | 35\n\nTYRES\nThere may be two types of identification marking for the same type of tyre.\nExample : 185/70 H R 14\nor 185/70 R 14 88 H\n\n1: 185 — Tyre width in mm (S) section\n2: 70 — Ratio h/l = height / width\n4: R — Radial structure\n5: 14 — Inner diameter expressed in inches. Corresponds to the diameter of the rim.\n6: 88 — Load index 88 (560 kg)\n3: H — Speed index 210 km/h maximum\n\nSome speed symbols (Maximum speed km/h):\n- R: 170\n- S: 180\n- T: 190\n- U: 200\n- H: 210\n- V: 240\n- ZR: over 240\n\nTypes of structure :\n- Diagonal: No marking\n- Radial: R\n- Bias belted: B",
+      "visual_description": "One technical cross-sectional diagram (ref 85920R2) of a tyre mounted on a wheel rim showing:\n- l: Tyre section width\n- h: Tyre sidewall height\n- Ø: Rim / inner bead diameter\nPaired with circled callout numbers 1 through 6 mapping the two tyre sidewall marking formats (185/70 H R 14 and 185/70 R 14 88 H) to their dimensional, structural, load, and speed definitions."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "BAOA, BAOE, BAOF, BAOL-BAOU, BAOG",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "wheels, tyres, specifications, wheel bolt torque, 9 daN.m, inflation pressure, 175/70R13T, 175/65R14H, 5.5B13, 5.5J14, BAOA, BA0A, BAOG, BA0G, snow chains, couple de serrage roue, pression de gonflage, عزم ربط مسامير العجل, ضغط الكاوتش, جنط 13, جنط 14, ميجان 1",
+      "page_number": 486,
+      "section_title": "WHEELS AND TYRES — Specifications (Section 35)",
+      "transcribed_text": "WHEELS AND TYRES\nSpecifications | 35\n\nSpecification Table:\n1) Type: BAOA, BAOE, BAOF, BAOL-BAOU | Rim: 5,5B13 | Rim run-out (mm): 1.2 | Wheel bolt torque (daN.m): 9 | Tyres: 175/70R13T | Inflation pressure (bar) Front: 2.3 | Rear: 2.2\n2) Type: BAOG | Rim: 5,5J14 | Rim run-out (mm): 1.2 | Wheel bolt torque (daN.m): 9 | Tyres: 175/65R14H | Inflation pressure (bar) Front: 2.4 | Rear: 2.2\n\nThe inflation pressure values are for \"motorway\" use.\nThe tyre inflation pressure must be checked when cold. The increase in temperature during driving increases the pressure by 0.2 to 0.3 bar.\nIf the inflation pressures are checked when the tyres are warm, take this pressure increase into consideration. Never deflate a warm tyre.\n\nSnow chains\nFor safety reasons it is strictly forbidden to fit snow chains to the rear axle.\n\"Snow\" or \"thermorubber\" tyres : all four wheels must be fitted with these tyres to preserve the vehicle's adhesion qualities as far as possible.",
+      "visual_description": "Specification table with Renault vehicle type codes (BAOA, BAOE, BAOF, BAOL-BAOU, BAOG), rim sizes, rim run-out limit, wheel bolt tightening torque (with wheel bolt torque symbol), tyre sizes, and front/rear motorway inflation pressures, followed by cold-check pressure notes and snow chain/winter tyre warnings. No mechanical drawing or schematic."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "88659R, DG",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "wheels, tyres, wheel balancing, balance weights, steel wheel rim, alloy wheel rim, self adhesive weights, équilibrage des roues, masses d'équilibrage, ترصيص العجل, رصاص الترصيص, رصاص لزق, جنوط حديد, جنوط سبور",
+      "page_number": 487,
+      "section_title": "WHEELS AND TYRES — Wheel balancing (Section 35)",
+      "transcribed_text": "WHEELS AND TYRES\nWheel balancing | 35\n\nBALANCE WEIGHTS\nOnly use weights provided by the Parts Department:\n- fitted using hooks to steel wheels (hook is part of the weight),\n- fitted using hooks (flat hooks) or self adhesive for alloy wheels.\n\nA: Steel wheel rim\nB: Alloy wheel rim",
+      "visual_description": "One technical illustration (ref 88659R) showing two types of wheel balance weights:\n- A: Clip-on balance weight with an integrated hook for steel wheel rims, stamped with \"50\" (50 g).\n- B: Balance weight options for alloy wheel rims, showing a segmented strip of self-adhesive weights marked in \"10 gr\" increments and a two-piece flat-hook clip (\"DG\") and weight assembly."
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "batch_id": "wf_88_p1149_1156",
+  "chapter_or_system": "Wiring / Electrical",
+  "notes": "Visual agent ingestion: Wiring Schematics (Heated Screen, Mirrors, Airbags & Pretensioners) (p.1149-1156)",
+  "pages": [
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, XRBAG, Fiche n° 49, *29, CC.1, CC.0, G80*, GO**, G81*, C1, C3, D, E, Elé. 1287, att64 1.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbag, seat belt pretensioner, XR25, XRBAG, bargraph 9, insulation, short circuit, 30 track adapter, driver pretensioner, passenger pretensioner, Fiche 49, Elé. 1287, prétensionneur, sac gonflable, faisceau, isolement, court-circuit, ايرباج, شدادات احزمة الامان, حزام امان, ضفيرة, فيشة, قفلة, جهاز كشف اعطال, كود عطل",
+      "page_number": 1149,
+      "section_title": "FAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS (Bargraph 9 RH side permanently illuminated - Pretensioner lines insulation)",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners - 88\nFAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS\nBargraph 9 RH side permanently illuminated | Fiche n° 49\nPretensioner lines insulation\nXR25 aid: *29 : CC.1 : Short circuit to 12 volts / CC.0 : Short circuit to earth\n\nNOTES: Never take measurements on the triggering lines with a device other than the XRBAG.\n\nDiagnostic procedure:\n1. Lock the computer using the command G80* on the XR25 test kit. Disconnect the driver's pretensioner ignition module and connect a dummy ignition module to the ignition module connectors. Turn the ignition on and test using the XR25 test kit. If the fault is now memorised (fault no longer declared present), check the condition of the seat wiring. Renew the driver's pretensioner if the wiring is not faulty. Then carry out the same operation on the passenger pretensioner (if there is no fault on the driver's side).\n2. The XRBAG tool must be used to measure the insulation depending on the fault type at point C1 (seat connector) of the driver's pretensioner line. If the value obtained is not correct, renew the wiring between points C1 and C3 (seat wiring). Then carry out the same operation on the passenger pretensioner (if there is no fault on the driver's side).\n3. Disconnect the computer connector and fit the 30 track adapter. The XRBAG tool must be used to measure the insulation depending on the fault type on the adapter cables labelled D (passenger) and E (driver). If one of the values obtained is not correct, check the wiring on the 30 track connector (tracks 3 / 4 for cable D and 1/2 for cable E) and renew the wiring if necessary.\n4. (Connected from step 3) If the tests carried out have not allowed the fault to be located, renew the airbag computer (refer to the \"help\" section for this operation). Reconnect the seat belt pretensioner ignition modules.\n\nAFTER REPAIR: Erase the computer's memory using the command GO** then turn the ignition off. Carry out another test using the XR25 test kit, and, if there are no faults, unlock the computer using the command G81*. Destroy the pretensioner(s) if it (they) has (have) been replaced (tool Elé. 1287).\nFooter: att64 1.0",
+      "visual_description": "Fault-finding sheet (Fiche n° 49) featuring an XR25 bargraph status diagram at top left for Bargraph 9 with the RH side box filled black (permanently illuminated). Below the NOTES banner is a 4-block vertical diagnostic flowchart: the first three blocks test the ignition modules, seat wiring between points C1 and C3, and 30-track adapter cables D (tracks 3/4, passenger) and E (tracks 1/2, driver), with a vertical connector line from block 3 to the final block directing computer replacement and module reconnection, followed by an AFTER REPAIR box."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, XRBAG, Fiche n° 49, G80*, GO**, G81*, att64 1.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbag, seat belt pretensioner, warning light, XR25, XRBAG, bargraph 10, short circuit, insulation, 12 volts, 30 track adapter, track 8, Fiche 49, voyant, témoin, court-circuit, faisceau, ايرباج, لمبة اعطال, لمبة الايرباج, قفلة, ضفيرة, فيشة, جهاز كشف اعطال",
+      "page_number": 1150,
+      "section_title": "FAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS (Bargraph 10 LH side permanently illuminated - Short circuit or insulation to 12 volts of the warning light)",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners - 88\nFAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS\nBargraph 10 LH side permanently illuminated | Fiche n° 49\nShort circuit or insulation to 12 volts of the warning light\n\nNOTES: Use the XRBAG 30 track adapter to work on the computer connector.\n\nDiagnostic procedure:\n1. Lock the computer using the command G80* on the XR25 test kit. Check the condition of the warning light bulb. Ensure that it is insulated with respect to the 12 volts of the link between the warning light and track 8 of the 30 track connector.\n2. (Connected from step 1) If the tests carried out have not allowed the fault to be located, renew the airbag computer (refer to the \"help\" section for this operation).\n\nAFTER REPAIR: Erase the computer's memory using the command GO** then turn the ignition off. Carry out another test using the XR25 test kit, and, if there are no faults, unlock the computer using the command G81*.\nFooter: att64 1.0",
+      "visual_description": "Fault-finding sheet (Fiche n° 49) showing an XR25 bargraph diagram at top left for Bargraph 10 with the LH side box filled black (permanently illuminated). Below the NOTES banner is a two-block diagnostic flowchart connected by a vertical line checking the warning light bulb and insulation to 12 V between the warning light and track 8 of the 30-track connector before airbag computer renewal, with an AFTER REPAIR box at the bottom."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, XRBAG, Fiche n° 49, G80*, GO**, G81*, att64 1.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbag, seat belt pretensioner, warning light, XR25, XRBAG, bargraph 10, open circuit, earth, ground, 30 track adapter, track 8, grey wire, Fiche 49, voyant, circuit ouvert, masse, ايرباج, لمبة الايرباج, قطع ضفيرة, ارضي, فيشة, سلك رمادي, جهاز كشف اعطال",
+      "page_number": 1151,
+      "section_title": "FAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS (Bargraph 10 RH side permanently illuminated - Open circuit or insulation to earth of the warning light line)",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners - 88\nFAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS\nBargraph 10 RH side permanently illuminated | Fiche n° 49\nOpen circuit or insulation to earth of the warning light line\n\nNOTES: Use the XRBAG 30 track adapter to work on the computer connector.\n\nBranch 1 - Warning light extinguished with after ignition | NOTES: None\n1. Lock the computer using the command G80* on the XR25 test kit. Check the condition of the warning light bulb. Check the continuity of the link between the warning light and track 8 of the 30 track connector. Check that there is 12 volts at the warning light.\n2. (Connected from step 1) If the tests carried out have not allowed the fault to be located, disconnect the computer connector and fit the XRBAG 30 track adapter. Use the XRBAG in it instrument panel warning light operating test function using the grey wire on the adapter. If the warning light can be illuminated with the XRBAG, renew the airbag computer (refer to the \"help\" section for this operation). If the warning light cannot be operated, carry out the tests described previously.\n\nBranch 2 - Warning light illuminated with after ignition | NOTES: None\n1. Lock the computer using the command G80* on the XR25 test kit. Check the insulation with respect to earth of the link between the warning light and track 8 of the 30 track connector.\n2. (Connected from step 1) If the tests carried out have not allowed the fault to be located, renew the airbag computer (refer to the \"help\" section for this operation).\n\nAFTER REPAIR: Erase the computer's memory using the command GO** then turn the ignition off. Carry out another test using the XR25 test kit, and, if there are no faults, unlock the computer using the command G81*.\nFooter: att64 1.0",
+      "visual_description": "Fault-finding sheet (Fiche n° 49) showing an XR25 bargraph diagram at top left for Bargraph 10 with the RH side box filled black (permanently illuminated). Below the NOTES banner are two parallel diagnostic branches: one for \"Warning light extinguished with after ignition\" (2 connected boxes covering continuity to track 8, 12 V supply, and testing via the grey wire on the XRBAG 30-track adapter) and one for \"Warning light illuminated with after ignition\" (2 connected boxes covering insulation to earth on the track 8 link), followed by an AFTER REPAIR box at the bottom."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, Fiche n° 49, G80*, GO**, G81*, att64 1.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbag, seat belt pretensioner, computer locked, XR25, bargraph 14, G80*, G81*, Fiche 49, calculateur verrouillé, sac gonflable, prétensionneur, كنترول الايرباج, قفل الكنترول, ايرباج, شدادات احزمة الامان, جهاز كشف اعطال",
+      "page_number": 1152,
+      "section_title": "FAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS (Bargraph 14 LH side - Computer locked)",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners - 88\nFAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS\nBargraph 14 LH side | Fiche n° 49\nComputer locked\n\nNOTES: None\n\nThis bargraph 14 LH side allows the locked status of the computer to be displayed.\nWhen it is illuminated, all the triggering lines are inhibited, preventing the airbags and seat belt pretensioners from firing.\nThis bargraph is normally illuminated in 2 cases :\n- the computer is new (it is sold locked),\n- the computer locking command of the the XR25 test kit has been used when working on the vehicle (G80*).\n\nAFTER REPAIR: Erase the computer's memory using the command GO** then turn the ignition off. Carry out another test using the XR25 test kit, and, if there are no faults, unlock the computer using the command G81*.\nFooter: att64 1.0",
+      "visual_description": "Fault-finding sheet (Fiche n° 49) showing an XR25 bargraph diagram at top left for Bargraph 14 with an outlined hollow rectangle in the LH side box. Below the NOTES banner is a single text box explaining the locked status of the airbag computer, followed by an AFTER REPAIR box at the bottom."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, Fiche n° 49, GO**, att64 1.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbag, seat belt pretensioner, computer configuration, XR25, bargraph 17, bargraph 18, bargraph 19, Fiche 49, configuration calculateur, sac gonflable, تكويد كنترول الايرباج, برمجة كنترول, ايرباج, شدادات احزمة الامان, جهاز كشف اعطال",
+      "page_number": 1153,
+      "section_title": "FAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS (Bargraphs 17, 18 and 19 LH side - Computer configuration)",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners - 88\nFAULT FINDING - INTERPRETATION OF XR25 BARGRAPHS\nBargraphs 17, 18 and 19 LH side | Fiche n° 49\nComputer configuration\n\nNOTES: None\n\nBargraphs 17, 18 and 19 LH side allow the configuration of the computer to be displayed and to check that it is the correct one for the vehicle.\n\nAFTER REPAIR: Erase the computer's memory using the command GO** then turn the ignition off. Redo the test using the XR25 test kit.\nFooter: att64 1.0",
+      "visual_description": "Fault-finding sheet (Fiche n° 49) showing an XR25 bargraph diagram at top left labelled 17-18-19 with an outlined hollow rectangle in the LH side box. Below the NOTES banner is a single explanation box regarding computer configuration display, followed by an AFTER REPAIR box at the bottom."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, D49, S8, #02, 1.Ab, XA0, X64, 7, att64 1.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbag, seat belt pretensioner, conformity check, XR25, D49, S8, X64, XA0, initialisation, warning light, 3 seconds, bargraph 17, bargraph 18, bargraph 19, contrôle de conformité, ايرباج, فحص مطابقة, لمبة الايرباج, جهاز كشف اعطال, ميجان 1",
+      "page_number": 1154,
+      "section_title": "FAULT FINDING - CHECKING CONFORMITY",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners - 88\nFAULT FINDING - CHECKING CONFORMITY\n\nNOTES: Only carry out this conformity check after a complete check using the XR25 test kit.\n\nTable - Order of operations | Function to be checked | Action | Bargraph | Display and notes:\n1 | Dialogue with XR25 | D49 (ISO selector on S8) | [blank] | [1.Ab]\n2 | Computer conformity | #02 | [blank] | XA0 (X64) : [7]\n3 | Computer configuration | [blank] | [blank] | Check that the computer configuration defined by these 3 bargraphs corresponds to the vehicle equipment.\n4 | Operation of warning light - computer initialisation check | Ignition turned on | 17 / 18 / 19 (LH side black box) | Warning light illuminated for 3 seconds with ignition turned on (refer to fault finding if it remains illuminated or does not illuminate).\nFooter: att64 1.0",
+      "visual_description": "Conformity check table with 5 columns (Order of operations, Function to be checked, Action, Bargraph, Display and notes) and 4 numbered rows. Row 1 shows boxed display \"1.Ab\", Row 2 shows \"XA0 (X64) :\" with boxed display \"7\", and Row 4 includes a bargraph graphic labelled \"17 / 18 / 19\" with the LH side filled black."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XRBAG, D, E, C0, C1, C3, Elé. 1287, att64 1.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "seat belt pretensioner, computer without airbag, XRBAG, 30 track adapter, 10.5V, 16V, resistance, leakage test, C0, C1, C3, Elé. 1287, prétensionneur, ceinture, faisceau siège, شدادات احزمة الامان, حزام امان, ضفيرة الكرسي, فيشة, مقاومة, فولت, فحص كهرباء",
+      "page_number": 1155,
+      "section_title": "FAULT FINDING - CHECKING CONFORMITY (Checking the seat belt pretensioner circuits on a computer without the airbag function)",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners - 88\nFAULT FINDING - CHECKING CONFORMITY\nChecking the seat belt pretensioner circuits on a computer without the airbag function\n\nNOTES: None\n\nDiagnostic flowchart:\n1. Ignition off, disconnect the computer connector and fit the XRBAG 30 track adapter. Turn the ignition on and check the feed voltage of the computer between terminals labelled earth and + after ignition. Perform the necessary operations to ensure a voltage between 10.5 volts and 16 volts.\n2. (Connected vertically) The XRBAG tool must be used to measure the resistance and perform leakage tests to the positive and earth on the adapter cables labelled D and E. If the values obtained on both circuits are correct, there are no faults on the seat belt pretensioner circuits. Reconnect the computer. If one of the values obtained in not correct, check the wiring on the 30 track connector (tracks 3 / 4 for cable D and 1/2 for cable E) and renew the wiring if necessary.\n3. (Connected vertically) The XRBAG tool must be used to measure the resistance and perform leakage tests to the positive and earth at point C1 of the faulty pretensioner (cable D: passenger and E: driver). If all the values are correct, renew the wiring between points C0 and C1, then redo the test on the adapter to check the repair.\n4. (Connected vertically) The XRBAG tool must be used to measure the resistance and perform leakage tests to the positive and earth at point C3 (pretensioner ignition module). If all the values obtained are correct, renew the wiring between points C1 and C3 (seat wiring), the redo the test on the adapter to check the repair. If one of the values is not correct at C3, renew the seat belt pretensioner, then redo the test on the adapter to check the repair.\n\nAFTER REPAIR: Destroy the pretensioner(s) if it (they) has (have) been renewed (tool Elé. 1287).\nFooter: att64 1.0",
+      "visual_description": "Vertical 4-step diagnostic flowchart connected by vertical lines under the heading \"Checking the seat belt pretensioner circuits on a computer without the airbag function\". Box 1 is double-bordered (feed voltage check 10.5V to 16V on the XRBAG 30-track adapter), boxes 2–4 progress from adapter cables D and E (tracks 3/4 and 1/2) to point C1 (wiring C0–C1) and point C3 (seat wiring C1–C3 and pretensioner ignition module), ending with an AFTER REPAIR box citing tool Elé. 1287."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XR25, G81*, att64 1.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "airbag, computer renewal, locked computer, XR25, G81*, replace computer, calculateur sac gonflable, remplacement, déverrouillage, تغيير كنترول الايرباج, كنترول جديد, فك قفل الكنترول, ايرباج, جهاز كشف اعطال",
+      "page_number": 1156,
+      "section_title": "FAULT FINDING - HELP (RENEWING THE COMPUTER)",
+      "transcribed_text": "WIRING - Airbags and seat belt pretensioners - 88\nFAULT FINDING - HELP\n\nRENEWING THE COMPUTER\nAirbag computers are sold locked to prevent any risk of them triggering accidentally (all triggering lines are inhibited). This operating mode is signalled by the warning light on the instrument panel being illuminated.\n\nWhen renewing an airbag computer, follow this procedure :\n- ensure the ignition is off,\n- replace the computer,\n- test using the XR25 test kit,\n- unlock the computer using the command G81*, only if no faults are declared by the test kit.\nFooter: att64 1.0",
+      "visual_description": "Text-only help procedure page with no diagrams or tables, detailing how to replace and unlock a new airbag computer using the XR25 test kit and command G81*."
+    }
+  ]
+}

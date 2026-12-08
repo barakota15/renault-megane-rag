@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_80_81_p0724_0735",
+  "chapter_or_system": "Electrical / Lighting",
+  "notes": "Visual agent ingestion: Battery, Headlights, Rear & Interior Lighting (p.724-735)",
+  "pages": [
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "98485-1R3",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "battery, scuttle panel grille, electrolyte, terminals, sulphation, demineralised water, checking, batterie, grille d'auvent, cosses, électrolyte, بطارية، شبكة مساحات، قطب بطارية، مية بطارية، فحص، صيانة",
+      "page_number": 724,
+      "section_title": "80 - BATTERY: Special notes",
+      "transcribed_text": "Removal access: Half scuttle panel grille (A) must be removed to remove the battery: slacken grille mounting (B), unclip grille at (C) and release by tilting relative to the windscreen corner (see section 5). A - CHECKING: Verify battery tray and cover are not cracked or split; top of battery is clean; terminals are in good condition. Vital checks: no sulphation on terminals; clean and grease terminals if needed; ensure terminal nuts are tight (poor contact causes starting or charging faults, sparks, and explosion risk); check electrolyte level. Batteries with removable plugs: remove cover by hand or stiff spatula; check electrolyte level in all cells is well above separators; top up with demineralised water only if needed. Note: translucent battery bodies allow checking electrolyte level externally. Never add electrolyte or other products to the battery.",
+      "visual_description": "Line diagram 98485-1R3 showing the engine bay scuttle corner with the bonnet open and wiper arm raised. Callouts indicate half scuttle panel grille (A), mounting fastener (B), and unclipping point (C) adjacent to the windscreen corner above the strut tower and brake fluid/expansion area."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "battery precautions, sulphuric acid, explosion risk, hydrogen, oxygen, sparks, short circuit, safety glasses, batterie, acide sulfurique, explosion, étincelles, تحذيرات البطارية، حمض كبريتيك، خطر انفجار، شرارة، أمان",
+      "page_number": 725,
+      "section_title": "80 - BATTERY: Special notes",
+      "transcribed_text": "B - PRECAUTIONS: Battery contains dangerous sulphuric acid and generates an explosive oxygen/hydrogen gas mixture during charging. 1) DANGER = ACID: Sulphuric acid is toxic and corrosive (attacks skin, clothing, concrete, and most metals). Wear safety glasses, anti-acid gloves, and protective clothing. Boxed note: Rinse acid spills with copious water; consult a doctor if acid contacts eyes. 2) DANGER = RISK OF EXPLOSION: Charging produces oxygen and hydrogen gases (peaking at full charge, proportional to charging current), forming an explosive mixture near the plates. Any spark, cigarette, or hot match can shatter the casing and spray acid onto eyes, face, hands, and clothes. Boxed note: Avoid all spark risks when handling batteries. Mandatory rules: confirm all electrical consumers are switched off before disconnecting/reconnecting; switch off room charger before connecting/disconnecting; do not place metal objects on battery (terminal short-circuit risk); keep naked flames, welding torches, hot air guns, cigarettes, and lighted matches away.",
+      "visual_description": "Two-column text-only safety procedure page containing two rectangular warning boxes covering acid exposure first aid and spark/explosion prevention."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "98482S, 98481S, 99188R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "headlights, lens units, removal, refitting, bonnet closed switch, bulb connectors, protective cover, clips J, projecteurs, optiques, contacteur capot, فوانيس أمامية، عدسة فانوس، سويتش الكبوت، فيش اللمبات، فك وتركيب",
+      "page_number": 726,
+      "section_title": "80 - HEADLIGHTS: Lens units",
+      "transcribed_text": "REMOVAL - REFITTING: Disconnect the battery, then remove the protective cover at the rear of the lens unit and disconnect the bulb connectors. NOTE: On vehicles with remote headlight adjustment, remove the receiver per section \"Remote adjustment\". Remove: the indicator light (see relevant section); the \"bonnet closed\" switch mounted on the right-hand radiator grille section if necessary (disconnect switch connector, release 3 metal clips (J), and remove switch).",
+      "visual_description": "Three technical drawings: 98482S (top left) shows the rear of the headlight lens unit with the circular bulb protective cover fitted and the remote adjustment motor/connector on the left; 98481S (bottom left) shows the rear with the protective cover removed, exposing the main headlight bulb socket, wire retaining clip, and side light/wiring harness; 99188R (right) is an isometric view of the cylindrical bonnet-closed switch showing 3 metal retaining clips marked J."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "98836R, 99187R, 99518R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "headlights, lens units, half radiator grille, mounting brackets, alignment, clips, calandre, demi-calandre, optique de phare, فك الفانوس الأمامي، شبكة الردياتير، مسامير تثبيت، كلبسات",
+      "page_number": 727,
+      "section_title": "80 - HEADLIGHTS: Lens units",
+      "transcribed_text": "Remove the half radiator grille: slacken central mounting (E) shared by the 2 half grilles and the 2 mountings (D) for that half grille; unclip at centre section (E), then lower section (G) by sliding a screwdriver into the radiator grille lugs; unclip side by lifting tab (H) and remove half grille carefully. Boxed note: Retain the metal clips on the lens unit. Note lens unit position on the 2 mounting brackets (K) before removing the 2 bolts so alignment is preserved on refitting. Remove lens unit upper mounting bolt (L) and release lens unit from vehicle.",
+      "visual_description": "Three line drawings: 98836R (top left) shows the front upper radiator grille area with mountings D, central fastener E, and adjacent clip F; 99187R (bottom left) shows a detached half radiator grille highlighting two lower locking lugs G and outer side tab H; 99518R (right) shows the front headlight lens unit installed above the bumper with two lower mounting brackets K and upper mounting bolt L."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "98482R, 99595R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "headlights, adjustment, height screw R, lateral screw T, dual headlight fuse, unladen, réglage projecteurs, vis de réglage, fusible double optique, ضبط الفوانيس، رجلاش الفانوس، مسمار ضبط ارتفاع، فيوز دوبل فانوس",
+      "page_number": 728,
+      "section_title": "80 - HEADLIGHTS: Lens units",
+      "transcribed_text": "SPECIAL NOTE FOR REFITTING: Assemble lens unit and indicator light together before refitting to the vehicle. Adjust lens unit after refitting. Adjustment: Ensure vehicle is unladen. NOTE: If fitted with remote adjustment, set control to position \"0\". Adjust height setting using screw (R) and lateral adjustment using screw (T). REMINDER: Do not fit the \"dual headlight\" fuse on a vehicle with only single headlights (lens unit will be damaged).",
+      "visual_description": "Two technical drawings: 98482R (top right) shows the rear of the headlight unit in-situ with height adjustment screw R on top of the remote adjuster housing and lateral adjustment screw T on the outer side gear; 99595R (bottom left) shows the rear of the full headlight housing assembly pointing out adjustment screws R and T."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "98923S, 98924R, 98932R1",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "headlights, remote adjustment control, lighting rheostat, fuse box cover, connector pinout, A1, B1, B2, B3, réglage à distance, rhéostat, prise, رجلاش فوانيس، ريوستات إضاءة، فيشة، بنات، علبة فيوزات داخلية",
+      "page_number": 729,
+      "section_title": "80 - HEADLIGHTS: Remote adjustment",
+      "transcribed_text": "REMOVING - REFITTING THE CONTROL: Remove passenger compartment fuse box cover. Unscrew 2 mountings (F) for the remote adjustment control and lighting rheostat mounting plate. Release plate and disconnect connectors (depending on equipment). Unclip control unit from mounting plate. CONNECTIONS (Track / Allocation): A1 = Lighting; A2 = Not used; A3 = Not used; B1 = Earth; B2 = Dipped beam headlights; B3 = Remote adjustment control.",
+      "visual_description": "Three illustrations and one pinout table: 98923S (top left) shows the lower dashboard trim panel with the fuse box lid and thumbwheel controls; 98924R (bottom left) shows the lid removed exposing the passenger compartment fuse box and two mounting screws F securing the control plate; 98932R1 (top right) shows the rear of the control plate with connector rows A and B and pins 1 to 3 mapped to the 6-track Allocation table below."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "98482R2, 98919R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "headlights, remote adjustment receiver, actuator motor, ball joint, parabola, position 0, récepteur réglage site, rotule, parabole, موتور رجلاش الفانوس، بلية العاكس، ضبط الفانوس",
+      "page_number": 730,
+      "section_title": "80 - HEADLIGHTS: Remote adjustment",
+      "transcribed_text": "REMOVING - REFITTING THE RECEIVER: Disconnect remote adjustment receiver connector (C). Turn receiver 1/8 turn towards the vehicle wing to release from lens unit. Release receiver ball joint from lens unit parabola to remove receiver. SPECIAL NOTE FOR REFITTING: Remove protective cover for bulb connectors at rear of lens unit. Hold parabola at back of lens unit by pulling bulb base and clip ball joint into special housing (L). Reposition receiver on lens unit by turning it 1/8 turn. Reconnect connector and refit bulb protective cover. Set remote adjustment control to position \"0\" and adjust lens unit: screw (R) for height, screw (T) for lateral position.",
+      "visual_description": "Two line drawings: 98482R2 (left) shows the rear of the headlight unit indicating receiver electrical connector C, height adjustment screw R, and lateral adjustment screw T; 98919R (right) shows the rear of the lens unit with the cover removed, exposing the internal reflector parabola and the ball-joint mounting housing L."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "96831R",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "headlights, remote adjustment receiver, connector pinout, A1, B1, C1, earth, dipped beam, connecteur, moteur réglage phare, فيشة موتور رجلاش الفانوس، بنات الفيشة، أرضي، نور واطي",
+      "page_number": 731,
+      "section_title": "80 - HEADLIGHTS: Remote adjustment",
+      "transcribed_text": "CONNECTION: Remote adjustment receiver 3-pin connector pinout (Track / Allocation): A1 = Earth; B1 = Adjusting control; C1 = Dipped beam headlight information.",
+      "visual_description": "Drawing 96831R shows an isometric view of the headlight remote adjustment actuator/receiver with its ball-joint plunger on the right and an oval 3-pin connector housing on the left with terminals labelled top-to-bottom as A1, B1, C1, paired with the 3-row Track/Allocation pinout table below."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "99186R, 99185R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "headlights, indicator lights, front turn signal, bulb holder, tabs, clignotant avant, porte-lampe, إشارة أمامية، فك الإشارة، دواية لمبة، كلبسات",
+      "page_number": 732,
+      "section_title": "80 - HEADLIGHTS: Indicator lights",
+      "transcribed_text": "REMOVAL - REFITTING: Insert a screwdriver into opening (A) and remove indicator light mounting bolt. Release light by sliding along lens unit towards the outside. Remove bulb holder by turning 1/4 turn. SPECIAL NOTE FOR REFITTING: Reposition light by sliding the 2 tabs (B) into special openings (C) on the side of the lens unit.",
+      "visual_description": "Two drawings: 99186R (left) shows the front corner headlight and indicator assembly with arrow A indicating the screwdriver access hole for the mounting bolt and a thick arrow showing outward sliding removal; 99185R (right) shows the detached front indicator lamp with two locating tabs B aligning with two corresponding slots C on the side of the headlight housing."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "98914R, 98922R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front fog lights, bumper, mounting bolts, brackets, aiming screw, feux antibrouillard avant, réglage, كشافات شبورة أمامية، فوج لايت، إكصدام، ضبط شبورة",
+      "page_number": 733,
+      "section_title": "80 - HEADLIGHTS: Fog lights",
+      "transcribed_text": "For vehicles with front fog lights. REMOVAL: Remove 2 mounting bolts (A) after removing protective cover. Remove lens unit forwards, releasing 2 brackets (B). Disconnect connector. REFITTING: Reconnect connector. Reposition fog light using 2 brackets (B). Refit mounting bolts (A) and protective cover. Adjust light using screw (C).",
+      "visual_description": "Two drawings: 98914R (left) shows the front bumper lower corner with the fog light cover removed, pointing to two mounting bolts A; 98922R (right) shows the removed fog light assembly highlighting two mounting brackets B and aiming adjustment screw C on the side."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "98916R, 98915R",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "rear lights, wing, bulb holder, pinout, indicator, stop light, side light, fog light, reversing light, feux arrière, platine, connecteur, فوانيس خلفية، بوردة لمبات خلفية، فيشة فانوس خلفي، بنات، نور فرامل، مارشيدير، إشارة",
+      "page_number": 734,
+      "section_title": "81 - REAR AND INTERIOR LIGHTING: Rear lights",
+      "transcribed_text": "REMOVING THE LIGHTS FROM THE WING: Remove plastic cover (P) after unclipping strap and removing nut. Disconnect connector (A). Slacken 2 mounting nuts (B) for rear lights unit and release towards outside. To reach bulbs, unclip bulb holder by pressing 2 tabs (C). NOTE: Bulbs may be replaced without removing the light. CONNECTION - Rear right hand lights connector (Track / Allocation): 1 = Not used; 2 = Indicator; 3 = Earth; 4 = Stop light; 5 = Side light; 6 = Fog light; 7 = Earth; 8 = Reversing light. Rear left hand lights connector (Track / Allocation): 1 = Reversing light; 2 = Earth; 3 = Fog light; 4 = Side light; 5 = Stop light; 6 = Earth; 7 = Indicator; 8 = Not used.",
+      "visual_description": "Two illustrations and two 8-pin connector tables: 98916R (top left) shows the luggage compartment side trim with plastic access cover P held by a retaining strap and nut; 98915R (bottom left) shows the cover removed, exposing the rear light bulb holder with pins 1 and 8 marked, two release tabs C, two mounting nuts B, and electrical connector A. Right column lists Track/Allocation pinout tables for Rear right hand lights connector and Rear left hand lights connector."
+    },
+    {
+      "chapter_or_system": "Electrical / Lighting",
+      "component_codes": "98921R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "raised stop light, third brake light, tailgate, bulb holder, cover, troisième feu stop, hayon, لمبة فرامل ثالثة، إستوب الشنطة، شنطة خلفية، فك لمبة فرامل",
+      "page_number": 735,
+      "section_title": "81 - REAR AND INTERIOR LIGHTING: Rear lights",
+      "transcribed_text": "REMOVING THE RAISED STOP LIGHT: With tailgate raised, unclip cover (A) by pressing on 2 points (B), then release cover by sliding it. Disconnect connector. To remove light, separate 2 tabs (C) and slide assembly. To reach bulbs, remove 2 mounting bolts (D) from bulb holder then press tabs (E) to release it from lens unit. NOTE: Lens unit does not need to be removed to replace a bulb.",
+      "visual_description": "Illustration 98921R shows the underside of the raised tailgate high-level stop light assembly with dashed sliding arrows for cover A, two press points B, housing retaining tabs C, two bulb holder mounting bolts/screws D, and bulb holder release tabs E."
+    }
+  ]
+}

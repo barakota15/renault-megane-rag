@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_84_85_p0927_0938",
+  "chapter_or_system": "Body Electrical",
+  "notes": "Visual agent ingestion: Controls, Stalks, Switches & Wipers (p.927-938)",
+  "pages": [
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98719R, Ch. 83, Ch. 88",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "wiper stalk, steering wheel, half cowlings, rotary switch, airbag, removal, refitting, commodo essuie-glace, volant, contacteur tournant, ذراع المساحات, طارة الدركسيون, ايرباج, شريط الايرباج, فك وتركيب",
+      "page_number": 927,
+      "section_title": "CONTROLS - SIGNALS | Wiper stalk (84)",
+      "transcribed_text": "REMOVAL - REFITTING\nDisconnect the battery.\nMake sure the wheels are straight\nRemove the steering wheel and the 2 half cowlings according to the method described in the \"removing the dashboard\" section (see chapter 83).\nATTENTION: ensure that the specific instructions for removing a steering wheel fitted with an airbag are complied with.\nDisconnect the connector from the wiper stalk.\nRemove the 2 bolts (1) and slide the stalk to the right to release it.\n\nNOTE: for vehicles fitted with airbags, comply with the instructions given in the section \"notes for refitting a steering wheel with airbag...\" of chapter 83; as well as:\n- ensure that the wheels are always straight,\n- check that the rotary switch is always immobilised before being refitted. If this is not the case, follow the centring method described in chapter 88 \"driver's airbag\".\n- replace the steering wheel bolt (pre-glued bolts).",
+      "visual_description": "Technical line drawing 98719R showing the dashboard instrument cluster and exposed steering column with the steering wheel and column cowlings removed. Callout (1) points to the two mounting bolts securing the right-hand wiper stalk onto the steering column stalk mounting bracket."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "96944R, A1, A2, A3, A4, A5, A6, A7, B1, B2, B3, B4, B5, B6, B7, C, ADAC",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "wiper stalk, connector pinout, front wiper timer, rheostat, ADAC, trip reset, washer pump, commodo essuie-glace, broches, فيشة ذراع المساحات, رشاشات الميه, كمبيوتر الرحلات, مقاومة التقطيع",
+      "page_number": 928,
+      "section_title": "CONTROLS - SIGNALS | Wiper stalk (84)",
+      "transcribed_text": "CONNECTION (in more detail)\nTrack | Allocation\nA1 | Front wiper timer\nA2 | High speed wipe\nA3 | Slow speed wipe\nA4 | Front washer pump\nA5 | Not used\nA6 | Front wiper park\nA7 | + after ignition windscreen wipers\nB1 | Rear washer pump\nB2 | Rear wiper timer\nB3 | Not used\nB4 | + after ignition rear screen wiper\nB5 | ADAC scroll earth\nB6 | Not used\nB7 | ADAC scroll / trip reset\n\nNOTE:\n- The wiper timer rheostat can be tested between tracks A1 and A7. Positions :\n  rest ≈ 10 kΩ\n  1st notch ≈ 8 kΩ\n  2nd notch ≈ 5 kΩ\n  3rd notch ≈ 2.5 kΩ\n  4th notch ≈ 0 Ω\n- Check that the 2 track connector is correctly connected (C).\n- Refer to the special operating notes on the front and rear wipers in section 85.",
+      "visual_description": "Rear-view line diagram 96944R of the complete steering column stalk assembly (lights stalk on right, wiper stalk on left in rear view). The wiper stalk connector housing is labelled with rows A and B and pins 1 through 7, while callout C points to the separate 2-track connector located underneath on the wiper stalk side."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98719R4, Ch. 83, Ch. 88",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "lights stalk, indicator stalk, horn clips, steering wheel, rotary switch, airbag, commodo éclairage, klaxon, ذراع النور, ذراع الاشارات, كلاكس, طارة الدركسيون, شريط الايرباج",
+      "page_number": 929,
+      "section_title": "CONTROLS - SIGNALS | Lights stalk (84)",
+      "transcribed_text": "REMOVAL\nDisconnect the battery.\nMake sure the wheels are straight\nRemove the steering wheel and the 2 half cowlings according to the method described in the \"removing the dashboard\" section (see chapter 83).\nATTENTION: ensure that the specific instructions for removing a steering wheel fitted with an airbag are complied with.\nDisconnect the connector from the lights stalk and the 2 clips (2) of the horn (under the stalk).\nRemove the 2 bolts (1) from the stalk and slide it to the left to release it.\n\nNOTE: for vehicles fitted with airbags, comply with the instructions given in the section \"notes for refitting a steering wheel with airbag...\" of chapter 83; as well as:\n- ensure that the wheels are always straight,\n- check that the rotary switch is always immobilised before being refitted. If this is not the case, follow the centring method described in chapter 88 \"driver's airbag\".\n- replace the steering wheel bolt (pre-glued bolts).",
+      "visual_description": "Technical line drawing 98719R4 of the exposed steering column with steering wheel and cowlings removed. Callout (1) indicates the two mounting bolts securing the left-hand lights stalk, and callout (2) points to the two horn wire clips underneath the lights stalk."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "96944R1, A1, A2, A3, A4, A5, A6, A7, B1, B2, B3, B4, B5, B6, B7",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "lights stalk, pinout, fog lights, horn, indicators, flasher unit, side lights, dipped beam, main beam, commodo éclairage, feux, فيشة ذراع النور, فوانيس شبورة, اشارات, نور واطي, نور عالي, كلاكس",
+      "page_number": 930,
+      "section_title": "CONTROLS - SIGNALS | Lights stalk (84)",
+      "transcribed_text": "CONNECTION (in more detail)\nTrack | Allocation\nA1 | Front fog lights\nA2 | Not used\nA3 | Rear fog light\nA4 | Horn\nA5 | Right hand indicators\nA6 | Flasher unit\nA7 | Left hand indicators\nB1 | Side lights\nB2 | + before ignition side lights\nB3 | + before ignition dipped beam headlights\nB4 | Not used\nB5 | Dipped beam headlights\nB6 | + before ignition main beam headlights\nB7 | Main beam headlights",
+      "visual_description": "Rear-view line diagram 96944R1 of the steering column stalk assembly showing the lights stalk connector block on the right-hand side of the rear view, with terminal rows A (lower row) and B (upper row) numbered from pin 1 on the right to pin 7 on the left."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98719R3, Ch. 83, Ch. 88",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "stalk mounting, steering column, rotary switch, clamping bolt, cone release, half cowlings, support commodo, colonne de direction, قاعدة ذراعات النور والمساحات, قطمة الدركسيون, شريط الايرباج",
+      "page_number": 931,
+      "section_title": "CONTROLS - SIGNALS | Stalk mounting (84)",
+      "transcribed_text": "REMOVAL - REFITTING\nDisconnect the battery and straighten the wheels.\nRemove the steering wheel and the 2 half cowlings in accordance with the method described in the \"removing the dashboard\" section (see chapter 83).\nDisconnect:\n- the lights stalk connector,\n- the wiper stalk connector,\n- the rotary switch connector under the steering wheel (if fitted with airbag).\nBefore removing the assembly, the position of the rotary switch under the steering wheel must be noted :\n- either by ensuring that the wheels are straight before removing in order to position the strip in the centre,\n- or by securing the rotor of the rotary switch with adhesive tape.\nSlacken the bolt (F) then hit the screwdriver firmly to release the cone.\nRemove the mounting with the stalks and separate the components (if the mounting is being replaced).\n\nSpecial notes for refitting\nFit the mounting complete with its components as far as possible onto the steering column.\nRefit the remaining components and only lock the bolt (F) when the 2 half cowlings have been refitted in order to align the stalks with the instrument panel and the dashboard.\nThis operation is made easier due to a cut-out which provides access to the bolt (F) in the lower half cowling.\nFor vehicles fitted with airbags, comply with the instructions given in the section \"notes for refitting a steering wheel with airbag...\" of chapter 83; as well as:\n- ensure that the wheels are always straight,\n- check that the rotary switch is always immobilised before being refitted. If this is not the case, follow the centring method described in chapter 88 \"driver's airbag\"\n- replace the steering wheel bolt (pre-glued bolts).",
+      "visual_description": "Technical line drawing 98719R3 of the exposed steering column assembly showing callout F pointing upward to the clamping bolt on the underside of the stalk mounting bracket collar."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98718R, 98719R1, Torx 30",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rotary switch, clock spring, airbag, driver airbag, Torx 30, torque, pyrotechnic, contacteur tournant, airbag conducteur, شريط الايرباج, كلوك سبرنج, عزم ربط, ايرباج الدركسيون",
+      "page_number": 932,
+      "section_title": "CONTROLS - SIGNALS | Rotary switch under steering wheel (84)",
+      "transcribed_text": "This provides the electrical connection between the steering column and the steering wheel.\nIt consists of a strip with conductive tracks (airbag) and has a sufficient length to allow the steering wheel to rotate 2.5 times (full lock plus safety margin) in each direction.\n\nREMOVAL - REFITTING\nATTENTION: pyrotechnic systems (airbags and pretensioners) must not be handled near to a heat source or flame; they may be accidentally triggered.\nIMPORTANT : when removing the steering wheel, the airbag connector (C) MUST be disconnected. The airbag is fitted with a connector which is short-circuited when it is disconnected so as to prevent accidental triggering.\n\nRemove:\n- the airbag by means of its 2 star bolts (e.g. Torx 30) (tightening torque 0.5 daN.m) located behind the steering wheel and disconnect the connector (C),\n- the horn connector, if fitted,\n- the steering wheel bolt,\n- the steering wheel after having positioned the wheels in a straight line,\n- the lower half cowling by slackening its three mountings,\n- the upper half cowling by slackening its 2 mountings.\nSlacken the 3 mountings (A) of the rotary switch under the steering wheel.\nBefore removing, its position must be noted:\n- either by ensuring that the wheels are straight before removing in order to position the strip in the centre,\n- or by securing the rotor of the rotary switch with adhesive tape.\nIf being replaced, the new part will be delivered centred, held in place by an adhesive label which will tear the first time the steering wheel is turned (to be fitted with wheels straight).\nDisconnect the 4 track connector.",
+      "visual_description": "Two technical line drawings: 98718R (left) shows the rear of the driver's airbag module lifted away from the steering wheel hub with callout C pointing to the central short-circuiting airbag connector; 98719R1 (right) shows the rotary switch mounted on the steering column with callouts A pointing to the three mounting screws."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "XRBAG, Elé. 1288, Ch. 88",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "rotary switch, refitting, steering wheel bolt, torque 4.5 daN.m, driver airbag, dummy ignition module, airbag warning light, XRBAG, Elé. 1288, شريط الايرباج, عزم ربط, لمبة الايرباج, جهاز كشف الايرباج",
+      "page_number": 933,
+      "section_title": "CONTROLS - SIGNALS | Rotary switch under steering wheel (84)",
+      "transcribed_text": "Special notes for refitting\nEnsure that the wheels are always straight.\nCheck that the rotary switch is still immobilised before refitting. If it is not, follow the centring method described in chapter 88 \"driver's airbag\".\nFit a new steering wheel bolt every time it is removed (pre-glued bolt).\nEnsure the correct tightening torque is used (4.5 daN.m).\n\nIMPORTANT: before reconnecting the driver's airbag, the system operating test procedure must be carried out:\n- check that the airbag warning light on the instrument panel illuminates when the ignition is turned on,\n- connect a dummy ignition module to the driver's airbag connector and check that the warning light extinguishes,\n- switch off the ignition, connect the airbag in place of the dummy ignition module and bolt the airbag to the steering wheel,\n- switch the ignition on, and check that the warning light illuminates for 3 seconds when the ignition switch is switched on then extinguishes and remains extinguished.\n\nIf the warning light does not work as described above, refer to the \"fault finding\" section and check that system using the XRBAG (Elé. 1288).\n\nATTENTION: failure to comply with these instructions may result in the systems not working properly and may even cause them to be triggered accidentally.",
+      "visual_description": "Text-only instruction page containing refitting torque specifications and three boxed safety/diagnostic procedures for testing the driver's airbag circuit using a dummy ignition module and diagnostic tool XRBAG (Elé. 1288)."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98842R2, DI8401, 99449R, Ch. 83",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "ignition switch, key positions, starter, accessories, after ignition, before ignition, connector pinout, contacteur démarrage, neiman, كونتاكت, طبلة الكونتاكت, فيشة الكونتاكت, مارش",
+      "page_number": 934,
+      "section_title": "CONTROLS - SIGNALS | Ignition switch (84)",
+      "transcribed_text": "REMOVAL - REFITTING\nDisconnect the battery.\nStraighten the wheels.\nRemove the steering wheel, the 2 half cowlings and the steering column cover in accordance with the method described in the section \"removing the dashboard\" in chapter 83.\nRemove the plastic trim around the ignition switch.\nRelease the switch connector from its mounting at (A) after having pivoted and disconnected it.\nRemove the bolt from the ignition switch.\nPut the ignition key in position (3).\nPress the retainer lug and release the ignition switch with its wiring.\nWhen refitting, ensure that the wiring is correctly routed.\n\nCONNECTION\nTrack | Allocation\n1 | + after ignition\n3 | Accessories (5 mm²)\n4 | + before ignition\n6 | Starter",
+      "visual_description": "Three line illustrations: 98842R2 (bottom left) shows the steering column front view with callout A pointing to the ignition switch connector clip under the column; DI8401 (top right) shows the ignition lock face with key positions 1 (St), 2 (A), 3 (intermediate notch), 4 (M), and 5 (0); 99449R (middle right) shows the ignition switch barrel, wiring loom, and 4-pin connector with terminals labelled 3, 6, 1, 4. Note: Track 4 allocation text shows a faint crossbar on '+' (appears visually like '| before ignition')."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98925R, BIC, Ch. 83",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "dashboard switches, hazard warning lights switch, door locking switch, heated rear screen, heated windscreen, pinout, warning light, feux de détresse, centralisation, زرار الانتظار, زرار السنتر لوك, سخان الزجاج الخلفي, فيشة زرار الانتظار",
+      "page_number": 935,
+      "section_title": "CONTROLS - SIGNALS | Dashboard switches (84)",
+      "transcribed_text": "1 Hazard warning lights switch\n2 Door locking switch\n3 Heated rear screen and heated windscreen switch (depending on equipment)\n\nREMOVING THE SWITCHES\nTo access the connectors of these switches more easily, the air conditioning control panel must be removed.\nTo do this, refer to the section \"removing the dashboard\" in chapter 83.\n\nHAZARD WARNING LIGHTS SWITCH\nTrack | Allocation\n1 | Left hand indicator\n2 | Right hand indicator\n3 | Earth\n4 | + before ignition (BIC)\n5 | Not used\n6 | Earth\n7 | Lighting\n9 | Not used\n10 | Central output",
+      "visual_description": "Top left shows a stippled dashboard center console view locating switches 1 (hazard), 2 (door locking), and 3 (heated rear/windscreen) above the climate controls. Top right is line drawing 98925R showing the rear 10-pin connector block of the hazard warning lights switch, with bottom row pins 1 to 5 and top row pins 6 to 10 (pin 8 is omitted from the pinout table)."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98930R, 98929R, CPE",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "door locking switch, CPE, electric door locking, heated rear screen, heated windscreen, pinout, condamnation portes, lunette arrière chauffante, زرار السنتر لوك, سخان الزجاج الخلفي, سخان البربريز, فيشة",
+      "page_number": 936,
+      "section_title": "CONTROLS - SIGNALS | Dashboard switches (84)",
+      "transcribed_text": "DOOR LOCKING SWITCH\nCONNECTION\nTrack | Allocation\n1 | Lock command CPE *\n2 | + Lighting\n3 | Earth\n4 | Earth\n5 | Open command CPE *\n* Electric door locking.\n\nHEATED REAR SCREEN AND HEATED WINDSCREEN SWITCH\nCONNECTION\nTrack | Allocation\n1 | Heated rear screen control\n2 | Lighting\n3 | Earth\n4 | Lighting earth\n5 | Heated windscreen control (if fitted)",
+      "visual_description": "Two perspective line drawings of 5-pin dashboard switches: 98930R (left) depicts the door locking switch rear connector with terminals numbered 1 through 5; 98929R (right) depicts the heated rear screen and heated windscreen switch rear connector with terminals numbered 1 through 5."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98926R, 98927R1, 98931R1, Ch. 72",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "door panel switches, elbow rest plate, window control switch, electric door mirror control, retaining lugs, lève-vitre, rétroviseur électrique, زراير الزجاج, مسند الباب, زرار المرايات الكهرباء",
+      "page_number": 937,
+      "section_title": "CONTROLS - SIGNALS | Switches on door panel (84)",
+      "transcribed_text": "ELBOW REST PLATE (in more detail)\nA Driver's window control switch\nB Passenger's window control switch\nC Electric door mirror control\n\nREMOVING THE SWITCHES\nThe elbow rest plate is integral with the door panel. It therefore has to be removed in order to access the various switches (see method in chapter 72).\nRemove the switches by pressing the lugs (D) after having noted their positions.\nNOTE: an inscription on each unit shows the colour of the connector to which it is connected.",
+      "visual_description": "Three technical line drawings: 98926R (left) shows the driver's door elbow rest plate next to the door speaker grille with switches A (driver's window), B (passenger's window), and C (electric mirror joystick); 98927R1 (top right) shows a window switch housing with retaining lug D; 98931R1 (bottom right) shows the underside/side of the electric mirror control switch with retaining lug D and multi-pin socket."
+    },
+    {
+      "chapter_or_system": "Body Electrical",
+      "component_codes": "98928R, 98927R",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "one touch window switch, driver window switch, passenger window switch, red connector, brown switch, pinout, lève-vitre impulsionnel, زرار الزجاج, زرار الزجاج الاوتوماتيك, فيشة حمراء, مفتاح بني",
+      "page_number": 938,
+      "section_title": "CONTROLS - SIGNALS | Switches on door panel (84)",
+      "transcribed_text": "DRIVER'S ONE TOUCH WINDOW SWITCH (A)\nCONNECTION\nRed connector\nTrack | Allocation\n1 | + lighting\n2 | One touch window raise\n3 | Not used\n4 | Earth\n5 | Not used\n6 | One touch window lower\n\nPASSENGER'S WINDOW SWITCH ON DRIVER'S DOOR (B)\nCONNECTION\nBrown switch\nTrack | Allocation\n1 | + lighting\n2 | + or - motor\n3 | + after ignition\n4 | Earth\n5 | + after ignition\n6 | + or - motor",
+      "visual_description": "Two perspective line drawings: 98928R (left) shows the driver's one-touch window switch with 6 connector pins labelled 1 to 6 (red connector); 98927R (right) shows the passenger's window switch located on the driver's door with 6 connector pins labelled 1 to 6 (brown switch)."
+    }
+  ]
+}

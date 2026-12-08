@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_36_37_p0524_0535",
+  "chapter_or_system": "Steering",
+  "notes": "Visual agent ingestion: Steering Assembly, Power Steering & Mechanical Controls (p.524-535)",
+  "pages": [
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "89204S, 91830R1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "clutch pedal, clutch fork travel, clutch cable slack, mechanical element controls, pédale d'embrayage, fourchette d'embrayage, garde câble embrayage, دواسة الدبرياج, كابل الدبرياج, خلوص الدبرياج, شوكة الدبرياج",
+      "page_number": 524,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Clutch pedal",
+      "transcribed_text": "NOTE : do not use a hammer to refit the shaft.\nFit the stiffener into position, and hand tighten the nut (A).\nRefit the nut (B) for the pedal mounting shaft.\nTighten nut (A).\nRefit the cable to the clutch fork.\nCheck the assembly operates correctly.\nWith the pedal at rest, clutch in, pull the cable at the clutch fork on the gearbox.\nThe cable should have a minimum of 2 cm slack.\nCheck the fork travel.\nIt should be : X = 27.4 to 30.7 mm.",
+      "visual_description": "Two black-and-white technical illustrations. Bottom-left (ref 89204S): engine compartment view showing a hand pulling the clutch cable at the gearbox clutch fork beside the radiator cooling fan shroud and coolant/air hoses to check cable slack. Right (ref 91830R1): cross-sectional mechanical drawing of the clutch housing, release bearing, diaphragm spring, and clutch fork, indicating fork travel dimension X between the rest and actuated positions (27.4 to 30.7 mm)."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "DI3722, PRG37.2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "automatic clutch adjustment, clutch pedal, section view, exploded view, rattrapage automatique embrayage, pédale d'embrayage, ضبط الدبرياج الأوتوماتيكي, دواسة الدبرياج, سلك الدبرياج, أسطوانة الدبرياج, ديسك الدبرياج",
+      "page_number": 525,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Automatic clutch adjustment",
+      "transcribed_text": "SECTION VIEW\nEXPLODED VIEW",
+      "visual_description": "Two technical illustrations. Top (ref DI3722): SECTION VIEW of the clutch pedal showing the automatic adjustment mechanism, curved pedal arm, toothed compensation sector, notched ratchets, and tension return spring. Bottom (ref PRG37.2): EXPLODED VIEW of the complete clutch mechanical control and clutch assembly, showing the clutch friction disc, pressure plate / diaphragm cover, release bearing, clutch fork (in dashed lines), clutch cable with firewall grommet, and clutch pedal with its automatic compensation sector, ratchets, bushings, and pivot hardware."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "DI3723, PRG37.1, 89204S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "automatic clutch adjustment, play compensation sector, notched ratchets, clutch cable slack, rattrapage automatique embrayage, secteur cranté, cliquets, ضبط الدبرياج الأوتوماتيكي, قطاع مسنن, سلك الدبرياج, خلوص الدبرياج",
+      "page_number": 526,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Automatic clutch adjustment",
+      "transcribed_text": "OPERATION\nAUTOMATIC COMPENSATION\nThe spring (R) permanently acts on the play compensation sector (S).\nThe cable is always taut, which pulls on the fork and therefore brings the thrust pad into constant contact with the diaphragm.\nAdjustment is automatic.\nCLUTCH DEPRESSED OPERATION\nBy pressing the pedal, the notched ratchets (C) engage on the compensation sector teeth (S) to prevent it pivoting and allow the cable to be pulled.\nCHECKING\nTo ensure the assembly is operating correctly, check:\n- that the notched sector (C) pivots on its pin,\n- that the ratchets (1) and (2) return to the rest position easily.\n- pull the cable at the clutch fork on the gearbox.\nThe cable should have a minimum of 2 cm slack.\nThese tests allow verification that the notched cam (C) and the toothed sector (S) are free in the \"clutch ok\" position.",
+      "visual_description": "Three technical drawings. Bottom-left (ref DI3723): section view of the clutch pedal automatic adjustment mechanism with callouts R (tension spring), S (play compensation / toothed sector), and C (notched ratchets / cam). Top-right (ref PRG37.1): exploded diagram of the pedal support bracket, gasket/seal, pedal arm, automatic adjustment ratchets/sector, and mounting nuts labeled A and B. Bottom-right (ref 89204S): engine bay illustration showing a hand pulling the clutch cable at the gearbox clutch fork next to the cooling fan shroud to verify at least 2 cm of slack."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "91830R1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "automatic clutch adjustment, clutch fork travel, preliminary check, fourchette d'embrayage, course fourchette, شوكة الدبرياج, مشوار الشوكة, فحص الدبرياج",
+      "page_number": 527,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Automatic clutch adjustment",
+      "transcribed_text": "Check the fork travel. It should be : X = 27.4 to 30.7 mm.\nThis is a preliminary check before any operation on the clutch itself.",
+      "visual_description": "Single cross-sectional mechanical drawing (ref 91830R1) of the clutch housing, clutch fork, release bearing, and diaphragm spring, illustrating the clutch fork travel measurement X (27.4 to 30.7 mm) between rest and operated fork positions."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "DI3703, DI3704",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "external gear control, dual lock, reverse gear lock, locking ring, commande de vitesses extérieure, bague de verrouillage, marche arrière, عصا الفتيس, قفل المارشدير, لوك المارشدير, لينك الفتيس",
+      "page_number": 528,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - External gear control",
+      "transcribed_text": "These vehicles have a dual lock external gear control which prevents changing to reverse gear instead of first gear without releasing the locking ring.\nOPERATION\nThe upper locking ring (A) operates via a cable (C) on a second locking ring (D) located on the lower part of the lever.\nThe lever is prevented from moving at the bottom (B) and the top (H) at the same time.\nNOTE : this control must be adjusted with first gear engaged.",
+      "visual_description": "Two cross-sectional diagrams of the manual gearshift lever dual-lock assembly. Left (ref DI3703): section view of the gear lever, knob, housing, bellows, and upper and lower stop interfaces labeled H (top) and B (bottom). Right (ref DI3704): angled section view of the gear lever assembly inside its gaiter and housing, showing the upper locking ring A, internal actuating cable C, and lower second locking ring D."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "PRG37.3",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "external gear control, exploded view, gear linkage bar, clevice, return spring, gear lever knob, commande de vitesses, tringlerie, chape, ressort de rappel, عصا الفتيس, تيش الفتيس, سوستة رد الفتيس, كليبس الفتيس, وصلة الفتيس",
+      "page_number": 529,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - External gear control",
+      "transcribed_text": "EXPLODED VIEW\n1 Bar\n2 Return spring to 3/4 position\n3 Gear lever retainer\n4 Base plate\n5 Lever and locking rings assembly\n6 Gear lever knob\n7 Stop ring\n8 Ring\n9 Sleeve\n10 Retaining clip\n11 Clevice",
+      "visual_description": "Exploded mechanical view (ref PRG37.3) of the manual external gear control linkage and gear lever assembly, with numbered callouts 1-11: 1 linkage bar, 2 return spring to 3/4 position (in dashed inset), 3 gear lever retainer, 4 base plate, 5 lever and locking rings assembly, 6 gear lever knob, 7 stop ring, 8 ring, 9 sleeve, 10 retaining clip (in dashed inset), and 11 clevice with bolt, washer, and protective boot at the gearbox end."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "93911R1, PRG37.5",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "external gear control, tightening torques, removal, medium grease 33, gear lever retainer, couple de serrage, dépose commande de vitesses, عزم ربط, فك عصا الفتيس, شحم رقم 33, تيش الفتيس",
+      "page_number": 530,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - External gear control",
+      "transcribed_text": "TIGHTENING TORQUES (in daN.m)\nMounting nut for gear lever retainer on body: 1.5\nBolt for bar mounting clip on clevice: 3\nBar - lever mounting nut: 3\nCONSUMABLES\n33 Medium grease : Control lever joints\nREMOVAL\nIn the vehicle, release the gaiter (6) on the console.\nUnder the vehicle, remove:\n- the heat shield,\n- the exhaust downpipe mounting bolts,\n- the exhaust pipe rubber mounting brackets,\n- the return spring (2),\n- the bar - lever mounting nut.\nRemove the mounting nuts from the gear lever retainer and remove the lever - gear unit assembly, moving the exhaust pipe to one side.\nPlace the gear lever clevice in a vice with soft jaws and remove:\n- the gear lever knob,\n- the gaiter,\n- the stop ring.\nRemove the lever and locking rings assembly from the gear unit.\nNOTE : the Parts Department supplies the lever and locking rings assembly.",
+      "visual_description": "Two technical illustrations. Bottom-left (ref 93911R1): underbody view above the exhaust pipe showing the return spring (labeled 2 with arrow) and the bar-lever mounting nut (arrowed) under the gear lever housing. Middle-right (ref PRG37.5): exploded drawing of the gear lever, locking rings, retainer, base plate, and bottom mounting hardware, with an arrow pointing to the lower mounting nut, washer, and stop ring."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "93911R, PRG37.6, 93912S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "external gear control, refitting, clevice, medium grease 33, longitudinal positioning, repose commande de vitesses, chape, طقم اصلاح فتيس, تركيب تيش الفتيس, تركيب عصا الفتيس, عزم ربط",
+      "page_number": 531,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - External gear control",
+      "transcribed_text": "REFITTING\nCoat the joints of the lever and the bar shaft with 33 Medium grease.\nFit the gear lever retainer to the floor.\nFit the bar (1) into the clevice (12).\nPlace the joint on the bar (1) into the bottom of the lever (5) with the two rings.\nFit the washer and the nut and torque tighten the assembly.\nEnsure the clevice is correctly fitted (12) : offset on gearbox side.\nFit the bar (1) to the end of the clevice (12).\nLeave a space (X) of approximately 7 to 8 mm between the bar and the end of the knurled section of the clevice end, then check the longitudinal positioning.\nFit the gaiter and bond the knob to the gear lever.\nAdjust the control.\nTighten all nuts and bolts to the recommended torques.",
+      "visual_description": "Three illustrations. Middle-left (ref 93911R): underbody view above the exhaust showing the return spring and the bar-to-lever mounting nut (arrowed). Bottom-left (ref PRG37.6): exploded view of the gearbox-end clevis (12), bolt, washer, sleeves/rings, and linkage bar, with an arrow indicating the offset orientation on the gearbox side. Top-right (ref 93912S): underbody view of the gearbox selector linkage showing the linkage bar clamped into the knurled clevis end on the gearbox input lever."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "B.Vi. 1133, 93856-1S, 93912-1R, DI3702",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "external gear control, adjustment, B.Vi. 1133, 1st gear, tightening torque, réglage commande de vitesses, 1ère, ضبط عصا الفتيس, ضبط تيش الفتيس, زرجينة B.Vi. 1133, عزم ربط",
+      "page_number": 532,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - External gear control",
+      "transcribed_text": "SPECIAL TOOLING REQUIRED\nB.Vi. 1133 Tool for locking the gearbox input lever in 1st gear\nTIGHTENING TORQUES (in daN.m)\nBolt for bar mounting clip on clevice: 3\nADJUSTMENT\nRemove the collector.\nEngage 1st gear.",
+      "visual_description": "Three technical illustrations. Middle-left (ref 93856-1S): engine bay view showing the intake collector/air housing area to be removed for access. Middle-right (ref 93912-1R): underbody view of the gearbox selector linkage and clevis with the linkage bar labeled 1ère (1st gear engaged). Bottom (ref DI3702): cross-sectional schematic of the gearbox selector shaft and ball-joint linkage showing gear selection positions M.AR (reverse), 1-2, 3-4, 5, and J."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "B.Vi. 1133, 92450-2R, 92450-3S, 93910S, 93911S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "external gear control, adjustment, B.Vi. 1133, 3 mm shim, clevice 45 degrees, return spring, réglage commande de vitesses, cale 3 mm, ضبط تيش الفتيس, فيلر 3 مم, زرجينة B.Vi. 1133, سوستة رد الفتيس",
+      "page_number": 533,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - External gear control",
+      "transcribed_text": "Slacken bolt (V).\nFit tool B.Vi. 1133 to compensate for any play.\nAt the same time, pull the end of the clevice down and pivot it through 45° until it touches the lug on the housing.\nPut the lower lever locking ring against the gear unit wall, inserting a 3 mm shim.\nIn this position, tighten bolt (V).\nRemove the shim and replace the return spring on the retaining clip.",
+      "visual_description": "Four step-by-step illustrations. Top-left (ref 92450-2R): underbody view of the gearbox selector linkage showing bolt V (arrowed) on the clevis clamp and special tool B.Vi. 1133 fitted onto the gearbox input lever/housing. Bottom-left (ref 92450-3S): view showing the clevis end pulled down and pivoted 45 degrees until contacting the housing lug with tool B.Vi. 1133 installed. Top-right (ref 93910S): underbody view near the exhaust showing a 3 mm shim inserted between the lower lever locking ring and the gear unit wall. Bottom-right (ref 93911S): underbody view showing refitting of the return spring onto the retaining clip after removing the shim."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "DI3705, B.Vi. 1133",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "external gear control, play check, B.Vi. 1133, resulting play Y, jeu Y, réglage commande de vitesses, فحص خلوص عصا الفتيس, ضبط تيش الفتيس, زرجينة B.Vi. 1133",
+      "page_number": 534,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - External gear control",
+      "transcribed_text": "Check the resulting play \"Y\" which should be between 3 and 6 mm.\nRemove tool B.Vi. 1133.\nCheck the gears engage correctly.\nRefit the collector.",
+      "visual_description": "Cross-sectional diagram (ref DI3705) of the gearshift lever assembly in its housing, showing the gear knob, lever shaft, bellows, lower locking ring, and housing wall, with dimension Y indicated at the bottom between the lower locking ring and the housing wall stop (resulting play 3 to 6 mm)."
+    },
+    {
+      "chapter_or_system": "Steering",
+      "component_codes": "PRG37.4, AD4",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "gear selector, automatic transmission AD4, exploded view, control lever handle, locking key, sélecteur de vitesses, boîte automatique AD4, عصا فتيس أوتوماتيك, سلك فتيس أوتوماتيك, يد الفتيس الأوتوماتيك",
+      "page_number": 535,
+      "section_title": "MECHANICAL ELEMENT CONTROLS - Gear selector (AUTOMATIC TRANSMISSION AD4)",
+      "transcribed_text": "AUTOMATIC TRANSMISSION AD4\nEXPLODED VIEW\n1 - Control lever handle\n2 - Retaining bolt\n3 - Control unit\n4 - Lower cover\n5 - Locking key",
+      "visual_description": "Exploded technical drawing (ref PRG37.4) of the AD4 automatic transmission gear selector mechanism and selector cable, with numbered callouts: 1 Control lever handle, 2 Retaining bolt, 3 Control unit (selector housing with lever and handle), 4 Lower cover, and 5 Locking key (on the selector cable). Also depicts the lower mounting fastener and cable bracket."
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_38_p0539_0550",
+  "chapter_or_system": "Brakes / ABS",
+  "notes": "Visual agent ingestion: Brakes & ABS (Electronically Controlled Hydraulic Systems) (p.539-550)",
+  "pages": [
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "DI3855, TEVES ABS MARK IV GI",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, Mark IV GI, hydraulic unit, wheel speed sensor, toothed target, stop lights switch, ABS warning light, Nivocode warning light, Mégane, freinage, antiblocage des roues, capteur de vitesse de roue, cible dentée, contacteur de feux stop, voyant ABS, فرامل, مانع انغلاق, ABS, حساس سرعة عجل, وحدة هيدروليك, لمبة الأعطال, مفتاح فرامل",
+      "page_number": 539,
+      "section_title": "PRESENTATION OF TEVES ABS MARK IV GI",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nPRESENTATION OF TEVES ABS MARK IV GI\n\n— Hydraulic connections\n- - - Electrical connections\nA ABS warning light\nB Nivocode warning light\n\n1 Hydraulic unit\n2 Wheel speed sensor\n3 Toothed target\n4 Stop lights switch\n\nDI3855",
+      "visual_description": "Vehicle system overview illustration (DI3855) showing a cutaway Renault Mégane body with the Teves ABS Mark IV GI components and routing. Solid lines indicate hydraulic connections; dashed lines indicate electrical connections. Callout 1 shows the hydraulic unit mounted in the front-right engine bay/bumper area, with brake pipes running to the master cylinder/vacuum brake servo and to all four wheel brakes. Callout 2 indicates the four wheel speed sensors and callout 3 indicates the toothed targets (tone rings) at each front and rear wheel hub/brake assembly (with a zoomed detail of a rear brake assembly at bottom right). Callout 4 marks the stop lights switch on the brake pedal assembly. Arrows A and B point to circular warning light indicators in the instrument cluster area (A: ABS warning light, B: Nivocode warning light)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "TEVES ABS",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, vacuum amplifier, master cylinder, brake compensator, hydraulic and electrical regulation unit, handling recommendations, mineral oil, computer connector, tightening torques, maître-cylindre, amplificateur de freinage, groupe hydraulique, précautions de manipulation, فرامل, ماستر عمومي, سيرفو فرامل, وحدة هيدروليك ABS, فيشة كمبيوتر, تعليمات تركيب",
+      "page_number": 540,
+      "section_title": "RECOMMENDATIONS CONCERNING HANDLING OF THE VARIOUS COMPONENTS IN THE TEVES ABS",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nRECOMMENDATIONS CONCERNING HANDLING OF THE VARIOUS COMPONENTS IN THE TEVES ABS\n\nVacuum amplifier (master cylinder + brake compensator)\n• When transporting, do not hold the part by the piston rod.\n• Do not lift the part by the vacuum inlet.\n• Only remove the protectors when the part is fitted.\n• Avoid impacts (do not drop the part).\n• Store in a dry place (avoid damp and pollution).\n• Comply with the recommended packaging position during transport.\n• Do not stack parts (individual packaging).\n• Comply with the usage recommendations when draining or adding fluid.\n• Do not use mineral oil.\n\nThe hydraulic and electrical regulation unit\n• Comply with the recommended packaging position during transport.\n• Do not pull on the electric wires of the motor connector.\n• Only remove the protectors when the part is fitted.\n• Avoid impacts (do not drop the part).\n• Do not stack parts (individual packaging), nor put them down on the hydraulic connections (risk of damaging the computer connector).\n• Store in a dry place (avoid damp and pollution).\n• Comply with the storage time.\n• Hold the part by the motor and not by the bracket (risk of distortion).\n• Ensure that the computer connector is clipped on properly.\n• Comply with the tightening torques when connecting the pipes.\n• Do not touch the computer connector contacts.",
+      "visual_description": "Text-only safety and handling precautions page with two standard triangular exclamation warning icons beside the Vacuum amplifier section and the Hydraulic and electrical regulation unit section."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "TEVES ABS",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, motor-pump assembly, wheel sensors, brake pedal locked, wire guides, tightening torques, connector, motopompe, capteurs de roue, précautions, فرامل, موتور ABS, طلمبة ABS, حساس عجل, فيشة, ضفيرة",
+      "page_number": 541,
+      "section_title": "RECOMMENDATIONS CONCERNING HANDLING OF THE VARIOUS COMPONENTS IN THE TEVES ABS (continued) - The motor-pump assembly / Wheel sensors",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nThe motor-pump assembly\n• Never cause the pump to operate via an external source if the brake pedal has been mechanically locked.\n\nWheel sensors\n• When fitting, do not twist the wire.\n• Do not pull on the wire guides.\n• Comply with the tightening torques when fitting.\n• Ensure that the connector is clipped on properly.",
+      "visual_description": "Text-only continuation page of handling recommendations with two triangular exclamation warning icons beside \"The motor-pump assembly\" and \"Wheel sensors\"."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "DI3856, TEVES ABS",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "hydraulic regulation unit, primary circuit, secondary circuit, master cylinder, front left wheel, rear right wheel, rear left wheel, front right wheel, yellow, red, blue, green, bloc hydraulique, régulation hydraulique, maître-cylindre, وحدة هيدروليك ABS, مواسير فرامل, دايرة أمامي, دايرة خلفي, مكان وحدة ABS",
+      "page_number": 542,
+      "section_title": "PRESENTATION OF THE HYDRAULIC REGULATION UNIT",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nPRESENTATION OF THE HYDRAULIC REGULATION UNIT\n\n(Located at the front on the right hand side behind the bumper).\n\nA Inlet pipe from the master cylinder (primary circuit).\nB Inlet pipe from the master cylinder (secondary circuit).\nC Outlet pipe from the regulation unit going to the front left hand wheel (yellow).\nD Outlet pipe from the regulation unit going to the rear right hand wheel (red).\nE Outlet pipe from the regulation unit going to the rear left hand wheel (blue).\nF Outlet pipe from the regulation unit going to the front right hand wheel (green).\n\nDI3856",
+      "visual_description": "Detailed 3D technical line illustration (DI3856) of the Teves ABS Mark IV GI hydraulic regulation unit assembly, showing the cylindrical electric pump motor on top-right, the machined hydraulic valve block with plugs/damping chambers on the left, the integrated rectangular electronic control unit base below with its multi-pin electrical connector housing, and six hydraulic ports with flow arrows: top inlet ports A (primary circuit) and B (secondary circuit), and four side outlet ports C (front left wheel, yellow), D (rear right wheel, red), E (rear left wheel, blue), and F (front right wheel, green)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "TEVES ABS MARK IV GI",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS Mark IV GI, four channels, add-on type, wheel speed sensors, select low principle, brake compensator, rear axle regulation, quatre voies, principe select low, compensateur de freinage, نظام ABS, فرامل خلفية, موزع فرامل, حساس سرعة العجل",
+      "page_number": 543,
+      "section_title": "FORWARD / DESCRIPTION / SPECIAL FEATURES",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nFORWARD\n\nDESCRIPTION\n\nThe MARK IV GI ABS consists of a hydraulic unit and an integrated electronic unit and four wheel speed sensors.\n\nThe ABS is of add-on type with four channels; conventional braking equipment and ABS equipment are separate.\n\nSPECIAL FEATURES\n\nThe system has four wheel speed sensors. Each hydraulic braking track is linked to a sensor fitted to each wheel. Thus, the front wheels are regulated separately. However, the rear wheels are regulated simultaneously in the same way according to the select low principle (the first wheel which starts to lock causes the regulating cycle to begin immediately for the whole axle). The compensator operates normally",
+      "visual_description": "Text-only overview page describing the Teves Mark IV GI ABS architecture and its select-low rear axle regulation principle."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "DI3857, TEVES ABS",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "motor-pump assembly, damping chamber, eccentric drive, pistons, hydraulic unit, pressure oscillations, motopompe, chambre d'amortissement, excentrique, pistons, طلمبة ABS, موتور ABS, بساتم, غرفة امتصاص الضغط",
+      "page_number": 544,
+      "section_title": "DESCRIPTION OF COMPONENTS - The motor-pump assembly",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nDESCRIPTION OF COMPONENTS\n\n• The motor-pump assembly\n\nA Damping chamber. Its role is to reduce the noise generated by the pressure oscillations at the pump outlet.\nB Eccentric drive.\nC Pistons.\n\nDI3857",
+      "visual_description": "Cutaway technical drawing (DI3857) of the Teves ABS hydraulic regulation unit highlighting the internal mechanics of the motor-pump assembly. Callout A points to the sectioned damping chamber with internal spring/valve assembly on the left. Callout B points to the circular eccentric drive on the electric motor shaft. Callout C points to the two opposing pump pistons driven by the eccentric drive, with hydraulic drillings leading down to the solenoid valves and accumulator in the valve block."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "TEVES ABS",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "motor-pump assembly, dual circuit hydraulic pump, 250 Watts, 18 amps, 200 bar, counter-electromotive force, regulation phase, brake pedal, motopompe, force contre-électromotrice, puissance 250 W, 18 A, 200 bar, موتور طلمبة ABS, 250 وات, 18 أمبير, 200 بار, لمبة ABS, بدال الفرامل",
+      "page_number": 545,
+      "section_title": "DESCRIPTION OF COMPONENTS (continued) - The motor-pump assembly",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nThe motor-pump assembly consists of an electric motor and a dual circuit hydraulic pump .\n\nRole\nDuring the regulation phase (pressure drop), it returns the fluid from the brakes to the master cylinder. This can be felt at the brake pedal in the form of movement.\n\nLocation\nThe assembly is flange-mounted on the hydraulic unit; drilled holes and pipes are incorporated into the flange. The primary and secondary circuits of the master cylinder are connected on the delivery side and each has its own pump circuit. The assembly is connected electrically to the computer.\n\nOperation\nThe shaft of the electric motor is fitted with an eccentric drive which converts the rotary movement into an alternate stroke movement with two pistons fitted opposite each other.\n\nThe motor is monitored by the computer which measures the voltage at the pump terminals and checks that the motor has actually rotated by checking the counter-electromotive force generated during the stop phases. If the pump motor is faulty, the ABS function ceases immediately and the warning light on the instrument panel illuminates.\n\nSpecifications\n• Pressure : suction : ambient pressure.\ndelivery : function of the action on the brake pedal, which approximately corresponds to the pressure exerted on the pedal.\n• Motor power : 250 Watts.\n• Consumption : 18 amps at 200 bar.",
+      "visual_description": "Text-only technical specification and operation page for the Teves ABS motor-pump assembly."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "DI3858, TEVES ABS",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "solenoid valves, inlet solenoid valve, outlet solenoid valve, low pressure accumulator, hydraulic unit, électrovannes, électrovanne d'admission, électrovanne d'échappement, accumulateur basse pression, صمامات ABS, سولينويد ABS, بلف دخول, بلف خروج, مجمع ضغط منخفض",
+      "page_number": 546,
+      "section_title": "DESCRIPTION OF COMPONENTS (continued) - The solenoid valves",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nDESCRIPTION OF COMPONENTS (continued)\n\n• The solenoid valves\n\n1 Inlet solenoid valve.\n2 Outlet solenoid valve.\nB Low pressure accumulator.\n\nDI3858",
+      "visual_description": "Cutaway technical illustration (DI3858) of the Teves ABS hydraulic regulation unit focusing on the solenoid valves and low pressure accumulator. Callout 1 indicates the inlet solenoid valve (normally open) with a circular magnified inset at bottom left showing its armature, spring, ball/seat, and filter screen. Callout 2 indicates the outlet solenoid valve (normally closed) with a circular magnified inset on the right showing its internal seat and valve needle. Callout B indicates the spring-loaded low pressure accumulator cylinder mounted horizontally on the left of the valve block."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "TEVES ABS",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "low pressure accumulator, solenoid valves, non-return valve, 12 volts d.c., 180 bar, 3 ms, 6 ohms, 3 ohms, 2 A, 3.9 A, 13 V, accumulateur basse pression, électrovannes, clapet anti-retour, صمامات ABS, مقاومة السولينويد, 6 أوم, 3 أوم, 180 بار, مجمع ضغط منخفض, بلف عدم رجوع",
+      "page_number": 547,
+      "section_title": "DESCRIPTION OF COMPONENTS (continued) - Low pressure accumulator / Solenoid valves",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nDESCRIPTION OF COMPONENTS (continued)\n\n• Low pressure accumulator\n\nThis stores the brake fluid which flows through the outlet solenoid valve when there is a large variation in adherence (change from high to low adherence).\nThe pressure level required for filling the low pressure accumulator must be sufficiently low so as not to affect the pressure drop during the regulation phase, but sufficiently high to be able to overcome the rating of the pump inlet valve in all circumstances.\nThe average flow evacuated by the pump is lower than the maximum volume supplied in a pressure drop situation.\nEach brake circuit is fitted with two inlet solenoid valves, which are open when idle and two outlet solenoid valves which are closed when idle.\nThe separate or simultaneous operation of the solenoid valves enables to pressure in the brake circuits to be modified.\n\nLocation\nThe hydraulic connections are incorporated into the flange and are provided by pipes for the wheel connections. The assembly is linked electrically to the computer .\n\nOperation\nThe solenoid valves consist of a solenoid and a moving armature which performs the opening and closing functions. The idle position is provided by the action of an integrated spring. All inlets and outlets to the solenoid valves are protected by filters.\n\nIn order to be able to reduce the pressure in the brakes at any moment, independently to the electrical state of the solenoid valve, a non-return valve has been incorporated into the inlet valve. The valve opens when the \"master cylinder\" pressure is lower than the caliper pressure.\n\nExample: brakes released during regulation.\n\nSpecifications\n• Voltage : 12 volts d.c..\n• Operating pressure : 180 bar maximum\n• Switching time : < 3 ms.\n• Resistors : inlet : ≈ 6 Ω.\noutlet : ≈ 3 Ω.\n• Consumption : inlet : 2 A at 13 V.\noutlet : 3.9 A at 13 V.",
+      "visual_description": "Text-only page describing the low pressure accumulator, solenoid valve operation, integrated non-return valve, and electrical/hydraulic specifications."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, TEVES ABS",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "ABS computer, microprocessors, asymmetric redundant principle, fault finding kit, XR25, warning light, calculateur ABS, microprocesseurs, valise XR25, كمبيوتر ABS, وحدة تحكم ABS, جهاز أعطال XR25, لمبة الأعطال",
+      "page_number": 548,
+      "section_title": "DESCRIPTION OF COMPONENTS (continued) - The computer",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nDESCRIPTION OF COMPONENTS (continued)\n\n• The computer\n\nOperating principle\nThe information measured by the sensors is electrically converted and processed in parallel by two microprocessors.\n\nAfter being amplified, the output signals control the solenoid valves and the pump motor.\n\nSafety\nThe computer works according to the asymmetric redundant principle: the two microprocessors are different and process the same information (e.g.: acquisition of wheel speed, calculation of reference speed, deceleration) and use a hierarchical information exchange mechanism for communicating. Each microprocessor is programmed with different calculation algorithms. If there is a discrepancy between the processed signals or the calculated parameters, or if the system develops a fault or breaks down, the computer limits the operation of the systems according to a suitable procedure. The fault is signalled by the warning light on the instrument panel and can be interpreted using the fault finding kit (XR25).\n\nThe whole system - sensors, electrical connections and solenoid valves - is constantly monitored.",
+      "visual_description": "Text-only page detailing the operating principle and asymmetric redundant dual-microprocessor safety architecture of the ABS computer, referencing the XR25 diagnostic tool."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "ABS TEVES MARK IV GI COMPUTER",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "ABS computer, input parameters, output parameters, stop lights switch, wheel speed sensors, 12 volts battery, solenoid valve control voltages, pump relay, ABS fault warning light, K and L diagnostic lines, solenoid valve relay, wheel speed signals, calculateur ABS, lignes diagnostic K et L, كمبيوتر ABS, إشارات الدخل والخرج, خطوط تشخيص K و L, ريلاي طلمبة, حساس سرعة عجل",
+      "page_number": 549,
+      "section_title": "PARAMETERS CONTROLLED BY THE ABS COMPUTER",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nPARAMETERS CONTROLLED BY THE ABS COMPUTER\n\nInput parameters:\n- Stop lights switch\n- Wheel speed sensors\n- 12 volts battery\n\nABS TEVES MARK IV GI COMPUTER\n\nOutput parameters:\n- Solenoid valve control voltages\n- Pump relay control signal\n- ABS fault warning light\n- K and L diagnostic lines\n- Control signal to the solenoid valve relay\n- Wheel speed signals",
+      "visual_description": "Functional block diagram showing the ABS TEVES MARK IV GI COMPUTER box in the center, with three input parameter arrows on the left (Stop lights switch, Wheel speed sensors, 12 volts battery) and six output parameter arrows on the right (Solenoid valve control voltages, Pump relay control signal, ABS fault warning light, K and L diagnostic lines, Control signal to the solenoid valve relay, Wheel speed signals)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "TEVES ABS",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "wheel sensors, pulse generator, target, axial, radial, tangential, induction principle, sinusoidal alternating voltage, sensor gap, 1000 ohms, 44 teeth, capteurs de roue, cible 44 dents, résistance 1000 ohms, entrefer non réglable, حساس سرعة عجل, حساس ABS, ترس ABS, 44 سنة, مقاومة 1000 أوم, خلوص الحساس",
+      "page_number": 550,
+      "section_title": "DESCRIPTION OF COMPONENTS (continued) - Wheel sensors",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS\nTeves ABS\n38\n\nDESCRIPTION OF COMPONENTS (continued)\n\n• Wheel sensors\n\nGeneral\nThe wheel sensors measure the instantaneous speed of each wheel.\nThe assembly consists of a sensor and a pulse generator (or target) fitted to a rotating component.\nThe layout can be axial, radial or tangential (axial (front wheels) and tangential (rear wheels)). To obtain a correct signal, a predetermined gap is maintained between the sensor and the target. The sensor is connected to the computer by the wiring loom.\n\nOperation\nThe sensor operates according to the induction principle; two permanent magnets and a coil are fitted into the head of the sensor. The magnetic flux is altered as the teeth on the target move. The variation in the magnetic field passing through the coil generates a practically sinusoidal alternating voltage, the frequency of which is proportional to the wheel speed. The amplitude of the sensor voltage is a function of the gap between the tooth and the sensor and the frequency.\n\nAttention: the sensor gaps cannot be adjusted.\n\nTechnical specifications\nCoil resistance : 1000 Ω\nNumber of teeth on the target : 44",
+      "visual_description": "Text-only technical page describing the inductive wheel speed sensors, front axial and rear tangential layouts, non-adjustable air gap, 1000 ohm coil resistance, and 44-tooth target ring."
+    }
+  ]
+}

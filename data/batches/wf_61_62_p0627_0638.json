@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_61_62_p0627_0638",
+  "chapter_or_system": "HVAC / Air Conditioning",
+  "notes": "Visual agent ingestion: Heating & Air Conditioning (HVAC / Compressor / Blower) (p.627-638)",
+  "pages": [
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "92194R1, Section 61",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating, fan unit, air distribution unit, heater radiator, heater fan, hot air cold air flap, air distribution flaps, air distribution cable, air mixing cable, scuttle panel, windscreen demister, dashboard vent, chauffage, boîtier de répartition d'air, radiateur de chauffage, ventilateur, volet de mixage, câble de commande, تبريد وتدفئة, سخان التكييف, سربنتينة السخن, هوايات التابلوه, بوابة السخن والبارد, مروحة التكييف, كابل الهوايات",
+      "page_number": 627,
+      "section_title": "HEATING - General: SECTION VIEW OF FAN UNIT AND AIR DISTRIBUTION UNIT",
+      "transcribed_text": "HEATING\nGeneral\n61\n\nSECTION VIEW OF FAN UNIT AND AIR DISTRIBUTION UNIT\n\n1 SCUTTLE PANEL\n2 PASSENGER COMPARTMENT\n\n1 - Heater radiator\n2 - Heater fan\n3 - Hot air / cold air flap\n4 - Air distribution flaps\n5 - Air distribution cable\n6 - Air mixing cable\na - Air inlet\nb - Windscreen demister outlet\nc - Dashboard vent outlet\nd - Lower vent outlets\n\n92194R1",
+      "visual_description": "Cutaway technical illustration (92194R1) showing the Renault Mégane I heater fan unit and air distribution unit mounted beneath the scuttle panel (circled 1) inside the passenger compartment (circled 2). The dashed box at the top represents the scuttle panel air intake area with arrow 'a' showing the air inlet entering from above. Inside the housing: callout 1 indicates the heater radiator core on the right; callout 3 points to the hot air / cold air mixing flap linkage; callout 4 points to the meshed black gears driving the air distribution flaps on the left side; callout 5 is the air distribution control cable; callout 6 is the air mixing control cable. Airflow exit arrows show 'b' (windscreen demister outlet at upper left), 'c' (dashboard vent outlet at middle left), and 'd' (lower footwell vent outlets at bottom)."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98336-1R, Section 61",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air distribution, air circulation, external air inlet, air extraction, rear end panel, central vent outlets, windscreen demister, dashboard vent, lower vent, rear seat vent, front side window demister, répartition d'air, circulation d'air, entrée d'air extérieur, extraction d'air, aérateurs centraux, désembuage pare-brise, توزيع الهواء, تهوية المقصورة, هوايات الوسط, هوايات التابلوه, هوايات الأرجل, سحب الهواء الخلفي, مزيل الضباب",
+      "page_number": 628,
+      "section_title": "HEATING - General: AIR DISTRIBUTION AND CIRCULATION",
+      "transcribed_text": "HEATING\nGeneral\n61\n\nAIR DISTRIBUTION AND CIRCULATION\n\nA - External air inlet\nB - Distribution of air\nC - Air extraction via the rear end panel\n\na - Central vent outlets\nb - Windscreen demister outlet\nc - Dashboard vent outlet\nd - Lower vent outlets\ne - Rear seat vent outlets\nf - Front side window demister outlet\n\n98336-1R",
+      "visual_description": "Two technical illustrations showing cabin airflow in the Mégane I. Top diagram (98336-1R): side profile silhouette of a 5-door Mégane hatchback with dashed arrows indicating airflow path: 'A' external air inlet at the base of the windscreen/scuttle panel, 'B' internal distribution of air towards the windscreen, front cabin, and along the floor towards the rear, and 'C' air extraction exiting through the rear quarter/rear end panel behind the bumper. Bottom diagram: front interior perspective of the dashboard, steering wheel, center console, and gear lever showing outlet locations: 'a' central vent outlets above the radio, 'b' two windscreen demister outlets at the top of the dash, 'c' side dashboard vent outlets, 'd' lower front footwell vent outlets below the center console, 'e' rear seat footwell vent outlets on either side of the center tunnel, and 'f' front side window demister outlets at the outer corners of the dashboard."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98112R, 98112R1, 97240R, Section 61",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "operating principle, temperature control knob, air distribution knob, air mixing flap, water control valve, demisting, de-icing, central vents, side vents, footwells, principe de fonctionnement, bouton de température, bouton de répartition d'air, volet de mixage, robinet d'eau, désembuage, dégivrage, مفتاح الحرارة, مفتاح توزيع الهواء, بوابة الخلط, ثلاجة التكييف, سربنتينة السخن, هوايات التابلوه, مزيل الضباب",
+      "page_number": 629,
+      "section_title": "HEATING - Operating principle: TEMPERATURE CONTROL KNOB (A) / AIR DISTRIBUTION KNOB (B)",
+      "transcribed_text": "HEATING\nOperating principle\n61\n\nTEMPERATURE CONTROL KNOB (A)\nThis controls the air mixing flap (1).\nThe fan unit does not have a water control valve and is permanently fed. Flap (1) is used for fresh air heating.\n\nAIR DISTRIBUTION KNOB (B)\nPOSITION [upper body vent symbol]: The flow of air is only directed to the central vents (a) and side vents (c) (see \"General\" page ).\nPOSITION [upper body and footwell symbol]: The flow of air is directed to the central vents (a), side vents (c), front footwells (d) and rear footwells (e) (see \"General\" page).\nIn all cases (a) and (c) are operational.\nPOSITION [windscreen and footwell symbol]: The flow of air is directed to the demisting - de-icing outlets (b) and (f) and to the front footwells (d) and rear footwells (e) (see \"General\" page ).\nPOSITION [windscreen demist symbol]: The flow of air is directed just to the demisting - de-icing outlets (b) and (f) (see \"General\" page).\n\n98112R\n98112R1\n97240R",
+      "visual_description": "Three technical illustrations on a two-column layout. Top left (98112R): HVAC control panel showing three rotary knobs, with arrow A pointing to the left temperature control knob (cold-to-hot arc). Bottom left (97240R): perspective view of the heater/fan unit housing with callout 1 pointing to the latticed air mixing flap inside the rectangular opening and the two heater core coolant pipes protruding on the right. Top right (98112R1): HVAC control panel with arrow B pointing to the center air distribution rotary knob. Below it, four black icon boxes correspond to the four selector positions: face/panel vents, face + footwells, windscreen demist + footwells, and windscreen demist only."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98113R, Section 61",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "operating principle, air flow knob, blown air, fan speed, air recycling control, recirculation flap, external air inlet flap, de-misting, principe de fonctionnement, bouton de débit d'air, recyclage d'air, volet de recyclage, دخول الهواء, إعادة تدوير الهواء, زر التدوير الداخلي, سرعات المروحة, مفتاح المروحة, بلاور التكييف",
+      "page_number": 630,
+      "section_title": "HEATING - Operating principle: Air flow knob (C).",
+      "transcribed_text": "HEATING\nOperating principle\n61\n\nAir flow knob (C).\n\nVentilation is by blown air . The air flow is controlled by the position of the knob (C).\n\nAir recycling control [car recirculation symbol] (D). In this position, the external air inlet flap is closed and the recycling flap is open. The flow of air in the passenger compartment is determined by the position of knob (C).\n\nUsing this control permits improved air conditioning efficiency under certain circumstances (de-misting, excessive heat), or for conventional ventilation, when driving through an exhaust gas polluted area for example.\n\n98113R",
+      "visual_description": "Technical illustration (98113R) of the three-knob HVAC control panel. Arrow C points upward to the right-hand rotary air flow / fan speed knob marked with positions 0, 1, 2, 3, 4 and a fan symbol below. Arrow D points downward to the oval air recycling (recirculation) button located above the fan speed knob, featuring a car silhouette with an internal curved arrow."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "564640.1, Section 61",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, customer complaints, air distribution fault, air flow fault, lack of heating efficiency, no heating, too much heating, ventilation fan does not operate, controls stiff, recycling flap, recherche de pannes, effets client, تشخيص الأعطال, شكاوى العميل, عطل توزيع الهواء, مفيش سخن, سخن زيادة, مروحة التكييف لا تعمل, بوابة إعادة التدوير, ثقل المفاتيح",
+      "page_number": 631,
+      "section_title": "HEATING - Fault finding - Customer complaints",
+      "transcribed_text": "HEATING\nFault finding - Customer complaints\n61\n\nAir distribution fault (cable controlled flaps) — Chart 1\nAir flow fault — Chart 2\nLack of heating efficiency — Chart 3\nNo heating — Chart 4\nToo much heating — Chart 5\nInsufficient heat to the rear seats — Chart 6\nLack of demisting - de-icing efficiency — Chart 7\nLack of ventilation efficiency — Chart 8\n\nTHE PASSENGER COMPARTMENT VENTILATION FAN DOES NOT OPERATE — Chart 9\n\nPASSENGER COMPARTMENT FAULTS\nControls stiff — Chart 10\n\nTHE RECYCLING FLAP DOES NOT OPERATE — Chart 11\n\n564640.1",
+      "visual_description": "Diagnostic index / customer complaints routing tree (564640.1) linking 11 heating and ventilation symptoms to Fault Charts 1 through 11. Top bracketed group covers Charts 1 to 8; standalone boxed entries cover Chart 9 (ventilation fan does not operate), Chart 10 (passenger compartment faults: controls stiff), and Chart 11 (recycling flap does not operate)."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "Chart 1, Chart 1A, 564640.1, Section 61",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, fault chart, Chart 1, air distribution fault, cable controlled flaps, black gears, air distribution unit, ventilation ducts, front door ducts, control cable, recherche de pannes, répartition d'air, pignons noirs, câble de commande, تشخيص أعطال, توزيع الهواء, تروس سوداء, كابل التوزيع, علبة التوزيع, بوابات الهواء, ضغط الهواء",
+      "page_number": 632,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 1 - AIR DISTRIBUTION FAULT",
+      "transcribed_text": "HEATING\nFault finding - Fault charts\n61\n\nChart 1 | AIR DISTRIBUTION FAULT\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly. Cable controlled flaps.\n\n1. Set the fan to maximum, the temperature control to maximum hot or maximum cold, then move the air distribution control and check the selection agrees with the air blown out. Is this correct?\n- yes -> The air distribution is correct. Explain the operation of the system to the customer if necessary.\n- no -> Go to next step (also entry point from Chart 1A).\n\n2. Visually check on the right hand side of the air distribution unit that moving the knob actually moves the gears and the lever (black gears). Is there movement?\n- yes -> Check the adjustment of the air distribution flap control cable. Note : adjust on the right hand side of the air distribution unit.\n  -> If there is a ventilation fault, check the ventilation ducts, the vents, the seals on the front door ducts. Repair if necessary. Does the fault persist?\n     - yes -> Remove the air distribution unit and check the air distribution flaps. Repair or replace the unit.\n- no -> Check the connection of the cable to the air distribution unit and the control panel and also check the condition of the cable and its mountings. Is this correct?\n  - no -> Replace the control cable or repair the cable connection (clip) or replace the faulty component (control panel or air distribution unit).\n  - yes -> Go to A (Chart 1 CONT).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\n\n564640.1",
+      "visual_description": "Structured diagnostic decision flowchart (Chart 1, ref 564640.1) for troubleshooting cable-controlled air distribution faults, including a secondary entry point from Chart 1A and exit node A continuing onto the next page."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "Chart 1, 564640.1, Section 61",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, fault chart, Chart 1 CONT, air distribution unit, control panel, gears, levers, gear adjustment, air distribution flaps, recherche de pannes, répartition d'air, pignons, leviers, volets, تكملة جدول 1, تروس توزيع الهواء, لوحة التحكم, بوابات التوزيع, إصلاح وحدة التوزيع",
+      "page_number": 633,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 1 CONT",
+      "transcribed_text": "HEATING\nFault finding - Fault charts\n61\n\nChart 1 CONT\n\nFrom A:\n1. Check the condition of moving parts on the air distribution unit and the control panel (gears, levers, gear adjustment...). Is this correct?\n- no -> Repair if possible otherwise replace the air distribution unit or the control panel.\n- yes -> Remove the air distribution unit and check the air distribution flaps. Repair or replace the assembly.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\n\n564640.1",
+      "visual_description": "Continuation of diagnostic flowchart Chart 1 (ref 564640.1) starting from node A, directing inspection of the moving parts (gears, levers, gear adjustment) and internal air distribution flaps."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "Chart 2, Chart 9, Chart 1, 564640.1, Section 61",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, fault chart, Chart 2, air flow fault, passenger compartment fan, air inlet circuit, scuttle panel grille, particle filter, rain guard, air extraction circuit, heater radiator, recherche de pannes, débit d'air, filtre à particules, auvent, radiateur de chauffage, ضعف الهواء, فلتر التكييف, فلتر حبوب اللقاح, مروحة المقصورة, سربنتينة السخن مسدودة, شبكة المساحات",
+      "page_number": 634,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 2 - AIR FLOW FAULT",
+      "transcribed_text": "HEATING\nFault finding - Fault charts\n61\n\nChart 2 | AIR FLOW FAULT\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly.\n\n1. Does the passenger compartment fan operate?\n- no -> See Chart 9\n- yes -> Check the air inlet circuit, scuttle panel grille, particle filter, rain guard. Is this correct?\n  - no -> Repair or clean or replace the particle filter.\n  - yes -> Check the air extraction circuit is not blocked. Repair if necessary. Does the fault persist?\n    - no -> End of fault finding\n    - yes -> Is there a fault with air distribution in the passenger compartment?\n      - yes -> See Chart 1\n      - no -> Remove the heater radiator. It is blocked - clean or replace the heater radiator (only for vehicles which have been driven without a particle filter).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\n\n564640.1",
+      "visual_description": "Diagnostic decision flowchart (Chart 2, ref 564640.1) for Air Flow Fault, branching to Chart 9 if the fan is inoperative, checking scuttle air inlet/particle filter/rain guard, rear air extraction circuit, Chart 1 for distribution faults, and finally heater radiator blockage on vehicles operated without a particle filter."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "Chart 3, Chart 1A, Chart 1, 564640.1, Section 61",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, fault chart, Chart 3, lack of heating efficiency, road test, mixing flap, control cable, black gears, cooling circuit, bled, recherche de pannes, manque d'efficacité chauffage, volet de mixage, circuit de refroidissement, purgé, ضعف التدفئة, السخن ضعيف, بوابة الخلط, تنفيس دورة التبريد, كابل الخلط, تروس سوداء",
+      "page_number": 635,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 3 - LACK OF HEATING EFFICIENCY",
+      "transcribed_text": "HEATING\nFault finding - Fault charts\n61\n\nChart 3 | LACK OF HEATING EFFICIENCY\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly (see Driver's Handbook)\n\n1. Carry out a road test to confirm the customer complaint. Is the test satisfactory?\n- yes -> Advise the customer how to get the best from the heating system (eg. : do not set the fan to maximum when starting the engine from cold, rather, increase it progressively).\n- no -> Visually check that moving the control causes the mixing flap to move. Does the flap move?\n  - no -> See Chart 1A (in Chart 1).\n  - yes -> Visually check that the flap moves as far as it should. Does it move correctly?\n    - no -> Adjust the control cable (cable operating the black gears on the right hand side of the air distribution unit).\n    - yes -> Check:\n      - the cooling circuit (correctly filled and bled),\n      - the condition of the circuit (pipes, connections, conformity of the circuit...).\n      Repair if necessary. Does the fault persist?\n      - no -> End of fault finding\n      - yes -> Go to A (Chart 3 CONT).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\n\n564640.1",
+      "visual_description": "Diagnostic decision flowchart (Chart 3, ref 564640.1) for Lack of Heating Efficiency, covering road test verification, mixing flap movement and travel check, cable adjustment on the right-hand black gears, cooling circuit filling/bleeding/pipe check, and continuing to node A on Chart 3 CONT."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "Chart 3, 564640.1, Section 61",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, fault chart, Chart 3 CONT, engine thermostat, stuck open, unwanted cold air, seals, cable guides, particle filter, heater radiator, blocked, recherche de pannes, thermostat moteur, filtre à particules, radiateur de chauffage, تكملة جدول 3, ثيرموستات الموتور, ثيرموستات مفتوح, تسريب هواء بارد, فلتر التكييف, سربنتينة السخن مسدودة",
+      "page_number": 636,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 3 CONT",
+      "transcribed_text": "HEATING\nFault finding - Fault charts\n61\n\nChart 3 CONT\n\nFrom A:\n1. Engine cold, remove the engine thermostat and check it has not stuck in the open position. Is it correct?\n- no -> Replace the thermostat\n- yes -> Check there is no unwanted cold air entering the passenger compartment (seals, cable guides...). Repair if necessary. Does the fault persist?\n  - no -> End of fault finding\n  - yes -> Check the air inlets (particle filter) and outlets. If inlets or outlets are partially blocked, the flow of heating air in the passenger compartment is reduced. Repair if necessary. Does the fault persist?\n    - no -> End of fault finding\n    - yes -> Remove the heater radiator. Is it blocked? Clean or replace the heater radiator (only for vehicles which have been driven without a particle filter).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\n\n564640.1",
+      "visual_description": "Continuation of diagnostic flowchart Chart 3 (ref 564640.1) from node A, checking whether the engine thermostat is stuck open, checking for cold air leaks via seals/cable guides, checking particle filter/outlets for partial blockage, and inspecting the heater radiator for blockage."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "Chart 4, Chart 2, Chart 1A, Chart 1, 564640.1, Section 61",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, fault chart, Chart 4, no heating, air flow fault, cooling circuit level, de-prime, mixing flap, oil water air cooler, heating radiator, blocked, recherche de pannes, pas de chauffage, niveau circuit de refroidissement, désamorçage, volet de mixage, radiateur de chauffage, مفيش سخن خالص, مستوى مياه التبريد, قربة المياه, بوابة الخلط, مبرد زيت غير أصلي, سربنتينة السخن مسدودة",
+      "page_number": 637,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 4 - NO HEATING",
+      "transcribed_text": "HEATING\nFault finding - Fault charts\n61\n\nChart 4 | NO HEATING\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly.\n\n1. Is there an air flow fault?\n- yes -> See Chart 2\n- no -> Check the cooling circuit level.\n  Note : If the level is too low the circuit may de-prime when driving under low load conditions and at idle speed.\n  Repair if necessary. Does the fault persist?\n  - no -> End of fault finding\n  - yes -> Visually check that moving the control causes the mixing flap to move. Does the flap move?\n    - no -> See Chart 1A in Chart 1\n    - yes -> Check the cooling circuit.\n      Note : Fitting an oil, water or air cooler which is not approved by the Technical Department and is incorrectly connected could reduce or even prevent the flow of water in the heating radiator.\n      Repair the cooling circuit if necessary. Does the fault persist?\n      - no -> End of fault finding\n      - yes -> Remove the heating radiator. Is it blocked? Clean or replace the heating radiator (only for vehicles which have been driven without a particle filter).\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\n\n564640.1",
+      "visual_description": "Diagnostic decision flowchart (Chart 4, ref 564640.1) for No Heating, checking air flow (Chart 2), coolant level/de-priming at low load or idle, mixing flap movement (Chart 1A), non-approved aftermarket coolers restricting flow in the cooling circuit, and blocked heating radiator."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "Chart 5, Chart 1A, Chart 1, Chart 11, 564640.1, Section 61",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault finding, fault chart, Chart 5, too much heating, mixing flap, adjust the cable, recycling flap, jammed, engine thermostat, recherche de pannes, trop de chauffage, volet de mixage, volet de recyclage, bloqué, thermostat moteur, سخن زيادة عن اللزوم, بوابة الخلط, ضبط الكابل, بوابة إعادة التدوير محشورة, ثيرموستات الموتور",
+      "page_number": 638,
+      "section_title": "HEATING - Fault finding - Fault charts: Chart 5 - TOO MUCH HEATING",
+      "transcribed_text": "HEATING\nFault finding - Fault charts\n61\n\nChart 5 | TOO MUCH HEATING\n\nNOTE: Before any operation is carried out, ensure the customer is using the heating system correctly.\n\n1. Visually check that moving the control causes the mixing flap to move. Does the flap move?\n- no -> See Chart 1A in Chart 1.\n- yes -> Check that the mixing flap moves as far as it should. Does it move correctly?\n  - no -> Adjust the cable (on the right hand side of the air distribution unit).\n  - yes -> Check the operation of the recycling flap. Is it jammed in the recycling position?\n    - yes -> See Chart 11\n    - no -> Check the operation of the engine thermostat. Replace the thermostat if necessary.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\n\n564640.1",
+      "visual_description": "Diagnostic decision flowchart (Chart 5, ref 564640.1) for Too Much Heating, checking mixing flap movement (Chart 1A), full travel/cable adjustment on the right-hand side of the air distribution unit, jammed recycling flap (Chart 11), and engine thermostat operation."
+    }
+  ]
+}

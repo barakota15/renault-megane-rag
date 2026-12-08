@@ -1,0 +1,28 @@
+# Secrets & local environment
+.env
+.env.*
+
+# Local SQLite database (contains local API keys & chat history)
+data/manual.db
+data/manual.db-shm
+data/manual.db-wal
+
+# Large binary manuals & rendered page image caches
+data/manual.pdf
+data/supplements/
+data/pages/
+data/pages_hires/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# macOS / OS files
+.DS_Store
+*.log

@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_30_31_p0431_0442",
+  "chapter_or_system": "Suspension / Axles",
+  "notes": "Visual agent ingestion: Chassis General & Front Axle (Subframe, Wishbones, Struts) (p.431-442)",
+  "pages": [
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, 91758R, GIRLING, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, brake caliper, wheel bolts, caliper guide bolt, caliper mounting bolt, bleed screw, brake pads, Girling, torque, essieu avant, étrier de frein, كاليبر فرامل, ماستر فرامل أمامي, تيل فرامل, مسامير العجل, عزم ربط, محور أمامي",
+      "page_number": 431,
+      "section_title": "FRONT AXLE - Brake Caliper",
+      "transcribed_text": "TIGHTENING TORQUES (in daN.m): Wheel bolts: 9 | Brake caliper guide bolt: 3.2 | Brake caliper mounting bolt: 10.\nREMOVAL: Slacken the brake pipe on the brake caliper end. Remove the brake pads (see corresponding paragraph). Remove the two bolts (A) mounting the brake assembly. Unscrew the brake caliper from the brake pipe (take precautions to catch the fluid which will run out). Check the condition of the brake pipe and replace it if necessary (see replacing a brake pipe).\nREFITTING: Screw the new brake caliper on to the brake pipe. Slacken the brake caliper bleed screw and wait for brake fluid to run out (check that the fluid level in the compensation reservoir is sufficiently high). Tighten the bleed screw. Check the condition of the pads; if they are greasy, replace them. Partially bleed the circuit if the compensation reservoir was not completely drained during the operation, otherwise carry out a full bleeding operation. Press the brake pedal several times to ensure the piston is in contact with the pads.\nREPAIR: Any scratches in the caliper bore require the complete caliper to be renewed. Remove the brake caliper. Remove the rubber dust seal (GIRLING retaining spring).",
+      "visual_description": "Technical line drawing 91758R showing the front wheel hub, brake disc, driveshaft CV boot, lower ball joint, and brake caliper assembly from the inner side. Two arrows labeled A point to the two brake caliper mounting bolts securing the caliper carrier to the stub axle carrier."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, 85972S, 85971S, GIRLING",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, brake caliper, piston, compressed air, dust seal, rectangular seal, feeler gauge, methylated spirits, Girling, étrier de frein, كاليبر فرامل, بستم فرامل, طقم إصلاح كاليبر, كاوتشة تراب, سبيسير, هواء مضغوط",
+      "page_number": 432,
+      "section_title": "FRONT AXLE - Brake Caliper",
+      "transcribed_text": "Remove the piston using compressed air, inserting a wooden block between the caliper and the piston to prevent damage to the piston: any trace of damage to the piston skirt will render it unusable.\nUsing a rounded flexible blade (feeler gauge for example) remove the rectangular section seal from the caliper groove.\nClean the parts using methylated spirits.\nReplace any faulty parts using original parts and then refit the seal, piston and dust seal (with the GIRLING retaining spring).",
+      "visual_description": "Two technical illustrations: 1) Diagram 85972S shows an air blow gun applying compressed air into the brake caliper fluid port to eject the piston against a wooden block placed inside the caliper bridge. 2) Diagram 85971S shows a feeler gauge blade being used to hook and extract the rectangular-section fluid seal from the internal groove of the caliper bore."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, 91758R, 88310-1R, Loctite FRENBLOC, A, B",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, brake disc, wheel bolts, caliper mounting bolt, Loctite FRENBLOC, brake pads, disque de frein, ديسك فرامل, طنابير فرامل أمامي, تيل فرامل, كاليبر, عزم ربط, مسامير طنبورة",
+      "page_number": 433,
+      "section_title": "FRONT AXLE - Brake disc",
+      "transcribed_text": "Brake discs cannot be reground. If they are too heavily worn or are scratched they must be replaced.\nTIGHTENING TORQUES (in daN.m): Wheel bolts: 9 | Brake caliper guide bolt: 3.2 | Caliper mounting bolt: 10.\nREMOVAL: Remove: the two bolts (A) mounting the brake assembly, the two disc mounting bolts (B), the disc.\nREFITTING: Fit the disc onto the hub and secure it using the two bolts (B). Refit the brake caliper, coat the bolts with Loctite FRENBLOC and torque tighten. Press the brake pedal several times to ensure the piston is in contact with the pads.\nREPLACEMENT: When replacing a disc, the pads must also be replaced. In this case, the method for replacing the pads must be followed first, then the method for replacing the caliper clevises must be followed (see paragraph \"Removal - Refitting\").",
+      "visual_description": "Two technical diagrams: 1) Diagram 91758R showing the brake caliper assembly and two arrows labeled A pointing to the caliper mounting bolts. 2) Diagram 88310-1R showing the front face of the brake disc mounted on the hub with two arrows labeled B pointing to the two countersunk disc retaining bolts."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, Rou. 604-01, T.Av. 476, T.Av. 1050, 91751R, 97335R1, M14 x 150",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, stub axle carrier bearing, wheel bearing, hub extractor, hub locking tool, ball joint extractor, driveshaft nut, axial play, dial gauge, roulement de roue, بلي عجل أمامي, صرة عجل, كوبلن, زرجينة صرة, بيضة مقص, تيش دركسيون, عزم ربط",
+      "page_number": 434,
+      "section_title": "FRONT AXLE - Stub axle carrier bearing",
+      "transcribed_text": "SPECIAL TOOLING REQUIRED: Rou. 604-01 Hub locking tool | T.Av. 476 Ball joint extractor | T.Av. 1050 Hub extractor.\nTIGHTENING TORQUES (in daN.m): Shock absorber base mounting bolt M14 x 150: 17 | Lower ball joint: 6.5 | Track rod end: 4 | Caliper mounting bolt: 10 | Driveshaft nuts: 25 | Wheel bolts: 9.\nChecking play: Use a dial gauge on the hub to determine axial play : 0 to 0.05 mm.\nREMOVAL: Remove: - the brake disc (see corresponding paragraph), - the driveshaft nut using tool Rou. 604-01. Fit a protector to the driveshaft gaiter. Push the driveshaft back using tool: T. Av. 1050 + Rou. 604-01.",
+      "visual_description": "Two technical illustrations: 1) Diagram 91751R shows hub locking tool Rou. 604-01 bolted onto the front wheel hub flange to prevent rotation while loosening the driveshaft nut. 2) Diagram 97335R1 shows hub extractor T.Av. 1050 mounted onto the hub together with holding bar Rou. 604-01, pushing the driveshaft spline inward out of the hub."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, T.Av. 476, 91753R, 91754R, 85902-2R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, stub axle carrier bearing, track rod end, ball joint extractor, hub extraction, press, porte-fusée, بلي عجل أمامي, صرة عجل, تيش دركسيون, بيضة مقص, مكبس, زرجينة بيضة, شمعدان أمامي",
+      "page_number": 435,
+      "section_title": "FRONT AXLE - Stub axle carrier bearing",
+      "transcribed_text": "Disconnect the track rod: tool T. Av. 476.\nRemove: - the mounting bolts (1), - the nut and key (2).\nFitting the bearing for the stub axle carrier:\nREMOVAL: Using a press, extract the hub (1).",
+      "visual_description": "Three illustrations: 1) Diagram 91753R shows ball joint extractor T.Av. 476 fitted onto the steering track rod end ball joint to separate it from the stub axle carrier. 2) Diagram 91754R shows the stub axle carrier with arrows pointing to (1) the two shock absorber base mounting bolts and (2) the lower ball joint pinch bolt/nut and key. 3) Diagram 85902-2R is a cross-sectional drawing showing a hydraulic press ram (two downward arrows) pressing the splined hub (1) down and out of the stub axle carrier bearing inner race."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, 914 0951, 98320R, 98321S, 79057-2S, 79058S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, stub axle carrier bearing, wheel bearing, bearing extraction kit, inner ring, outer ring, locking ring, press, roulement, بلي عجل أمامي, طقم استخراج بلي, تيلة بلي, مكبس, شمعدان, صرة",
+      "page_number": 436,
+      "section_title": "FRONT AXLE - Stub axle carrier bearing",
+      "transcribed_text": "Remove the bearing inner ring using the hub bearing extraction kit (2) (see equipment catalogue Part Number. 914 0951).\nRemove the bearing locking ring.\nExtract the bearing outer ring on the press using one of the two inner rings.\nREFITTING: Fit the complete (new) bearing in the stub axle carrier on the press.\nNOTE : do not use the inner ring for support as the bearing may be damaged since the force required to press the bearing into position is high. Use a ring from the extraction kit (2).",
+      "visual_description": "Four illustrations: 1) Diagram 98320R shows the carry case of hub bearing extraction kit (2) (Part No. 914 0951) containing stepped rings, collet, and puller. 2) Diagram 98321S shows an exploded view of the hub flange with the expanding collet, threaded collar, and handle used to pull the inner bearing ring off the hub. 3) Diagram 79057-2S is a cross-section showing a press tool pushing the bearing outer ring out of the stub axle carrier bore using an inner ring. 4) Diagram 79058S is a cross-section showing a press sleeve bearing on the outer race of the new double-row angular contact bearing to press it into the stub axle carrier."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, 85902-3R, Loctite SCELBLOC, A",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, stub axle carrier bearing, locking ring, hub, press, Loctite SCELBLOC, driveshaft gaiter, shock absorber base bolt, بلي عجل أمامي, تيلة بلي, صرة عجل, كاوتشة كوبلن, لوكيتايت, مكبس, شمعدان أمامي",
+      "page_number": 437,
+      "section_title": "FRONT AXLE - Stub axle carrier bearing",
+      "transcribed_text": "Fit a new locking ring (A).\nRemove the plastic ring.\nTake support on the inner bearing ring and fit the hub on the press.\nTo refit the stub axle carrier - hub - bearing assembly, refitting is the reverse of removal but the following points should be observed:\n- take care to protect the driveshaft gaiter,\n- coat the stub axle with Loctite SCELBLOC,\n- tighten the nuts to the recommended torque,\n- when fitting the shock absorber base mounting bolt, fit the nuts on the track rod side.",
+      "visual_description": "Cross-sectional diagram 85902-3R showing the hub being pressed upwards into the stub axle carrier bearing while support is taken on the inner bearing ring (indicated by two downward arrows at the top of the sleeve). Callout A points to the new circlip / locking ring seated in the stub axle carrier groove."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, 78626-4R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, stub axle carrier, bearing outer ring, hub, driveshaft, porte-fusée, شمعدان أمامي, ركبة عجل, بلي عجل, صرة عجل, كوبلن خارجي",
+      "page_number": 438,
+      "section_title": "FRONT AXLE - Stub axle carrier",
+      "transcribed_text": "The method for removing and refitting is identical to that used for replacing the bearing.\nNOTE : the force required to fit the outer bearing ring (2) into its bore is quite high, so when this ring is removed the complete bearing should be renewed, since the bearing race will have been damaged.",
+      "visual_description": "Cross-sectional technical drawing 78626-4R of the assembled stub axle carrier, hub, driveshaft outer CV joint, driveshaft nut, and double-row wheel bearing. Callout 2 points to the outer bearing ring seated in the stub axle carrier bore."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, 90130R1, 92114R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, spring and shock absorber assembly, strut, shock absorber rod nut, shock absorber base bolt, bowl mounting bolt, wheel bolts, amortisseur, مساعد أمامي, سوستة مساعد, بطاحة مساعد, مسامير العجل, عزم ربط, مقص أمامي",
+      "page_number": 439,
+      "section_title": "FRONT AXLE - Spring and shock absorber assembly",
+      "transcribed_text": "TIGHTENING TORQUES (in daN.m): Shock absorber rod nuts: 6 | Shock absorber base mounting bolt: 17 | Shock absorber bowl mounting bolt: 3 | Wheel bolts: 9.\nREMOVAL: With the vehicle on axle stands on the side in question, remove: - the wheel, - the two shock absorber base mounting bolts (1), - the two upper mounting bolts, - the shock absorber, pressing on the lower arm to avoid contact between the shock absorber and the driveshaft gaiter.",
+      "visual_description": "Two technical illustrations: 1) Diagram 90130R1 shows the lower MacPherson strut mount on the stub axle carrier with callout 1 pointing to the two shock absorber base mounting bolts above the driveshaft CV boot and lower ball joint. 2) Diagram 92114R shows the engine bay suspension strut turret from above with two black arrows pointing to the two upper mounting bolts on the strut top mount."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, 92114-1R, A, B",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, spring and shock absorber assembly, upper cup, mechanical steering, power assisted steering, strut mount, بطاحة مساعد, مساعد أمامي, دركسيون عادي, دركسيون باور, برج المساعد",
+      "page_number": 440,
+      "section_title": "FRONT AXLE - Spring and shock absorber assembly",
+      "transcribed_text": "REFITTING: Refitting is the reverse of removal, taking care not to damage the driveshaft gaiter.\nPosition the mountings for the upper cup in the appropriate holes.\nA mechanical steering\nB power assisted steering\nTorque tighten: - the shock absorber base bolts (1), - the upper mounting bolts.",
+      "visual_description": "Technical illustration 92114-1R showing the top of the front suspension strut tower with the strut removed. Arrows label two distinct pairs of bolt holes: A for mechanical steering and B for power assisted steering."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, Sus. 1052, Sus. 1052-02, 90100R, 90102R, A, B, C",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, spring and shock absorber assembly, special tooling, Sus. 1052, Sus. 1052-02, spring compressor, pressure cup, retaining shell, vice, مساعد أمامي, سوستة مساعد, زرجينة سوستة, فك المساعد, أداة خاصة",
+      "page_number": 441,
+      "section_title": "FRONT AXLE - Spring and shock absorber assembly (TOOLING Sus. 1052)",
+      "transcribed_text": "In view of the high degree of energy in the spring it is vital to ensure the tooling is in perfect condition. This method takes longer than the method using the spring compressor.\nSPECIAL TOOLING REQUIRED: Sus. 1052 Tooling for front spring and shock absorber | Sus. 1052-02 Retaining shell R19.\nUse components (A) and (B) of tool Sus. 1052.\nUpper and lower compression plates. A Pressure cup | B Retaining shell R19.\nREMOVING THE SPRING AND SHOCK ABSORBER: Fit the lower compression plate of tool Sus. 1052 into a vice.",
+      "visual_description": "Two illustrations: 1) Diagram 90100R shows the Sus. 1052 spring compression cage assembly with upper/lower compression plates (C), split pressure cup (A), split retaining shell R19 (B), and mounting bolts. 2) Diagram 90102R shows the lower compression plate of tool Sus. 1052 clamped securely into a bench vice with its three vertical guide/threaded posts pointing upward."
+    },
+    {
+      "chapter_or_system": "Suspension / Axles",
+      "component_codes": "31, Sus. 1052, 92127R, 90104-1R, 90104R1, 90104-2S, A, B",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "front axle, spring and shock absorber assembly, Sus. 1052, compression bolts, shock absorber rod nut, spring compression, زرجينة سوستة, مساعد أمامي, سوستة مساعد, صامولة عمود المساعد, تزييت, أداة خاصة",
+      "page_number": 442,
+      "section_title": "FRONT AXLE - Spring and shock absorber assembly (TOOLING Sus. 1052)",
+      "transcribed_text": "Fit: - the shock absorber and spring assembly, positioning the two half cups (A) and the two half shells (B), - the upper plate, - the two bolts which retain the upper shock absorber cup in the marked holes (vehicle references stamped on the upper plate), - the three compression bolts and put plenty of oil in the reservoirs provided.\nNOTE : the threaded rods of the tool are subject to very high forces - they should be lubricated well.\nCompress the spring by approximately 10 mm.\nRemove the shock absorber rod nut.",
+      "visual_description": "Four illustrations of the Sus. 1052 spring compression procedure: 1) Diagram 92127R shows the strut and coil spring positioned on the lower compression plate with the two half cups (A) and two half shells (B) seated around the strut body. 2) Diagram 90104-1R shows an oil can lubricating the oil reservoirs on the three compression pillars while tightening the three compression bolts. 3) Diagram 90104R1 shows arrows pointing to the two bolts retaining the upper shock absorber cup in the marked holes of the upper plate. 4) Diagram 90104-2S shows an offset ring spanner and hex/socket wrench removing the top shock absorber rod nut through the center hole of the upper plate."
+    }
+  ]
+}

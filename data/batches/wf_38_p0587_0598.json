@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_38_p0587_0598",
+  "chapter_or_system": "Brakes / ABS",
+  "notes": "Visual agent ingestion: Brakes & ABS (Electronically Controlled Hydraulic Systems) (p.587-598)",
+  "pages": [
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "DI3856",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, hydraulic unit, hose references, inlet pipe, outlet pipe, master cylinder, primary circuit, secondary circuit, colour coded, groupe hydraulique, bloc hydraulique ABS, canalisations, وحدة هيدروليك ABS, بلوف ABS, مواسير فرامل, ماستر عمومي",
+      "page_number": 587,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (Hydraulic unit hose references)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (38)\n\nNOTE\n- When disconnecting, avoid using a tool which might damage the retainer lugs on the 2 parts of the connector.\n- Take care to comply with the connections and wiring routing (the reliability of the ABS function relies on this).\n\nHydraulic unit hose references (Diagram DI3856):\nA: Inlet pipe from the master cylinder (primary circuit).\nB: Inlet pipe from the master cylinder (secondary circuit).\nC: Outlet pipe from the regulation unit going to the front left hand wheel (yellow).\nD: Outlet pipe from the regulation unit going to the rear right hand wheel (red).\nE: Outlet pipe from the regulation unit going to the rear left hand wheel (blue).\nF: Outlet pipe from the regulation unit going to the front right hand wheel (green).\n\nTo avoid inverting the hydraulic connections, the unit and the pipes are colour coded.",
+      "visual_description": "Isometric technical line drawing (DI3856) of the Teves ABS hydraulic unit / modulator assembly showing the cylindrical pump motor at top right, solenoid valve block on the left, and hydraulic pipe ports marked with black arrows: inlet ports A and B on top from the master cylinder (primary and secondary circuits), and four inline outlet ports C, D, E, and F along the side going to front left (yellow), rear right (red), rear left (blue), and front right (green) wheels respectively."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "B5925S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, checking principle, load sensitive braking compensator, X pattern, dual compensator, pressure gauge, assisted compensators, compensateur de freinage asservi, circuit en X, منظم ضغط الفرامل الخلفي, عداد ضغط فرامل, دايرة X",
+      "page_number": 588,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (CHECKING PRINCIPLE)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (38)\n\nCHECKING PRINCIPLE\n\nThese vehicle are fitted with a load sensitive braking compensator.\n\nThe pressure is read in an X pattern, by comparing the pressure at the rear wheels with a given pressure at the front wheels.\n\nThe dual compensator has two totally separate bodies which act in an X pattern on one front wheel and one rear wheel.\n\nBoth circuits must be checked.\nI  : front right/ rear left.\nII : front left/ rear right.\n\nAssisted compensators.\nFor assisted compensators, the adjustment allows alteration of the rear pressure depending on the front pressure.\nThe adjustment is made simultaneously in both bodies. If the pressure is incorrect for one of the two bodies, replace the compensator.\n\nDiagram ref: B5925S.",
+      "visual_description": "Two top-down vehicle braking circuit schematics (B5925S) labeled I and II illustrating the X-pattern pressure test on the dual load-sensitive rear braking compensator. Circuit I shows pressure gauges connected to the front right and rear left wheels (solid lines; opposite diagonal dashed). Circuit II shows pressure gauges connected to the front left and rear right wheels (solid lines; opposite diagonal dashed). Both diagrams depict the dual compensator housing and spring linkage between the rear wheels."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "BA0G, BA0A, BA0E, BA0F, BA0L, BA0U, 90966S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, checking pressure, bar, fuel tank, full, unladen, driver on board, BA0G, BA0A, BA0E, BA0F, BA0L, BA0U, pression de contrôle, réservoir plein, ضغط الفرامل, منظم الحمل الخلفي, بار, تانك بنزين مليان",
+      "page_number": 589,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (Checking pressure table)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (38)\n\nChecking is carried out when the vehicle is unladen, with a full fuel tank and the driver on board.\n\nTable:\nVehicle type | Fuel tank | Checking pressure (bar): Front | Rear\n- BA0G | Full (90966S) | Front: 100 bar -> Rear: 72 +0 / -8 bar\n- BA0A, BA0E, BA0F, BA0L, BA0U | Full (90966S) | Front: 100 bar -> Rear: 62 +0 / -8 bar",
+      "visual_description": "Specification table listing front and rear checking pressures in bar for the brake compensator by vehicle type (BA0G and BA0A/BA0E/BA0F/BA0L/BA0U), with an embedded fuel gauge illustration (90966S) showing the needle at Full and an inverted triangle-in-circle warning symbol at the top left."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "Fre. 244-03, Fre. 1085-01, 98828R, 98758R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, checking, setting, brake compensator, pressure gauge, Fre. 244-03, Fre. 1085-01, tolerance limits, réglage compensateur de freinage, manomètre, ضبط منظم الفرامل, عداد ضغط, مسمار ضبط, صمولة",
+      "page_number": 590,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (CHECKING / SETTING)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (38)\n\nThe brake compensator must be checked and adjusted when the vehicle is on the ground with one person on board\n\nSPECIAL TOOLING REQUIRED:\n- Fre. 244-03 or Fre. 1085-01: Pressure gauge for checking the compensator rating\n\nCHECKING\nConnect the two pressure gauges Fre. 244-03 or Fre. 1085-01 (P):\n- one to the front right,\n- one to the rear left.\n\nPress progressively on the brake pedal until the setting pressure (see table of values) is obtained at the front wheels. Read the corresponding pressure at the rear wheels; correct it if necessary.\n\nPerform the same operation on the other circuit:\n- one on the front left,\n- one on the rear right.\n\nIf there is a large difference (values outside the tolerance limits), replace the compensator as repairs are not allowed.\n\nSETTING\nTo set the compensator, slacken the bolt (1) and alter the position of the rod (2) in the sleeve.\nNOTE: do not alter the position of the nut (3)\n\nDiagram refs: 98828R, 98758R.",
+      "visual_description": "Two technical line drawings. Left (98828R): pressure gauge P (Fre. 244-03 or Fre. 1085-01) connected via flexible hose to a wheel caliper bleed point behind the tire. Right (98758R): underbody view of the load-sensitive brake compensator and linkage showing callouts 1 (clamping bolt on sleeve), 2 (adjusting rod), and 3 (nut that must not be altered), along with the compensator spring, brake lines, and rear suspension components."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "PRG38.1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Teves ABS, replacement, preadjusted compensator, pin, bolt, rod, sleeve, bleed, remplacement compensateur, goupille, purge, تغيير منظم الفرامل, بنز ضبط, هواء فرامل, تنفيس فرامل",
+      "page_number": 591,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (REPLACEMENT)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Teves ABS (38)\n\nREPLACEMENT\n\nThe Parts Department supplies preadjusted replacement compensators fitted with a pin (1).\n\nPrepare the vehicle for adjusting.\n\nFit the new compensator fitted with the pin (1).\n\nSlacken the bolt (A).\nPosition the rod (B) in the connecting hole.\nTighten the bolt (A) whilst holding the sleeve (C).\nRemove the pin (1).\nBleed and check the circuit (see \"Checking-Setting\" paragraph).\n\nDiagram ref: PRG38.1.",
+      "visual_description": "Technical illustration (PRG38.1) of the replacement load-sensitive brake compensator assembly and mounting bracket, showing callouts A (bolt), B (rod), C (sleeve), and 1 (factory pre-adjustment setting pin)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, Cassette XR25 N° 15, fiche N° 31, R36, R254, R255, B64641.0",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "fault-finding, preliminary, XR25, cassette 15, bargraph, memorised fault, R36, R254, R255, speed sensor, 20 km/h, 12.5 mph, counter 40, diagnostic préliminaire, barregraphe, ضفيرة ABS, فيشة R36, جهاز كشف أعطال XR25, حساس سرعة عجل, لمبة ABS",
+      "page_number": 592,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Preliminary",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Preliminary (38)\n\nCONDITIONS FOR APPLICATION OF TESTS SPECIFIED IN FAULT FINDING\nThe conditions defined in this fault finding are only applied when the fault bargraph is permanently illuminated, signalling that the fault is present on the vehicle at the time of the test.\n\nIf the fault is not present but simply memorised, the bargraph flashes and applying the tests recommended in the fault finding will not allow the reason why this fault was memorised to be located. In this case, testing the wiring and the connections of the faulty component is the only operation which must be performed (the wiring in question can be activated in the diagnostic mode to try and get the bargraphs, other than 8, 9 and 10 to be illuminated permanently).\n\nSome faults are only taken into account by the computer's self diagnosis when moving (vehicle speed > threshold).\n\nIf the ignition has been switched off between when the fault appeared and when the XR25 test kit is connected, these faults, even if they are present at the time of testing, will only be signalled by the bargraph in question flashing. Therefore if bargraphs 8, 9 and 10 are flashing, the presence of a fault must be confirmed by a road test followed by a check using the XR25 without turning the ignition off.\n\nIf the bargraph is illuminated permanently, the fault must be considered as being present and fault finding can be applied. If it flashes, testing the wiring and the connections of the faulty component is the only operation which must be performed (the fault is memorised only, since it was not present at the time of testing).\n\nESSENTIAL TOOLING FOR WORKING ON THE ABS SYSTEM\n- XR25 test kit.\n- Cassette XR25 N° 15 minimum.\n\nREMINDER\n- Bargraphs 10 right and 11 right of XR25 fiche N° 31 as well as #10 do not relate to this vehicle (Laguna specific).\n- The engine compartment / passenger compartment connection is different on the right hand drive version as opposed to the left hand drive version:\n  - left hand drive : ABS / dashboard R36 connection.\n  - right hand drive : dashboard / scuttle panel R254 + ABS / scuttle panel R255 connection.\n  Therefore, on right hand drive, there is an additional scuttle panel cable, the R255 connection being the same as the R36 on the left hand drive version.\n- When an intermittent fault on the speed sensor has been memorised, the ABS warning light will illuminate when the engine is started and will remain so until the vehicle speed is equal to 12.5 mph (20 km/h). When this sensor fault is memorised, a counter associated to the fault is initialised to a value of 40. This counter is decremented every time the vehicle is started if the fault is not present when the vehicle speed exceeds 12.5 mph (20 km/h). When the value of the counter reaches 0, the memorised fault is erased.\n\nRef: B64641.0",
+      "visual_description": "Text-only preliminary fault-finding procedure page explaining XR25 permanent vs flashing bargraph interpretation, mandatory XR25 cassette N° 15 tooling, vehicle-specific exclusions (Laguna-only bargraphs 10 right, 11 right, #10), LHD (R36) vs RHD (R254/R255) bulkhead connector differences, and speed sensor intermittent fault erase counter (40 cycles above 12.5 mph / 20 km/h)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "N° 31, S8, D11, 3XX5, G0**, G13*, G03*, G04*, G05*, G06*, G08*, FI11531, B64641.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "XR25, fiche 31, A.B.S. TEVES, D11, S8, 3XX5, bargraph, calculateur, électrovannes, capteurs de vitesse roues, relais moteur pompe, G0**, G13*, FI11531, كارت أعطال XR25, كود D11, بلوف ABS, حساسات سرعة العجل, مسح الأعطال",
+      "page_number": 593,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - XR25 fiche (N° 31 A.B.S. TEVES)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - XR25 fiche (38)\n\nN° 31 | S8 | code : D 1 1 | lire : 3 X X 5\n\nBargraphs:\n1: CALCULATEUR | CODE PRESENT\n2: AV.G | CIRCUIT ELECTROVANNES ADMISSION | AV.D\n3: AR.G | CIRCUIT ELECTROVANNES ADMISSION | AR.D\n4: AV.G | CIRCUIT ELECTROVANNES ECHAPPEMENT | AV.D\n5: AR.G | CIRCUIT ELECTROVANNES ECHAPPEMENT | AR.D\n6: AV.G | CIRCUIT CAPTEURS DE VITESSE ROUES | AV.D\n7: AR.G | CIRCUIT CAPTEURS DE VITESSE ROUES | AR.D\n8: AV.G | SIGNAUX CAPTEURS VITESSE ROUES | AV.D\n9: AR.G | SIGNAUX CAPTEURS VITESSE ROUES | AR.D\n10: HYDRAULIQUE | CIRCUITS MOTEUR POMPE\n\nA.B.S. TEVES\nEffacement mémoire défauts : G 0 * *\nFin de diagnostic : G 1 3 *\n\n11: CAPTEUR COURSE PEDALE | RELAIS PRINCIPAL\n12: * 12 DEFAUT ALIMENTATION\n13: PEDALE DE FREIN ENFONCEE <-> RELACHEE\n14-19: [unused]\n20: MEMOIRE XR25 | 0\n\nCONTROLES ANNEXES : # ..\n01 Vitesse roue AV.D Km/h\n02 Vitesse roue AV.G Km/h\n03 Vitesse roue AR.D Km/h\n04 Vitesse roue AR.G Km/h\n10 Position pédale de frein\n\nMODES COMMANDES : G .. *\n(si vitesse véhicule nulle et, pour tests E.V. appuyer sur la pédale de frein)\n03 Test électrovannes AV.G\n04 Test électrovannes AV.D\n05 Test électrovannes AR.G\n06 Test électrovannes AR.D\n08 Test relais moteur pompe\n\n15 FRA | FI11531 | B64641.0",
+      "visual_description": "Reproduction of XR25 diagnostic overlay fiche N° 31 (FI11531) for A.B.S. TEVES showing ISO interface position S8, access code D11, read code 3XX5, bargraphs 1 through 20 with initial state icons (lit/unlit boxes) for computer, inlet/exhaust solenoid valves, wheel speed sensor circuits and signals, hydraulic/pump motor circuits, pedal travel sensor, main relay, power supply fault *12, brake pedal state, and XR25 memory, plus auxiliary parameter checks (#01-#04, #10) and actuator test commands (G03*-G06*, G08*, G0**, G13*)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "XR25, B64641.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "XR25, fiche, meaning of the bargraphs, faults, states, permanently illuminated, flashing, extinguished, undefined, initial state, * command, signification des barregraphes, شرح رموز جهاز XR25, عطل حالي, عطل مسجل",
+      "page_number": 594,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - XR25 fiche (MEANING OF THE BARGRAPHS)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - XR25 fiche (38)\n\nMEANING OF THE BARGRAPHS\n\nFAULTS (always on a coloured background)\nIf illuminated, a fault is signalled on the component tested, the associated text defines the fault.\nThis bargraph can be:\n- Permanently illuminated : fault present.\n- Flashing : fault memorised.\n- Extinguished : fault absent or not tested.\n\nSTATES (always on white background)\nBargraph always located in the top right.\nIf illuminated, this signals that a dialogue with the component's computer has been established.\nIf it remains extinguished :\n- the code does not exist,\n- the tool, the computer or the XR25 / computer connection is faulty.\n\nThe following bargraph representation indicates their initial state:\nInitial state: (ignition on, engine off, no operation action)\n- Undefined (diagonal split black/white): is illuminated when the function or condition stated on the fiche is performed.\n- Extinguished (white box): is illuminated when the function or condition stated on the fiche is performed.\n- Illuminated (solid black box): extinguishes when the function of condition stated on the fiche is no longer performed.\n\nADDITIONAL INFORMATION\nSome bargraphs have a *. The *... command, when the bargraph is illuminated, allows additional information about the type of fault or state which has arisen to be obtained.\n\nRef: B64641.0",
+      "visual_description": "Visual legend explaining XR25 diagnostic bargraph states: shaded-background fault indicator box, white-background state indicator box, and initial state symbols (diagonally split black/white rectangle for Undefined, open white rectangle for Extinguished, filled black rectangle for Illuminated)."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "Fiche n° 31, XR25, S8, R36, R254, R255, B64641.0",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "Bargraph 1 right, code present, no dialogue, 5 A fuse, 9.5 volts, 18.5 volts, R36, R254, R255, 25 track connector, track 24, track 25, track 33, track 20, track 6, diagnostic socket, track 16, track 5, track 15, track 7, absence de dialogue, prise diagnostic, فيشة الأعطال, كنترول ABS, فيوز 5 أمبير, طرف 24, طرف 25, طرف 33, أرضي",
+      "page_number": 595,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Interpreting the XR25 bargraphs (Bargraph 1 right extinguished: Code present)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Interpreting the XR25 bargraphs (38)\n\nBargraph 1 right extinguished | Fiche n° 31 | Code present\nNOTES: None\n\n1. Ensure that the XR25 test kit is not the cause of the fault by trying to communicate with a computer on another vehicle.\nCheck that the ISO interface is indeed in position S8, that you are using the latest version of the XR25 cassette and that the access code is correct.\nCheck the battery voltage and perform the necessary operations to obtain a conforming voltage (9.5 volts < Battery voltage < 18.5 volts).\n\n2. Check that the presence and the condition of the ABS fuse in the passenger compartment interconnection unit (5 A).\nCheck the computer connector connection and the condition of its connections.\nCheck the connection of 14 track R36 ABS / dashboard connector (R254 - R255 on right hand drive) in the scuttle panel near to the battery and check the condition of its connections.\nCheck the ABS earths (tighten the 2 earth bolts above the hydraulic assembly).\nCheck that the computer is correctly fed:\n- earth on tracks 25 and 24 of the 25 track connector,\n- + after ignition on track 33 of the 25 track connector.\n\n3. Check that the diagnostic socket is correctly supplied:\n- before ignition on track 16,\n- earth on track 5.\nCheck the continuity and the insulation of the diagnostic socket / ABS computer connection lines:\n- between track 20 of the computer connector and track 15 of the diagnostic socket,\n- between track 6 of the computer connector and track 7 of the diagnostic socket.\n\n4. If dialogue has still not been established after these various tests, change the ABS computer.\n\nAFTER REPAIR: When a dialogue has been established, deal with any illuminated bargraphs.\nRef: B64641.0",
+      "visual_description": "Diagnostic flowchart for Bargraph 1 right extinguished (Code present / no dialogue) on Fiche n° 31, featuring the bargraph 1 icon with an unlit right state box and sequential check boxes covering XR25/S8/battery voltage (9.5-18.5V), 5A passenger compartment ABS fuse, 14-track R36 (R254/R255) scuttle panel connector, 2 earth bolts above the hydraulic assembly, ABS computer connector pinout checks (tracks 24 and 25 earth, track 33 + after ignition), diagnostic socket pinout checks (track 16 + before ignition, track 5 earth, track 15 to computer track 20, track 7 to computer track 6), and ABS computer replacement."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "Fiche n° 31, XR25, B64641.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Bargraph 1 left, computer, calculateur, 25 track connector, ABS earths, XR25, كنترول ABS, عطل كنترول, فيشة 25 طرف, أرضي ABS",
+      "page_number": 596,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Interpreting the XR25 bargraphs (Bargraph 1 left permanently illuminated: Computer)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Interpreting the XR25 bargraphs (38)\n\nBargraph 1 left permanently illuminated | Fiche n° 31 | Computer\nNOTES: None\n\n1. Check the wiring on the 25 track connector of the computer.\nCheck the ABS earths and visually check all of the ABS wiring.\n\n2. If the \"computer\" fault persists, change the ABS computer.\n\nAFTER REPAIR: If the computer has been changed, carry out a test with the XR25 test kit.\nRef: B64641.0",
+      "visual_description": "Diagnostic flowchart for Bargraph 1 left permanently illuminated (Computer) on Fiche n° 31, displaying the bargraph 1 icon with a solid black left box and a two-step flowchart checking the 25-track computer connector wiring and ABS earths before replacing the ABS computer."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "G0**, XR25, B64641.0",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "Bargraphs 2 3 4 5, solenoid valve circuit, 60A fuse, track 25, 25 track connector, ABS earths, hydraulic unit, G0**, électrovannes, fusible 60A, بلوف ABS, فيوز 60 أمبير, طرف 25, أرضي, كنترول ABS",
+      "page_number": 597,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Interpreting the XR25 bargraphs (Bargraphs 2, 3, 4 and 5 right or left permanently illuminated)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Interpreting the XR25 bargraphs (38)\n\nBargraphs 2, 3, 4 and 5 right or left permanently illuminated | Fiche n°\nNOTES: None\n\n1. Check the ABS earths (tighten the 2 bolts above the hydraulic unit).\nCheck the connection and the condition of the wiring on the 25 track connector of the computer (solenoid valve earth on track 25).\nCheck the condition and the position of the ABS 60A fuse in the scuttle panel next to the battery.\n\n2. If the \"solenoid valve circuit\" fault persists, replace the ABS computer.\n\nAFTER REPAIR:\nErase the computer's memory (G0**).\nCarry out a road test, followed by a test with the XR25 test kit.\nRef: B64641.0",
+      "visual_description": "Diagnostic flowchart for Bargraphs 2, 3, 4 and 5 right or left permanently illuminated (solenoid valve circuit faults), showing the 2-3-4-5 bargraph icon with upper-left and lower-right boxes filled, and diagnostic steps covering the 2 earth bolts above the hydraulic unit, solenoid valve earth on track 25 of the 25-track computer connector, the 60A ABS fuse in the scuttle panel next to the battery, computer replacement, and G0** memory erase."
+    },
+    {
+      "chapter_or_system": "Brakes / ABS",
+      "component_codes": "Fiche n° 31, G13*, G0**, XR25, B64641.0",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "Bargraph 6 left, front left hand wheel sensor circuit, 1 Kohm, track 1, track 2, track 3, track 18, 25 track connector, G13*, G0**, XR25, capteur vitesse roue AV.G, résistance 1 kOhm, حساس سرعة عجل أمامي شمال, مقاومة 1 كيلو أوم, طرف 3, طرف 18, فيشة الحساس",
+      "page_number": 598,
+      "section_title": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Interpreting the XR25 bargraphs (Bargraph 6 left permanently illuminated: Front left hand wheel sensor circuit)",
+      "transcribed_text": "ELECTRONICALLY CONTROLED HYDRAULIC SYSTEMS - Fault-finding - Interpreting the XR25 bargraphs (38)\n\nBargraph 6 left permanently illuminated | Fiche n° 31 | Front left hand wheel sensor circuit\nNOTES: None\n\n1. Check the connection and the condition of the sensor wiring.\nIf the connector is correct, check the resistance of the sensor at its connector. Change the sensor if its resistance is not approximately 1 Kohm.\n\n2. If the resistance is correct, check and ensure the continuity of the connections between the sensor connector and the computer connector:\n- track 1 of the sensor / track 3 of the computer connector,\n- track 2 of the sensor / track 18 of the computer connector.\nAlso check the insulation between the connections.\nVisually check the sensor wiring and check the quality of the connections on the 25 track connector of the computer.\n\n3. If all these checks are correct, reconnect the computer and the wheel speed sensor then erase the computer's memory.\nExit fault finding (G13*) and perform a road test. Change the sensor if the fault reappears.\nIf the fault reappears after changing the sensor, change the computer.\n\nAFTER REPAIR:\nErase the computer's memory (G0**).\nPerform a road test, followed by a test using the XR25 test kit.\nRef: B64641.0",
+      "visual_description": "Diagnostic flowchart for Bargraph 6 left permanently illuminated (Front left hand wheel sensor circuit) on Fiche n° 31, displaying the bargraph 6 icon with a solid black left box and sequential checks for sensor resistance (~1 Kohm), continuity and insulation from sensor tracks 1 and 2 to ABS computer 25-track connector tracks 3 and 18 respectively, G13* fault-finding exit with road test, and G0** memory erase."
+    }
+  ]
+}

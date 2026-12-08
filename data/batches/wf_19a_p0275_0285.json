@@ -1,0 +1,128 @@
+{
+  "batch_id": "wf_19a_p0275_0285",
+  "chapter_or_system": "Cooling",
+  "notes": "Visual agent ingestion: Cooling System (Radiator, Fan, Bleeding) (p.275-285)",
+  "pages": [
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-1, F8Q, F3R, E7J, K7M, GLACEOL RX (type D)",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "cooling, specifications, coolant volume, Glaceol RX type D, thermostat, opening temperature, F8Q, F3R, E7J, K7M, refroidissement, caractéristiques, liquide de refroidissement, تبريد, مياه ريداتير, ثرموستات, حرارة, مواصفات التبريد",
+      "page_number": 275,
+      "section_title": "COOLING — Specifications",
+      "transcribed_text": "COOLING\nSpecifications\n19\n\nVOLUME AND GRADE OF COOLANT\nEngine | Volume (in litres) | Grade\nF8Q | 7.5 | GLACEOL RX (type D) use coolant only\nF3R | 7 | GLACEOL RX (type D) use coolant only\nE7J - K7M | 6 | GLACEOL RX (type D) use coolant only\n\nTHERMOSTAT\nEngine type | Begins to open (in °C) | Fully open (in °C) | Travel (in mm)\nE7J - K7M - F8Q - F3R | 89 | 101 | 7.5\n\n19-1",
+      "visual_description": "Specification page with two structured data tables: \"VOLUME AND GRADE OF COOLANT\" (listing F8Q 7.5 L, F3R 7 L, and E7J - K7M 6 L with GLACEOL RX type D coolant) and \"THERMOSTAT\" (listing E7J - K7M - F8Q - F3R opening at 89 °C, fully open at 101 °C, and 7.5 mm travel). No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-2, E7J, K7M",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "cooling, filling, bleeding, bleed screws, expansion bottle, heater matrix, degassing, purge, remplissage, vase d'expansion, تبريد, تفريغ هواء, قربة مياه, طلمبة, ريداتير, بلف الهواء, تنفيس دورة التبريد",
+      "page_number": 276,
+      "section_title": "COOLING — Filling - bleeding",
+      "transcribed_text": "COOLING\nFilling - bleeding\n19\n\nThere is no water control valve.\nCoolant circulates continuously in the heater matrix, assisting with engine cooling.\n\nFILLING\nThe following bleed screws must be opened:\n- on the top of the radiator,\n- on the heating hose,\n- on the thermostat mounting (except E7J- K7M engines ).\n\nFill the circuit at the expansion bottle opening.\nClose the bleed screws as soon as fluid runs out in a continuous jet.\nStart the engine (2 500 rpm).\nAdjust the level by overflow for approximately 4 minutes.\nClose the expansion bottle.\n\nBLEEDING\nLet the engine run for 20 minutes at 2 500 rpm, until the engine cooling fan operates (time required for automatic degassing).\nCheck the fluid level is close to the \"Maximum\" mark.\n\nNEVER OPEN THE BLEED SCREWS WHEN THE ENGINE IS RUNNING.\nTIGHTEN THE EXPANSION BOTTLE CAP WHEN THE ENGINE IS WARM.\n\n19-2",
+      "visual_description": "Text-only procedural page detailing coolant filling and bleeding steps, bleed screw locations (top of radiator, heating hose, thermostat mounting except E7J-K7M), engine speed (2500 rpm), timing (4 minutes overflow adjustment, 20 minutes degassing until cooling fan operates), and bold safety warnings. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-3, M.S. 554-07, M.S. 554-01, M.S. 554-06, M.S. 554-05, 97871R, F8Q, E7J, K7M, F3R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "cooling, pressure test, checking, cooling circuit sealing, expansion bottle cap, valve rating, brown 1.2 bar, blue 1.6 bar, M.S. 554-07, M.S. 554-01, M.S. 554-06, contrôle étanchéité, bouchon vase d'expansion, كبس دورة التبريد, اختبار غطاء القربة, تسريب مياه, ضغط دورة التبريد",
+      "page_number": 277,
+      "section_title": "COOLING — Checking",
+      "transcribed_text": "COOLING\nChecking\n19\n\nSPECIAL TOOLING REQUIRED\nM.S. 554-07 | Kit for checking cooling circuit sealing\nM.S. 554-01 | Adaptor for M.S. 554-05\nM.S. 554-06 | Adaptor for M.S. 554-05\n\n1 - Checking the cooling circuit sealing\nReplace the expansion bottle cap with tool M.S. 554-01.\nTo this, connect tool M.S. 554-07.\nLet the engine warm up then turn the ignition off.\nPump to put the circuit under pressure.\nStop pumping at 0.1 bar less than the rating value of the expansion bottle cap.\nThe pressure should not drop. If it does, look for the leak.\nSlowly unscrew the union of tool M.S. 554-07 to decompress the cooling circuit, then remove tool M.S. 554-01 and refit the expansion bottle cap fitted with a new seal.\n\n2 - Checking the rating of the expansion bottle cap\nIf fluid passes through the expansion bottle cap valve, the cap must be replaced.\nOn the pump M.S. 554-07 fit M.S. 554-06 and fit this to the valve to be checked.\nIncrease the pressure which should stabilise at the calibration value for the cap valve, with a test tolerance of ± 0.1 bar.\n\nValve rating value:\nEngine | Valve colour | Rating (in bar)\nF8Q - E7J | Brown | 1.2\nK7M - F3R | Blue | 1.6\n\n19-3",
+      "visual_description": "Two-column checking procedure page with a \"SPECIAL TOOLING REQUIRED\" box at the top, a \"Valve rating value\" table on the right, and illustration 97871R centered at the bottom. Drawing 97871R shows the M.S. 554-07 hand-operated pressure testing pump with integrated pressure gauge and flexible hose, along with the screw-on adaptors M.S. 554-01 and M.S. 554-06 and an expansion bottle cap shown aligned along a dashed assembly axis."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-4, F8Q, 98836-1R, 99177R, 98836R3",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "cooling, radiator removal, F8Q, AC, air conditioning, fan, relays, thermistor, dehydrating bottle, half grilles, upper cross member, radiateur, dépose, ريداتير, فك ريداتير, مروحة التبريد, تكييف, عارضة أمامية, شبكة أمامية",
+      "page_number": 278,
+      "section_title": "COOLING — Radiator (F8Q ENGINE / AC)",
+      "transcribed_text": "F8Q ENGINE / AC\nCOOLING\nRadiator\n19\n\nREMOVAL\n\nPut the vehicle on a 2 post lift.\n\nDisconnect:\n- the battery,\n- the connectors for the fan, the relays and the thermistor.\n\nRemove the engine undertray.\n\nDrain the cooling circuit from the lower radiator hose (radiator end).\n\nRemove:\n- the two bolts (A) from the radiator mounting brackets on the upper cross member,\n- the bolts and nut from the dehydrating bottle,\n- the two indicators,\n- the mounting bolts from the radiator half grilles and unclip them at (B).\n\n19-4",
+      "visual_description": "Two-column radiator removal procedure for F8Q Engine / AC with three technical illustrations:\n- 98836-1R (left): View of the front upper cross member / headlight and grille area indicating bolt (A) on the radiator mounting bracket.\n- 99177R (top right): View of the radiator cooling fan shroud and A/C dehydrating bottle (receiver-drier) assembly with arrows pointing to the dehydrating bottle mounting bolts and nut.\n- 98836R3 (bottom right): View of the front grille/headlight surround with arrows indicating the radiator half-grille mounting bolts and clip release point (B)."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-5, F8Q, 99187R1, 98838R, 99611R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "cooling, radiator removal, refitting, F8Q, AC, grille, upper cross member, air filter inlet sleeve, power assisted steering reservoir, condenser, fan mounting, ريداتير, سربنتينة التكييف, فك وتركيب, مروحة ريداتير, خزنة باور, عارضة أمامية",
+      "page_number": 279,
+      "section_title": "COOLING — Radiator (F8Q ENGINE / AC)",
+      "transcribed_text": "F8Q ENGINE / AC\nCOOLING\nRadiator\n19\n\nUnclip the grille at (D) using a screwdriver and release the sides by lifting the tabs at (E).\n\nRemove the 6 mounting bolts for the upper cross member and remove it.\n\nDisconnect the upper radiator hose by removing the air filter inlet sleeve.\n\nUnclip the power assisted steering reservoir.\n\nRemove:\n- the 4 mounting bolts from the fan mounting on the radiator and remove it,\n- the 4 mounting bolts for the condenser on the radiator,\n- the radiator.\n\nREFITTING\n\nRefitting is the reverse of removal.\n\nFill and bleed the cooling circuit.\n\n19-5",
+      "visual_description": "Two-column continuation of F8Q Engine / AC radiator removal and refitting with three illustrations:\n- 99187R1 (top left): Exploded/detail view of a radiator half grille showing screwdriver unclipping points (D) and side retention tabs (E).\n- 98838R (bottom left): Front upper cross member view with vertical arrows pointing to the upper cross member mounting bolts.\n- 99611R (top right): Front view of the radiator and A/C condenser assembly with arrows pointing to the condenser/fan mounting bolts on the radiator."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-6, F8Q, 99417R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "cooling diagram, F8Q, coolant flow, engine, radiator, expansion bottle, heater matrix, thermostat, oil temperature exchanger, restriction, water pump, bleed valve, temperature switch, 1.2 bar, circuit de refroidissement, دورة التبريد, مخطط تبريد, ريداتير, مبرد زيت, ثرموستات, طلمبة مياه, قربة مياه, حساس حرارة",
+      "page_number": 280,
+      "section_title": "COOLING — Diagram (F8Q ENGINE)",
+      "transcribed_text": "F8Q ENGINE\nCOOLING\nDiagram\n19\n\n1 Engine\n2 Radiator\n3 Expansion bottle with degassing after thermostat\n4 Heater matrix\n5 Thermostat mounting\n6 Oil temperature exchanger\n7 3 mm diameter restriction\n8 6 mm diameter restriction\n\nSymbols: Water pump | Thermostat | Bleed valve | Temperature switch\n\nThe rating of the expansion bottle cap is 1.2 bar (brown).\n\n99417R\n19-6",
+      "visual_description": "Isometric cooling circuit flow diagram (99417R) for the F8Q engine. Shows coolant circulation with directional flow arrows connecting: (1) Engine with integrated Water pump symbol, (2) Radiator with upper bleed valve and lower Temperature switch symbol, (3) Expansion bottle with degassing line from after the thermostat and lower return line to the lower radiator hose, (4) Heater matrix with bleed valve on its upper hose, (5) Thermostat mounting containing the Thermostat (T) symbol, (6) Oil temperature exchanger plumbed off the lower loop, (7) 3 mm diameter restriction on the upper degassing tee above the thermostat, and (8) 6 mm diameter restriction on the bypass line beneath the thermostat."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-7, F8Q, 99416R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "cooling diagram, F8Q, AC, air conditioning, coolant flow, engine, radiator, expansion bottle, heater matrix, thermostat, restriction, water pump, bleed valve, temperature switch, 1.2 bar, دورة التبريد, مخطط تبريد, تكييف, ثرموستات, طلمبة مياه, ريداتير",
+      "page_number": 281,
+      "section_title": "COOLING — Diagram (F8Q ENGINE / AC)",
+      "transcribed_text": "F8Q ENGINE / AC\nCOOLING\nDiagram\n19\n\n1 Engine\n2 Radiator\n3 Expansion bottle with degassing after thermostat\n4 Heater matrix\n5 Thermostat mounting\n6 3 mm diameter restriction\n7 6 mm diameter restriction\n\nSymbols: Water pump | Thermostat | Bleed valve | Temperature switch\n\nThe rating of the expansion bottle cap is 1.2 bar (brown).\n\n99416R\n19-7",
+      "visual_description": "Isometric cooling circuit flow diagram (99416R) for the F8Q engine with A/C. Differs from 99417R by omitting the oil temperature exchanger. Directional arrows trace coolant flow between: (1) Engine with Water pump symbol, (2) Radiator with upper bleed valve and lower Temperature switch symbol, (3) Expansion bottle with degassing after thermostat, (4) Heater matrix with bleed valve on the hose, (5) Thermostat mounting with Thermostat (T) symbol and top bleed valve, (6) 3 mm diameter restriction on the degassing branch above the thermostat, and (7) 6 mm diameter restriction on the bypass hose below the thermostat."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-8, F3R, 99415R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "cooling diagram, F3R, coolant flow, engine, radiator, expansion bottle, heater matrix, thermostat, throttle body, restriction, water pump, bleed valve, temperature switch, 1.6 bar, دورة التبريد, مخطط تبريد, بوابة هواء, ثرموستات, طلمبة مياه, ريداتير",
+      "page_number": 282,
+      "section_title": "COOLING — Diagram (F3R ENGINE)",
+      "transcribed_text": "F3R ENGINE\nCOOLING\nDiagram\n19\n\n1 Engine\n2 Radiator\n3 Expansion bottle with degassing after thermostat\n4 Heater matrix\n5 Thermostat mounting\n6 Throttle body\n7 3 mm diameter restriction\n8 8 mm diameter restriction\n\nSymbols: Water pump | Thermostat | Bleed valve | Temperature switch\n\nThe rating of the expansion bottle cap is 1.6 bar (blue).\n\n99415R\n19-8",
+      "visual_description": "Isometric cooling circuit flow diagram (99415R) for the F3R engine. Directional arrows show coolant flow connecting: (1) Engine with Water pump symbol, (2) Radiator with upper bleed valve and lower Temperature switch symbol, (3) Expansion bottle with degassing after thermostat, (4) Heater matrix with bleed valve on the upper hose, (5) Thermostat mounting with Thermostat (T) symbol and bleed valve, (6) Throttle body heating circuit routed in parallel with the heater matrix loop, (7) 3 mm diameter restriction on the degassing branch above the thermostat, and (8) 8 mm diameter restriction on the bypass line below the thermostat."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-9, E7J, 99414R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "cooling diagram, E7J, coolant flow, engine, radiator, expansion bottle, heater matrix, thermostat, inlet manifold, restriction, water pump, bleed valve, temperature switch, 1.2 bar, دورة التبريد, مخطط تبريد, مانيفولد سحب, ثرموستات, طلمبة مياه, ريداتير",
+      "page_number": 283,
+      "section_title": "COOLING — Diagram (E7J ENGINE)",
+      "transcribed_text": "E7J ENGINE\nCOOLING\nDiagram\n19\n\n1 Engine\n2 Radiator\n3 Expansion bottle with degassing after thermostat\n4 Heater matrix\n5 Thermostat mounting\n6 Inlet manifold\n7 10 mm diameter restriction\n8 3 mm diameter restriction\n\nSymbols: Water pump | Thermostat | Bleed valve | Temperature switch\n\nThe rating of the expansion bottle cap is 1.2 bar (brown).\n\n99414R\n19-9",
+      "visual_description": "Isometric cooling circuit flow diagram (99414R) for the E7J engine. Directional arrows trace coolant circulation connecting: (1) Engine with Water pump symbol, (2) Radiator with upper bleed valve and lower Temperature switch symbol, (3) Expansion bottle with degassing after thermostat, (4) Heater matrix, (5) Thermostat mounting on the engine with adjacent Thermostat (T) symbol and bleed valve on the heater hose, (6) Inlet manifold heating branch, (7) 10 mm diameter restriction on the inlet manifold branch, and (8) 3 mm diameter restriction on the degassing branch after the thermostat."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-10, K7M, 99413R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "cooling diagram, K7M, coolant flow, engine, radiator, expansion bottle, heater matrix, thermostat, restriction, water pump, bleed valve, temperature switch, 1.6 bar, دورة التبريد, مخطط تبريد, ثرموستات, طلمبة مياه, ريداتير, قربة مياه",
+      "page_number": 284,
+      "section_title": "COOLING — Diagram (K7M ENGINE)",
+      "transcribed_text": "K7M ENGINE\nCOOLING\nDiagram\n19\n\n1 Engine\n2 Radiator\n3 Expansion bottle with degassing after thermostat\n4 Heater matrix\n5 Thermostat mounting\n6 3 mm diameter restriction\n\nSymbols: Water pump | Thermostat | Bleed valve | Temperature switch\n\nThe rating of the expansion bottle cap is 1.6 bar (blue).\n\n99413R\n19-10",
+      "visual_description": "Isometric cooling circuit flow diagram (99413R) for the K7M engine (manual transmission). Directional arrows trace coolant circulation connecting: (1) Engine with Water pump symbol, (2) Radiator with upper bleed valve and lower Temperature switch symbol, (3) Expansion bottle with degassing after thermostat, (4) Heater matrix, (5) Thermostat mounting with Thermostat (T) symbol and bleed valve on the heater hose, and (6) 3 mm diameter restriction on the degassing line after the thermostat."
+    },
+    {
+      "chapter_or_system": "Cooling",
+      "component_codes": "19-11, K7M, AT, 99412R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "cooling diagram, K7M, AT, automatic transmission, DP0, oil temperature exchanger, coolant flow, engine, radiator, expansion bottle, heater matrix, thermostat, restriction, water pump, bleed valve, temperature switch, 1.6 bar, دورة التبريد, فتيس أوتوماتيك, مبرد زيت الفتيس, ثرموستات, طلمبة مياه, ريداتير",
+      "page_number": 285,
+      "section_title": "COOLING — Diagram (K7M ENGINE / AT)",
+      "transcribed_text": "K7M ENGINE / AT\nCOOLING\nDiagram\n19\n\n1 Engine\n2 Radiator\n3 Expansion bottle with degassing after thermostat\n4 Heater matrix\n5 Thermostat mounting\n6 Automatic transmission oil temperature exchanger\n7 3 mm diameter restriction\n8 6 mm diameter restriction\n\nSymbols: Water pump | Thermostat | Bleed valve | Temperature switch\n\nThe rating of the expansion bottle cap is 1.6 bar (blue).\n\n99412R\n19-11",
+      "visual_description": "Isometric cooling circuit flow diagram (99412R) for the K7M engine with Automatic Transmission (AT). Directional arrows show coolant flow connecting: (1) Engine with Water pump symbol, (2) Radiator with upper bleed valve and lower Temperature switch symbol, (3) Expansion bottle with degassing after thermostat, (4) Heater matrix, (5) Thermostat mounting with Thermostat (T) symbol and bleed valve on the heater hose, (6) Automatic transmission oil temperature exchanger plumbed between the engine/radiator return junction and the radiator lower hose/expansion bottle return line, (7) 3 mm diameter restriction on the degassing line after the thermostat, and (8) 6 mm diameter restriction at the branch feeding the automatic transmission oil temperature exchanger."
+    }
+  ]
+}

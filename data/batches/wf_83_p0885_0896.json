@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_83_p0885_0896",
+  "chapter_or_system": "Instrument Panel",
+  "notes": "Visual agent ingestion: Instrument Panel, Dashboard & Level/Temp Sensors (p.885-896)",
+  "pages": [
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "PRG57.1, 98718R, C",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, dashboard, steering wheel, airbag, pyrotechnic, pre-tensioner, connector C, tightening torque, 0.5 daN.m, tableau de bord, volant, coussin gonflable, طبلوه, تابلوه, طارة, ايرباج, وسادة هوائية, فيشة الايرباج, عزم ربط",
+      "page_number": 885,
+      "section_title": "REMOVING THE STEERING WHEEL WITH AIRBAG",
+      "transcribed_text": "INSTRUMENT PANEL - Dashboard - 83\nREMOVING THE STEERING WHEEL WITH AIRBAG\nDisconnect the battery\nATTENTION: pyrotechnic systems (airbag and pre-tensioners) must not be handled near to a heat source or a flame; they may be accidentally triggered.\nIMPORTANT: when removing the steering wheel, the airbag connector (C) MUST be disconnected. The airbag is fitted with a connector which is short-circuited when it is disconnected so as to prevent accidental triggering.\nRemove:\n- the airbag through its two star bolts (tightening torque 0.5 daN.m) located behind the steering wheel and disconnect its connector (C),\n- the horn connector if fitted,\n- the steering wheel bolt,\n- the steering wheel after having noted its position with respect to the steering column (for refitting).",
+      "visual_description": "Top diagram (PRG57.1): perspective technical drawing of the complete Renault Mégane I dashboard structure showing air vents, central console opening, instrument cluster aperture, glovebox area, and four mounting hardware pieces (nuts/washers) exploded on the left. Bottom right diagram (98718R): steering wheel with the driver airbag module tilted upward to expose the back of the airbag, the central steering wheel hub/bolt area, horn connectors, and an arrow pointing to the airbag connector labeled C."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "FACOM D115, 98443S1, 98839S, 98861R, 98841R, A, B",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering wheel without airbag, FACOM D115, horn assembly, center console, rear ashtray, gear lever gaiter, volant sans airbag, console centrale, cendrier arrière, طارة بدون ايرباج, كونسول وسط, طفاية خلفية, جراب الفتيس, كلاكس",
+      "page_number": 886,
+      "section_title": "REMOVING THE STEERING WHEEL (WITHOUT AIR BAG) / REMOVING THE CONSOLE",
+      "transcribed_text": "INSTRUMENT PANEL - Dashboard - 83\nREMOVING THE STEERING WHEEL (WITHOUT AIR BAG)\nIn the middle, move the steering wheel foam away so that the tool FACOM D115 can be positioned correctly.\nRemove the assembly.\nDisconnect the horn assembly and remove it.\nRemove the steering wheel bolt.\n\nREMOVING THE CONSOLE\nRemove:\n- the rear ashtray,\n- the nut (A).\nUnclip the gaiter from the gear lever.\nRemove the three bolts (B).",
+      "visual_description": "Left top (98443S1): side cross-section drawing showing how to move the steering wheel center foam to position tool FACOM D115 (with an X over a standard screwdriver inserted straight/improperly). Left bottom (98839S): steering wheel without airbag showing the round center horn pad removed and hanging by its wiring harness in front of the central steering wheel hub. Right top (98861R): rear section of the center console between the front seats with the rear ashtray removed, revealing mounting nut A at the bottom. Right bottom (98841R): front section of the center console with the gear lever gaiter unclipped and lifted up, revealing three mounting bolts labeled B around the shifter base."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "98843R, 98844R, 98842R, 98719R3, C, D, E, F",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering column cowling, lower cover, upper half cowling, rotary switch, clockspring, wiper stalk, light stalk, demi-coquille, contacteur tournant, comodo, كفر الدركسيون, ذراع مساحات, ذراع نور, شريط ايرباج, سبيرال ايرباج",
+      "page_number": 887,
+      "section_title": "Dashboard — Steering Column Cowling, Lower Cover & Stalk/Rotary Switch Removal",
+      "transcribed_text": "INSTRUMENT PANEL - Dashboard - 83\nRemove :\n- the half cowling under the steering wheel by removing the three bolts (C),\n- the lower cover of the steering column, two bolts (D),\n- the upper half cowling, two bolts (E).\nSlacken the bolt (F) in order to remove the stalk/rotary switch assembly under the steering wheel (if an airbag is fitted).\nDisconnect the connectors from the windscreen wiper and light stalks as well as the connector on the rotary switch under the steering wheel (if an airbag is fitted).",
+      "visual_description": "Top left (98843R): underside view of the lower steering column half cowling showing arrows pointing to three bolts labeled C. Bottom left (98844R): lower steering column cover panel beneath the column showing two bolts labeled D. Top right (98842R): view behind the removed steering wheel showing the upper half cowling mounting points with two bolts labeled E. Bottom right (98719R3): angled view of the exposed steering column stalks (wiper and light switches) and rotary switch (clockspring) assembly with an arrow pointing to clamping bolt F underneath."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "98845R, 98735R1, 98846R, A, G, H",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "rotary switch, clockspring, conductive tracks, 2.5 turns, upper dashboard, loudspeaker grille, instrument panel, contacteur tournant, planche de bord supérieure, شريط ايرباج, سبيرال, طبلوه علوي, سماعة, عدادات",
+      "page_number": 888,
+      "section_title": "SPECIAL FEATURE OF THE ROTARY SWITCH UNDER THE STEERING WHEEL / REMOVING THE UPPER PART OF THE DASHBOARD",
+      "transcribed_text": "INSTRUMENT PANEL - Dashboard - 83\nSPECIAL FEATURE OF THE ROTARY SWITCH UNDER THE STEERING WHEEL\nThis provides the electrical link between the steering column and steering wheel.\nIt consists of a strip with conductive tracks (airbag) and has a sufficient length to allow the steering wheel to rotate 2.5 times (full lock plus safety margin) in each direction.\nWhen removing it, its position must be noted:\n- either by checking that the wheels are straight during removal so that the strip can be positioned in the middle,\n- or by securing the rotor of the rotary switch with adhesive tape.\n\nREMOVING THE UPPER PART OF THE DASHBOARD\nRemove the loud speaker grilles then the upper mounting bolts (G).\nUnclip part (A) lifting it by hand and release the upper part.\nRemove the instrument panel, three bolts (H).",
+      "visual_description": "Bottom left (98845R): corner of the dashboard with the top loudspeaker grille removed, exposing the upper mounting bolt labeled G. Top right (98735R1): perspective illustration of the removed upper dashboard pad/cap with bracket A along the front lower edge over the instrument cluster and center display openings. Bottom right (98846R): front view of the instrument cluster exposed after upper dashboard removal, showing three mounting bolts labeled H (left, top center, and right tabs)."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "98847R, 98848R, 98857R, 98857-1R, I, J, K, L",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, rubber wedges, clock, ashtray support, heating control panel, tableau de bord, montre, cendrier, commande de chauffage, عدادات, ساعة, طفاية, لوحة التكييف, فيشة",
+      "page_number": 889,
+      "section_title": "Dashboard — Instrument Panel, Clock, Ashtray & Heating Control Panel Removal",
+      "transcribed_text": "INSTRUMENT PANEL - Dashboard - 83\nDisconnect the instrument panel. Ensure that the small rubber wedges (I) are kept and repositioned.\nRemove the clock, three bolts (J).\nDisconnect the connectors.\nRemove the ashtray support, two bolts (K).\nRemove the heating control panel, two bolts (L).\nDisconnect the control connectors.",
+      "visual_description": "Top left (98847R): rear view of the instrument panel tilted out of the dashboard showing multiple multi-pin wiring connectors plugged into the rear PCB/housing and an arrow pointing to the small rubber wedge labeled I on the side lug. Bottom left (98848R): center top dashboard display/clock module above the two center air vents, showing arrows to three mounting bolts labeled J. Top right (98857R): lower center console behind the gear knob showing two bolts labeled K for the ashtray support. Bottom right (98857-1R): same lower center console area after ashtray support removal, showing two bolts labeled L retaining the heating control panel."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "98849R, 99784S, 99783S, 98857-2R, M, N",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "headlight adjustment, lower console cover, heating duct, heating unit, dashboard mountings, réglage projecteurs, conduit de chauffage, ضبط الفوانيس, غطاء كونسول, مجرى هواء, وحدة التدفئة",
+      "page_number": 890,
+      "section_title": "Dashboard — Headlight Adjustment Unit, Lower Console Cover, Heating Duct & Heating Unit Mountings Removal",
+      "transcribed_text": "INSTRUMENT PANEL - Dashboard - 83\nRemove the headlight adjustment mounting unit, two bolts (M).\nDisconnect the connector.\nRemove :\n- the lower console cover, four clips,\n- the heating duct,\n- the dashboard mountings on the heating unit, two bolts (N),",
+      "visual_description": "Top left (98849R): left-hand lower dashboard fuse box/storage compartment area below the side air vent showing two bolts labeled M securing the headlight adjustment mounting unit. Bottom left (99784S): isolated drawing of the contoured lower console cover panel. Top right (99783S): isolated drawing of the Y-shaped heating air distribution duct with mounting tab. Bottom right (98857-2R): center console opening beneath the radio slot with heating controls removed, showing arrows pointing to two bolts labeled N securing the dashboard to the heating unit."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "98850R, 98853R, 98854R, DI98463, O, R13, 644, 207, 783, 645",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "steering column sleeve, engine compartment wiring, mudguard, wing indicator repeater, scuttle panel, wiper motor, fan motor, fuse box, ignition switch, R13, 645, 207, 644, 783, ضفيرة, علبة فيوزات, كونتاكت, مساحات, مروحة, قايم دركسيون",
+      "page_number": 891,
+      "section_title": "Dashboard — Steering Column Mountings, Engine Compartment & Scuttle Panel Wiring Loom Removal",
+      "transcribed_text": "INSTRUMENT PANEL - Dashboard - 83\n- the dashboard mountings on the steering column sleeve, two bolts (O).\nIn the engine compartment, in the left hand side housing\nDisconnect the engine wiring connectors.\nRemove the front left hand mudguard.\nUnclip the wiring cable clips.\nDisconnect the wing indicator repeater.\nPass the harness wiring loom into the passenger compartment.\nIn the scuttle panel\nRemove :\n- the right hand scuttle panel grille,\n- the battery.\nDisconnect the fuse mountings.\nDisconnect the connectors from the wiper motor and fan motor.\nPass the wiring loom into the passenger compartment.\nDisconnect the connectors under the fuse box and the ignition switch connector the remove the steering column.",
+      "visual_description": "Top left (98850R): view through the instrument cluster opening showing the steering column sleeve and two dashboard mounting bolts labeled O. Bottom left (98853R): engine bay left-hand housing near the strut tower and brake fluid reservoir/airbox, with arrows pointing to two multi-pin engine wiring connectors. Top right (98854R): right-hand scuttle panel recess with grille/battery removed, showing an arrow to the fuse/wiring connector block near the wiper linkage. Bottom right (DI98463): technical harness routing drawing showing corrugated conduit looms and multi-connector junction/fuse box area with component/connector codes R13, 644, 207, 783, and 645."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "98851R, 98852R, 98884R, 98885S, P, 1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "inner sill trim, windscreen pillar, earth wire bolts, front door wiring connector, blanking plugs, front seats, seatbelt pre-tensioners, airbag electronic unit, فيشة الباب, ارضي, شداد حزام, وحدة ايرباج, عتبة, ضفيرة",
+      "page_number": 892,
+      "section_title": "Dashboard — Sill Trim, Earth Bolts, Door Connectors & Seatbelt Pre-tensioner Wiring Removal",
+      "transcribed_text": "INSTRUMENT PANEL - Dashboard - 83\nRemove the trim from the left hand and right hand inner sills and the windscreen pillar.\nDisconnect the wiring loom and remove the earth wire bolts (P).\nRemove :\n- the two bolts from the front door wiring connectors, pass the wiring loom into the passenger compartment,\n- the two lower blanking plugs,\n- the front seats.\nDisconnect the wiring looms of the seatbelt pre-tensioners.\nRemove the wiring loom.\nDisconnect the connector (1) from the airbag electronic unit.",
+      "visual_description": "Top left (98851R): lower A-pillar/inner sill footwell area with trim removed, showing wiring junction connectors and an earth wire bolt labeled P. Top right (98852R): driver footwell near the pedals showing a pry tool removing one of the lower blanking plugs. Bottom left (98884R): front door jamb/hinge pillar with two arrows pointing to the two mounting bolts on the front door wiring connector next to the side wing indicator. Bottom right (98885S): center floor tunnel behind the handbrake/gear console showing the airbag electronic control unit, its connector labeled 1, and dashed routing of the seatbelt pre-tensioner wiring looms."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "98855R, Q, Elé. 1288, XRBAG",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "dashboard mounting nuts, refitting, steering wheel with airbag, pre-glued bolt, 4.5 daN.m, rotary switch, dummy ignition module, airbag warning light, XRBAG, Elé. 1288, section 88, عزم ربط, طبلوه, ايرباج, لمبة الايرباج, صواميل الطبلوه",
+      "page_number": 893,
+      "section_title": "Dashboard Removal (cont.) / REFITTING / SPECIAL NOTE FOR REFITTING THE STEERING WHEEL WITH AIRBAG",
+      "transcribed_text": "INSTRUMENT PANEL - Dashboard - 83\nRemove the four dashboard mounting nuts (Q).\nRemove the dashboard with care (two people).\nNote, and if possible position, the various mountings and clips for the wiring looms to facilitate refitting.\n\nREFITTING\nWhen refitting, the wiring looms must be passed through in the correct places to ensure that the dashboard is correctly centred.\n\nSPECIAL NOTE FOR REFITTING THE STEERING WHEEL WITH AIRBAG\nCheck that the rotary switch is correctly positioned under the steering wheel (see page 83-4).\nAny doubt about the correct centring of this part means that the method described in section 88 \"driver's airbag\" will have to be applied.\nRenew the steering wheel bolt every time it is removed (pre-glued bolt) for steering wheels fitted with airbags.\nComply with the tightening torque (4.5 daN.m).\n\nIMPORTANT: before reconnecting the driver's airbag, the system operating test procedure must be carried out:\n- check that the airbag warning light on the instrument panel illuminates when the ignition is turned on,\n- connect a dummy ignition module to the driver's airbag connector and check that the warning light extinguishes,\n- switch the ignition off, connect the airbag in place of the dummy ignition module and bolt the airbag to the steering wheel,\n- switch the ignition on, check that the warning light illuminates for 3 seconds when the ignition is switched on then extinguishes and remains extinguished.\n\nIf the warning light does not work as described above, refer the to the \"fault finding\" section and check the system using the XRBAG (Elé. 1288) (see section 88).",
+      "visual_description": "Top left (98855R): side view of the dashboard end with the front door open, showing arrows pointing to the upper and lower dashboard mounting nuts labeled Q on the A-pillar side bracket. Right column contains text and procedural warning boxes for refitting the dashboard and testing/refitting the driver's airbag."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "98735R, 98917R1, A, B",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, removal, refitting, dismantling, upper dashboard, loudspeaker grilles, transparent plastic cover, tableau de bord, combiné d'instruments, عدادات, طبلوه, فك وتركيب العدادات, باغة العدادات",
+      "page_number": 894,
+      "section_title": "Instrument panel — REMOVAL - REFITTING / SPECIAL NOTES FOR REFITTING / DISMANTLING",
+      "transcribed_text": "INSTRUMENT PANEL - Instrument panel - 83\nREMOVAL - REFITTING\nDisconnect the battery.\nRemove :\n- the loud speaker grilles (on top of the dashboard),\n- the upper part of the dashboard.\nTo do this:\n- slacken the mounting bolts (A),\n- unclip the upper part on the front,\n- lift it and release towards the front,\n- Remove the 3 mounting bolts (B) from the instrument panel,\n- Release the instrument panel and disconnect the connector,\n- Remove the instrument panel.\n\nSPECIAL NOTES FOR REFITTING\nBefore reconnecting the connectors and their wires, check that they are in good condition.\nClip the connectors together correctly.\nCheck that the information given by the instrument panel is correct.\n\nDISMANTLING\nThe instrument panel may not be dismantled under any circumstances.\nIt must be replaced if a fault occurs.\nNOTE: only the transparent plastic cover can be replaced.",
+      "visual_description": "Middle left (98735R): perspective illustration of the upper dashboard pad showing downward arrows at the left and right rear speaker grille mounting tabs and curved lift-and-pull arrows along the front edge. Bottom left (98917R1): driver's view behind the steering wheel showing arrow A pointing to the mounting bolt under the left loudspeaker grille and three arrows labeled B pointing to the three instrument panel mounting bolts (left, top center, right)."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "WITHOUT ADAC, 1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, without ADAC, clock, electronic speedometer, analogue clock, coolant temperature indicator, fuel gauge, warning lights, trip reset button, time setting knob, combiné sans ADAC, montre analogique, compteur kilométrique, عدادات بدون كمبيوتر رحلات, ساعة عقارب, عداد سرعة, مؤشر حرارة, مؤشر بنزين, زرار تصفير العداد",
+      "page_number": 895,
+      "section_title": "DESCRIPTION — Instrument panel with clock (WITHOUT ADAC)",
+      "transcribed_text": "WITHOUT ADAC\nINSTRUMENT PANEL - Instrument panel - 83\nDESCRIPTION\nInstrument panel with clock\n- electronic speedometer,\n- analogue clock (with hands),\n- engine coolant temperature indicator,\n- fuel gauge,\n- warning lights.\n\n1 Trip reset button\nTime setting knob (rotation)",
+      "visual_description": "Halftone illustration of the three-dial instrument cluster without ADAC (trip computer) and with an analogue clock. Left dial combines the engine coolant temperature gauge (left half) and fuel gauge (right half). Center dial is the electronic speedometer with total mileage window, trip odometer window, and callout 1 pointing to the combined trip reset push-button and time setting rotation knob at the bottom center. Right dial is the analogue clock with hands. Top arched strip displays the row of warning/indicator lights and left/right turn signal arrows."
+    },
+    {
+      "chapter_or_system": "Instrument Panel",
+      "component_codes": "WITHOUT ADAC, 1",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "instrument panel, without ADAC, rev counter, tachometer, electronic speedometer, oil level, coolant temperature, fuel gauge, warning lights, trip reset button, compte-tours, niveau d'huile, عدادات بدون كمبيوتر رحلات, عداد ار بي ام, مؤشر زيت, مؤشر حرارة, مؤشر بنزين, زرار تصفير العداد",
+      "page_number": 896,
+      "section_title": "DESCRIPTION — Instrument panel with rev counter (WITHOUT ADAC)",
+      "transcribed_text": "WITHOUT ADAC\nINSTRUMENT PANEL - Instrument panel - 83\nDESCRIPTION\nInstrument panel with rev counter\n- electronic speedometer,\n- rev counter with specific integrated circuit,\n- combined engine oil level/coolant temperature indicator or coolant temperature only,\n- fuel gauge,\n- warning lights.\n\n1 Trip reset button",
+      "visual_description": "Halftone illustration of the three-dial instrument cluster without ADAC and with a rev counter. Left dial contains an upper digital window and lower combined engine oil level/coolant temperature indicator (or coolant temperature indicator). Center dial is the electronic speedometer with total and trip odometer windows and callout 1 pointing to the trip reset button at the bottom center. Right dial is the rev counter (tachometer) with an inset fuel gauge at the bottom. Top arched strip displays the row of warning/indicator lights and left/right turn signal arrows."
+    }
+  ]
+}

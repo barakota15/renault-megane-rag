@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_61_62_p0687_0698",
+  "chapter_or_system": "HVAC / Air Conditioning",
+  "notes": "Visual agent ingestion: Heating & Air Conditioning (HVAC / Compressor / Blower) (p.687-698)",
+  "pages": [
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1, B1, A2, B3",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 9, fan assembly wiring, power module, evaporator unit, insulation, continuity, earth, climatisation, module de puissance, ventilateur habitacle, تكييف، مروحة التكييف، موديول باور، مقاومة المروحة، ضفيرة، فيشة، عطل مروحة",
+      "page_number": 687,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 9 CONT 2)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 9 CONT 2\n\n(Entry A) -> Check the insulation and the continuity of the fan assembly wiring. Repair if necessary. Does the fault persist?\n- no -> End of fault finding.\n- yes -> Check the earth on track B1 and A2, then + 12 V on B3 of the power module (in the evaporator unit). Is this correct?\n  - no -> Repair the wiring\n  - yes -> Replace the power module.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page (Chart 9 CONT 2, continuation from entry point A). Rectangular decision boxes connected by vertical 'yes' arrows and horizontal 'no' arrows leading to terminal action boxes. Bottom shaded 'AFTER REPAIR' banner and document code e64640.1 at bottom right. No mechanical illustrations or electrical schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 10, controls stiff, passenger compartment faults, control cable, air distribution unit, air mixing flap, control panel, climatisation, commande dure, câble, volet de mixage, توزيع هواء، بكر التكييف ثقيل، سلك البكر، بوابة الهواء، لوحة التحكم، تكييف",
+      "page_number": 688,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 10: CONTROLS STIFF - Passenger compartment faults)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 10 - CONTROLS STIFF / Passenger compartment faults\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\nCheck the routing of the control cable, remove any restrictions:\n- kinking,\n- cable restricted by plastic clips.\nReplace the cable if necessary.\nDoes the fault persist?\n- no -> End of fault finding.\n- yes -> Release the cable from the side of the assembly and check the stiffness of each component by hand - control knob and flap control on the air distribution unit (air mixing or distribution). Is this correct?\n  - no -> Replace the control panel or repair the moving parts of the flap or replace the air distribution unit.\n  - yes -> Replace the flap control cable.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page for Chart 10 (CONTROLS STIFF / Passenger compartment faults) with a shaded NOTE box at top, double-bordered starting step box, decision arrows ('yes' downward, 'no' rightward), and bottom AFTER REPAIR banner. Document code e64640.1. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1, A1, A3, B1, B3",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 11, recycling flap, recycling motor, wiper motor, intermediate unit, control panel, fuses, volet de recyclage, moteur de recyclage, بوابة إعادة التدوير، موتور الهواية، فيشة، فيوزات، لوحة التحكم، تكييف",
+      "page_number": 689,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 11: THE RECYCLING FLAP DOES NOT OPERATE)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 11 - THE RECYCLING FLAP DOES NOT OPERATE\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\nCheck the fuses. Repair if necessary. If the fault persists\n-> Ignition on, check on the recycling motor connector (near to wiper motor) :\n- air recycling requested:\n  A1: + 12 V\n  A3: earth\n  B3: 0 V\n- air recycling not requested:\n  A1: + 12 V\n  A3: earth\n  B3: + 12 V\nIs this correct?\n- no -> Check the insulation and the continuity of the line. Repair if necessary. If the fault persists -> Replace the control panel\n- yes -> Remove the intermediate unit, check on the recycling motor connector (near to recycling motor), ignition on:\n- air recycling requested:\n  A1: + 12 V\n  A3: earth\n  B1: + 12 V\n  B3: 0 V\n- air recycling not requested:\n  A1: + 12 V\n  A3: earth\n  B1: + 12 V\n  B3: + 12 V\nIs this correct?\n- no -> Repair the wiring\n- yes -> (Exit A)\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page for Chart 11 (THE RECYCLING FLAP DOES NOT OPERATE). Contains shaded NOTE box, double-bordered initial fuse check box, two voltage/earth test boxes listing connector tracks A1, A3, B1, B3 under recycling requested / not requested conditions, branching via 'no' and 'yes' arrows to exit circle A, plus bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or electrical schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 11, recycling flap, flap control gears, recycling flap motor, jammed flap, volet de recyclage, engrenages, موتور بوابة الهواية، تروس البوابة، تكييف",
+      "page_number": 690,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 11 CONT)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 11 CONT\n\n(Entry A) -> Check the flap control gears are in good condition and the flap is not jammed. Repair if necessary. Does the fault persist?\n- no -> End of fault finding.\n- yes -> Replace the recycling flap motor\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Continuation diagnostic flowchart page for Chart 11 CONT starting from circle A, with a single decision box leading via 'no' to End of fault finding and via 'yes' to Replace the recycling flap motor, plus bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 12, no cold air, compressor clutch, mixing flap, distribution unit, pressure gauges, expansion valve, refrigerant 134A, R134a, compressor, pas de froid, embrayage compresseur, détendeur, réfrigérant, كمبريسور تكييف، كلاتش الكمبريسور، بلف التمدد، اكسبانشن، فريون 134A، مفيش سقوعة، تكييف مش بيسقع",
+      "page_number": 691,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 12: AIR CONDITIONING FAULTS - No cold air)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 12 - AIR CONDITIONING FAULTS / No cold air\n\nNOTE: Non-regulated air conditioning. The passenger compartment fan operates.\n\nDoes the compressor clutch operate?\n- no -> (Exit A)\n- yes -> Visually check that moving the heating control causes the mixing flap to move. Does the flap move?\n  - no -> See Chart 1.\n  - yes -> Visually check on the distribution unit that the mixing flap moves as far as it should. Adjust if necessary. Does the fault persist?\n    - no -> End of fault finding.\n    - yes -> Connect the pressure gauges (high and low pressure) and check the pressures at idle speed with the air conditioning running, fan on maximum recycling. If low pressure = high pressure the expansion valve is fully open or low pressure ≤ 0 the expansion valve is closed. If one of these two results is obtained, replace the expansion valve and replace the refrigerant fluid.\n    Note : Do not use the inspection window since with refrigerant 134A, bubbles will always be seen, especially for temperatures > 30°C.\n    After repair, does the fault persist?\n      - no -> End of fault finding.\n      - yes -> Replace the compressor\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page for Chart 12 (AIR CONDITIONING FAULTS / No cold air). Shaded NOTE header followed by 4 vertical decision boxes testing compressor clutch operation, mixing flap movement, mixing flap travel adjustment, and high/low pressure gauge diagnostics (noting refrigerant 134A bubbles > 30°C), leading to compressor replacement or exit circle A. Bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 12, fuses, passenger compartment connection unit, compressor clutch, resistance 3.2 ohms, compressor earth, + 12 V, fusibles, unité de connexion habitacle, résistance embrayage compresseur, فيوزات، علبة فيوزات داخلية، كلاتش الكمبريسور، مقاومة الكلاتش، أرضي الكمبريسور، تكييف",
+      "page_number": 692,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 12 CONT)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 12 CONT\n\n(Entry A) -> Check the fuses in the passenger compartment connection unit, replace them if necessary. Does the fault persist?\n- no -> End of fault finding.\n- yes -> Run the engine at idle speed. Air conditioning on, fan at maximum recycling, check the + 12 volts feed to the compressor. Is there + 12 volts ?\n  - no -> See Chart 12 A.\n  - yes -> Check the resistance of the compressor clutch (R = 3.2 ± 0.5 ohms) and the compressor earth. Replace the compressor clutch if necessary.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Continuation diagnostic flowchart page for Chart 12 CONT starting from entry circle A, with decision boxes for passenger compartment connection unit fuses, + 12 V feed to the compressor, and compressor clutch resistance check (R = 3.2 ± 0.5 ohms) and earth check. Bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1, 164, A1, A3, A4, A6, B1, B4, B5, B6, B7",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 12A, no cold air, control panel, injection authorised, automatic transmission, DP0, trifunction pressostat, connection 164, + 12 V Acc, tableau de commande, pressostat trifonction, BVA, لوحة التكييف، بريسوستات ثلاثي، حساس ضغط التكييف، فتيس أوتوماتيك، كمبيوتر حقن، فيشة، ضفيرة",
+      "page_number": 693,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 12A: AIR CONDITIONING FAULTS - No cold air)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 12A - AIR CONDITIONING FAULTS / No cold air\n\nNOTE: Non-regulated air conditioning. The passenger compartment fan operates.\n\nEngine idling, air conditioning running, fan on position 6. Check on the air conditioning control panel.\nB4 ---> + 12 V (air conditioning running)\nIs there + 12 V ?\n- no -> Check for:\n  - + 12 V Acc on A3 and A4\n  - earth on A1 and B7\n  Repair the lines if necessary. If the fault persists -> Replace the control panel\n- yes -> Under the same test conditions, check on the air conditioning control panel:\n  B5 ---> 0 V (injection authorised)\n  B6 ---> + 12 V (automatic transmission authorised if present)\n  Is the required information present?\n  - no -> Check the faulty line (insulation and continuity). See prevention programming. Refer to fault finding for the component at fault (injection, automatic transmission).\n  - yes -> Engine idling. Air conditioning running, fan on maximum recycling. Check on track A6 of the control panel connector (connected) for + 12 volts. Is there + 12 volts ?\n    - no -> See Chart 12 B.\n    - yes -> Check for + 12 volts on track A1 of the trifunction pressostat connector. Is there + 12 volts ?\n      - yes -> (Exit A)\n      - no -> Repair the wiring between tracks:\n        - A1 pressostat -> B1 connector for connection 164.\n        - B1 connector for connection 164 -> B7 control panel black connector.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page for Chart 12A (AIR CONDITIONING FAULTS / No cold air). Contains shaded NOTE box and 4 vertical test blocks detailing control panel pin checks (A1, A3, A4, A6, B4, B5, B6, B7), injection/automatic transmission authorisation signals, trifunction pressostat track A1, and connection 164 track B1, leading to exit circle A or Chart 12 B. Bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or electrical schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1, A1, C1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 12A, trifunction pressostat, shunt, compressor clutch, filling valve, refrigerant pressure, 5 and 7 bars, pressostat trifonction, charge réfrigérant, بريسوستات، كوبري، كلاتش الكمبريسور، بلف شحن، ضغط الفريون، شحن فريون، تكييف",
+      "page_number": 694,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 12A CONT)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 12A CONT\n\n(Entry A) -> Shunt the trifunction pressostat between tracks A1 and C1 and check the compressor operates. Does the compressor clutch engage?\n- no -> Check the wiring between track C1 on the pressostat and the compressor connector.\n- yes -> Press on a filling valve to check there is refrigerant in the circuit.\n  Note : Engine stationary and cold, the pressure gauges should show between 5 and 7 bars high and low pressure for a workshop temperature of 20/25°C.\n  Is this correct?\n  - no -> Replace the refrigerant fluid.\n  - yes -> Replace the trifunction pressostat\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Continuation diagnostic flowchart page for Chart 12A CONT starting from entry circle A, showing two decision boxes: shunting trifunction pressostat tracks A1 and C1 to test compressor clutch engagement, and checking static refrigerant pressure (5 to 7 bars at 20/25°C). Bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1, 1, 2, A3, A4, A9, B7",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 12B, no cold air, evaporator sensor, black sensor connector, control panel connector, + 12 V Acc, earth, sonde évaporateur, tableau de commande, حساس التلاجة، حساس المبخر، فيشة سوداء، لوحة التكييف، تكييف",
+      "page_number": 695,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 12B: AIR CONDITIONING FAULTS - No cold air)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 12B - AIR CONDITIONING FAULTS / No cold air\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\nCheck the evaporator sensor. Is this correct?\n- no -> Replace the evaporator sensor\n- yes -> Check the wiring continuity between tracks:\n  Black sensor connector:\n    1 ---> A9 (Control panel connector)\n    2 ---> B7 and earth (Control panel connector)\n  Repair if necessary. Does the fault persist?\n  - no -> End of fault finding.\n  - yes -> Check the control panel feeds.\n    Control panel connector:\n      A3 ---> + 12 V Acc\n      A4 ---> + 12 V Acc\n      B7 ---> earth\n    Repair if necessary. Does the fault persist?\n    - no -> End of fault finding.\n    - yes -> Replace the control panel\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page for Chart 12B (AIR CONDITIONING FAULTS / No cold air). Shaded NOTE header followed by three decision steps with curly-braced pin mapping blocks: black evaporator sensor connector (pins 1, 2) to control panel connector (tracks A9, B7/earth), and control panel power/earth feeds (A3, A4, B7). Bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or electrical schematics."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1, 411",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 13, too much cold air, fan running, pressostat 411, 19 bars, 14 / 19 bars, 92°C, evaporator sensor resistance, recycling flap, mixing flap, trop de froid, pressostat, sonde évaporateur, تكييف بيسقع زيادة، تلاجة بتتلج، حساس المبخر، بريسوستات 411، مروحة التبريد، بوابة التدوير، بوابة الخلط",
+      "page_number": 696,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 13: AIR CONDITIONING FAULTS - Too much cold air)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 13 - AIR CONDITIONING FAULTS / Too much cold air\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\nDoes the compressor operate?\n- no -> (Exit A)\n- yes -> Is the fan still running? (normal if high pressure ≥ 19 bars ± 1.5 or engine coolant temperature ≥ 92°C)\n  - yes -> Connect the pressure gauges and measure the pressostat pressure values (411). High pressure 14 / 19 bars ± 1.5. Replace the pressostat if necessary.\n  - no -> Check the resistance of the evaporator sensor. Note : If the sensor is below the minimum tolerance, the compressor will operate very late. Replace the sensor if necessary. Does the fault persist?\n    - no -> End of fault finding.\n    - yes -> Check the recycling flap is not jammed in the recycling position. Move the recycling flap control knob and check to see the flap moves. Does the flap move?\n      - no -> Chart 11 - the recycling flap does not operate.\n      - yes -> Check that the mixing flap moves when the heating knob is moved. Does the flap move?\n        - no -> Chart 1 - air distribution fault.\n        - yes -> (Exit B)\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page for Chart 13 (AIR CONDITIONING FAULTS / Too much cold air). Shaded NOTE header followed by five stacked decision boxes checking compressor operation, cooling fan operation against high pressure (≥ 19 bars ± 1.5) and coolant temp (≥ 92°C), pressostat (411) values (14 / 19 bars ± 1.5), evaporator sensor resistance, recycling flap movement, and mixing flap movement, branching to Chart 11, Chart 1, exit A, or exit B. Bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 13, evaporator sensor, control panel, distribution unit, adjust cable, sonde évaporateur, tableau de commande, réglage câble, حساس المبخر، حساس التلاجة، لوحة التكييف، ضبط السلك، بوابة التوزيع، تكييف",
+      "page_number": 697,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 13 CONT)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 13 CONT\n\n(Entry A) -> Disconnect the evaporator sensor. Does the compressor stop operating?\n- no -> Replace the control panel.\n- yes -> Check the resistance of the evaporator sensor (see chapter 62). Is this correct?\n  - no -> Replace the evaporator sensor.\n  - yes -> Replace the control panel.\n\n(Entry B) -> Visually check on the distribution unit that the flap moves as far as it should. Is this correct?\n- no -> Adjust the cable.\n- yes -> Replace the control panel.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Continuation diagnostic flowchart page for Chart 13 CONT containing two independent flowchart branches starting from entry circles A (evaporator sensor disconnection and resistance test) and B (visual check of flap travel on the distribution unit). Bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "e64640.1, 408",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, fault chart, Chart 14, lack of efficiency, compressor belt tension, clutch clearance, evaporator sensor 408, recycling flap, mixing flap, air flow fault, manque d'efficacité, courroie compresseur, sonde 408, ضعف تبريد، تكييف ضعيف، سير الكمبريسور، خلوص الكلاتش، حساس 408، بوابة الهواية، ضعف هوا التكييف",
+      "page_number": 698,
+      "section_title": "AIR CONDITIONING Fault finding - Fault charts (Chart 14: AIR CONDITIONING FAULT - Lack of efficiency)",
+      "transcribed_text": "AIR CONDITIONING\nFault finding - Fault charts\nSection 62\nChart 14 - AIR CONDITIONING FAULT / Lack of efficiency\n\nNOTE: Before any operation is carried out, ensure the customer is using the air conditioning system correctly. Non-regulated air conditioning.\n\nAir conditioning running, fan on maximum recycling, engine idling. Does the compressor operate?\n- no -> See Chart 14A.\n- yes -> Check the tension of the compressor belt, the clutch clearance and its condition (slip may be a possible cause of the fault). Retension the belt or replace the compressor clutch. Does the fault persist?\n  - no -> End of fault finding.\n  - yes -> Check the resistance of the evaporator sensor 408 (*). Replace the sensor if necessary. Does the fault persist?\n    - no -> End of fault finding.\n    - yes -> Ensure the recycling flap is in the recycling position when the air conditioning is operating in recycling mode. Is this correct?\n      - no -> The recycling flap does not operate Chart 11.\n      - yes -> Check the mixing flap moves as far as it should. Adjust the cable if necessary. Does the fault persist?\n        - no -> End of fault finding.\n        - yes -> Is there an air flow fault?\n          - no -> (Exit A)\n          - yes -> See Chart 2 air flow fault or passenger compartment fan fault Chart 9.\n\nAFTER REPAIR: Check all components which have been disconnected are correctly reconnected. Check the system operates correctly.\nDocument ref: e64640.1",
+      "visual_description": "Diagnostic fault-finding flowchart page for Chart 14 (AIR CONDITIONING FAULT / Lack of efficiency). Shaded NOTE header followed by six vertical decision boxes checking compressor operation, compressor belt tension and clutch clearance/slip, evaporator sensor 408 resistance, recycling flap position, mixing flap travel, and air flow faults (referencing Chart 14A, Chart 11, Chart 2, Chart 9, and exit circle A). Bottom AFTER REPAIR banner and code e64640.1. No mechanical illustrations or wiring diagrams."
+    }
+  ]
+}

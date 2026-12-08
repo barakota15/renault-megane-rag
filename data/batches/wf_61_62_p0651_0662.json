@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_61_62_p0651_0662",
+  "chapter_or_system": "HVAC / Air Conditioning",
+  "notes": "Visual agent ingestion: Heating & Air Conditioning (HVAC / Compressor / Blower) (p.651-662)",
+  "pages": [
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98478R, 98479R, 98480R, G, H",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "particle filter, cabin filter, pollen filter, air inlet grille, scuttle, replacement, filtre à particules, filtre d'habitacle, grille d'auvent, فلتر تكييف, فلتر هواء كابينة, شبكة المساحات, تكييف, ميجان 1",
+      "page_number": 651,
+      "section_title": "HEATING - Particle filter (61)",
+      "transcribed_text": "HEATING Particle filter 61\n\nREPLACEMENT\nRefer to the vehicle's Warranty and Servicing booklet.\n\nREMOVAL\nOpen the bonnet.\nRemove the air inlet grille by releasing the two clips (G).\nRemove the cover by lifting at the end (H).\nRemove the particle filter by pulling on the foam seal.\n\nREFITTING\nEnsure the cover is correctly clipped into position.",
+      "visual_description": "Three technical illustrations of the passenger-side scuttle / engine bay corner: 98478R shows releasing the two clips (G) on the air inlet grille; 98479R shows lifting the particle filter cover at end (H); 98480R uses two upward arrows to show pulling out the cabin particle filter by its foam seal."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99069R, 99068R, 99067R, A, B, C, E",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating fan, blower motor, basic ventilation, rain guard, scuttle panel, motoventilateur, pulseur d'air, ventilation de base, مروحة تكييف, بلاور, طرمبة هواء, فيشة مروحة, تكييف, ضفيرة",
+      "page_number": 652,
+      "section_title": "HEATING - Fan (61)",
+      "transcribed_text": "HEATING Fan 61\n\nBASIC VENTILATION VERSION\n\nREMOVAL\nThe fan is removed after having removed the upper scuttle panel seal, the external air inlet grille and the windscreen wiper arms.\nDisconnect the battery.\nRemove the feed connectors (A) and the mounting bolt (B).\nRemove the rain guard, mountings (C).\nRemove the mounting bolt (E).\nRemove the fan unit as shown in the diagram.\n\nREFITTING\nCheck the condition of the seal.\nRefitting is the reverse of removal.",
+      "visual_description": "Three line-art views of the scuttle bay for the basic ventilation version: 99069R highlights the electrical feed connectors (A) and mounting bolt (B) on the blower housing; 99068R points to the three mounting points (C) of the rain guard; 99067R shows removing mounting bolt (E) and sliding the blower fan unit outward along the arrow."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98821R, 98820R, A, B, C, D, E, E7J, K7M, F3R, F8Q",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating fan, blower motor, air recycling, scuttle panel chamber, intermediate unit, E7J, K7M, F3R, F8Q, recyclage d'air, pulseur, tablier, مروحة تكييف, بلاور, بوابة تدوير الهواء, صدر العربية, تكييف, ضفيرة",
+      "page_number": 653,
+      "section_title": "HEATING - Fan (61)",
+      "transcribed_text": "HEATING Fan 61\n\nAIR RECYCLING VERSION\n\nREMOVAL\nThe fan is removed after having removed the upper scuttle panel seal, the external air inlet grille and the windscreen wiper arms.\nDisconnect the battery.\nRemove the battery on versions with an F8Q engine and air conditioning versions.\nRemove the feed connectors (A) and the mounting bolt (B).\nLift the nose of the intermediate unit to release the seal from the plate.\n\nRemove:\n– the acoustic tie rod between the shock absorber turrets,\n– the ignition power module,\n– the four bolts mounting the heat shield on the bulkhead end,\n– the five bolts (C) of the scuttle panel chamber. The bolt located behind the heat shield should be removed first.\n\nSPECIAL NOTES\n\nE7J engine\nRemove the air filter.\nProtect the inlet opening.\nRelease the air filter from the top of the engine.\n\nK7M engine\nRemove the throttle body, 4 bolts + connections.\nRemove the air filter from its position.\nRelease the throttle body from the top of the engine.\n\nF3R engine\nRemove the accelerator cable mounting, 2 bolts + switches (D).\n\nF8Q engine\nRemove the mounting bracket for the breather pipe.\nRemove the mounting plate for the preheating unit.\nUnclip the solenoid valve connectors.\nRemove the solenoid valve pipe.",
+      "visual_description": "Two technical drawings for the air recycling fan version: 98821R shows the feed connectors (A) and mounting bolt (B) near the wiper/scuttle corner; 98820R shows the engine bay bulkhead area with scuttle panel chamber bolts (C), F3R accelerator cable mounting and switches (D), and upper bracket area (E)."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98480R1, 98819R, 98818R, E, F, G, H",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heating fan, blower motor, intermediate unit, rain guard, centring dowel, boitier intermediaire, pulseur, pion de centrage, بلاور, مروحة تكييف, وحدة وسطى, خابور سنترة, تكييف",
+      "page_number": 654,
+      "section_title": "HEATING - Fan (61)",
+      "transcribed_text": "HEATING Fan 61\n\nALL TYPES\nRemove the rain guard from the intermediate unit, 2 bolts (F).\nRemove the bolts from the intermediate unit assembly, 2 bolts (E).\nRemove the intermediate unit after releasing the two fan assembly centring dowels.\nRemove the fan mountings (bolts (G)).\nRelease the fan assembly cable.\n\nREFITTING\nCheck the position of the seals.\nPosition the fan assembly on centring dowel (H) then tighten the 2 bolts (G).",
+      "visual_description": "Three scuttle bay illustrations: 98480R1 points to the 2 rain guard bolts (F) on the intermediate unit; 98819R shows the 2 fan mounting bolts (G) around the oval blower opening; 98818R shows the centring dowel (H) inside the bulkhead opening for aligning the fan assembly."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99210R, 99209R, A, B, C",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "fan assembly, blower motor, micromotor, recycling flap, external air, motor gear, flap gear, micromoteur, volet de recyclage, moto-ventilateur, بلاور, ماتور بوابة التكييف, تدوير الهواء, فيشة بلاور, ترس البوابة",
+      "page_number": 655,
+      "section_title": "HEATING - Fan (61)",
+      "transcribed_text": "HEATING Fan 61\n\nFAN ASSEMBLY\n\nREMOVAL\nSet the system to the external air position.\nThe fan assembly is removed after removing:\n– the upper scuttle panel seal,\n– the external air inlet grille and the windscreen wiper arms.\nDisconnect the battery.\nRemove the intermediate unit.\nRelease the fan assembly.\nDisconnect the feed connector (A).\nRemove the micromotor, 2 bolts (B).\n\nREFITTING\nSet the flap to the external air position.\nEngage the motor gear and the flap gear to block the flap in position.\nTighten the 2 bolts (B) and reconnect the connector (A).\nCheck the condition of the seal.\nIMPORTANT : check the system operates correctly by ensuring that lug (C) on the gear on the flap is correctly positioned in the opening on the motor gear.",
+      "visual_description": "Two component views of the removed fan assembly: 99210R shows the motor underside with the wiring harness and feed connector (A); 99209R shows the air recycling flap housing with the two micromotor mounting bolts (B) and the alignment lug (C) where the flap gear engages the motor gear."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98816R, E, F",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "heater radiator, heater matrix, heater core, air distribution unit, retaining clips, radiateur de chauffage, boitier de repartition, سربنتينة السخن, رادياتير الدفاية, تكييف, كلبسات, وحدة التوزيع",
+      "page_number": 656,
+      "section_title": "HEATING - Radiator (61)",
+      "transcribed_text": "HEATING Radiator 61\n\nREMOVAL\nThe heater radiator is removed after removing the air distribution unit.\nSeparate the 4 retaining clips (E) and extract the radiator by pulling it in the direction shown.\nTo facilitate removal, hold the radiator and push on the distribution unit to begin with.\nNOTE : take care not to damage the radiator fins.\n\nREFITTING\nEnsure the 4 clips are correctly connected.\nFit the 2 mounting bolts (F) to the body of the fan unit if the clips have broken.",
+      "visual_description": "Technical diagram 98816R of the heater core seated inside the air distribution unit, calling out the 4 retaining clips (E), the 2 fallback mounting bolt points (F), and an arrow indicating the sideways extraction direction of the heater radiator."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "PRG57.1, 98718R3, 98443S, FACOM D115, 1, 2",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "distribution unit, dashboard removal, steering wheel, airbag, rotary switch, clock spring, horn, FACOM D115, planche de bord, volant, coussin gonflable, contacteur tournant, طبلوه, طارة الدركسيون, ايرباج, شريط الايرباج, كلاكس, وحدة توزيع الهواء",
+      "page_number": 657,
+      "section_title": "HEATING - Distribution unit (61)",
+      "transcribed_text": "HEATING Distribution unit 61\n\nThe dashboard must be removed to remove the distribution unit.\n\nREMOVAL OF THE STEERING WHEEL WITH AIRBAG\nDisconnect the battery.\nRemove the airbag cushion by the two bolts located behind the steering wheel and disconnect the white connector (1).\nDisconnect the horn connector (2).\nImmobilise the rotary switch under the steering wheel using adhesive tape.\nRemove:\n– the rotary switch connectors (airbag and cruise control, if fitted),\n– the steering wheel bolt (renew it),\n– the steering wheel, after noting its position in relation to the steering column for refitting.\nIMPORTANT: keep the airbag pyrotechnic systems and the pretensioners away from all heat sources and flames: risk of triggering.\n\nREMOVING THE STEERING WHEEL (WITHOUT AIRBAG)\nRemove the horn from the steering wheel using tool FACOM D115.",
+      "visual_description": "Three illustrations: PRG57.1 shows an exploded overview of the dashboard assembly; 98718R3 shows the rear of the removed airbag cushion with white airbag connector (1) and horn connector (2); 98443S shows levering off the horn pad on a non-airbag steering wheel with special curved tool FACOM D115 while warning against using a flat screwdriver."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98839S, 98841R, 98861R, 98843R, A, B, C",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "distribution unit, dashboard removal, centre console, gear lever gaiter, steering column cowling, horn, console centrale, soufflet de levier de vitesses, demi-coquille, كونسول الوسط, طارة الدركسيون, كفر الدركسيون, عصاية الفتيس, طفاية خلفية",
+      "page_number": 658,
+      "section_title": "HEATING - Distribution unit (61)",
+      "transcribed_text": "HEATING Distribution unit 61\n\nDisconnect the horn assembly and remove it.\nRemove the steering wheel nut.\n\nREMOVING THE CONSOLE\nRemove:\n– the rear ashtray,\n– the nut (A).\nUnclip the gear lever gaiter.\nRemove the three bolts (B).\nRemove the half-cowling under the steering wheel by the three bolts (C).",
+      "visual_description": "Four illustrations: 98839S shows the detached horn pad on a non-airbag steering wheel; 98841R shows the front centre console with the gear lever gaiter unclipped to access three bolts (B); 98861R shows the rear console opening with rear ashtray removed to access nut (A); 98843R shows the underside of the steering column lower half-cowling with three bolts (C)."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98844R, 98842R, 97274R1, D, E, F",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "distribution unit, dashboard removal, steering column cover, half-cowling, control stalk assembly, rotary switch, comodos, contacteur tournant, demi-coquille superieure, دراعات النور والمساحات, كفر الدركسيون, شريط الايرباج, فيشة",
+      "page_number": 659,
+      "section_title": "HEATING - Distribution unit (61)",
+      "transcribed_text": "HEATING Distribution unit 61\n\nRemove the lower steering wheel cover, 2 bolts (D).\nRemove the upper half-cowling, 2 bolts (E).\nSlacken bolt (F) so that the control stalk assembly can be removed.\nDisconnect the connectors.",
+      "visual_description": "Three steering column disassembly views: 98844R points to the 2 bolts (D) of the lower steering wheel/column cover; 98842R points to the 2 bolts (E) of the upper half-cowling; 97274R1 shows the steering column rotary switch and control stalk collar with clamp bolt (F) at the bottom."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98845R, 98735R1, 98846R, 98847R, A, G, H, I",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "distribution unit, upper dashboard, loudspeaker grille, instrument panel, instrument cluster, tableau de bord, grille haut-parleur, porte-instruments, طبلوه علوي, عدادات, تابلوه, سماعات, فيشة العدادات",
+      "page_number": 660,
+      "section_title": "HEATING - Distribution unit (61)",
+      "transcribed_text": "HEATING Distribution unit 61\n\nREMOVING THE UPPER PART OF THE DASHBOARD\nRemove the loudspeaker grilles, then the upper mounting bolts (G).\nUnclip part (A), lifting by hand, then pull the assembly towards you.\nRemove the instrument panel, three bolts (H).\nDisconnect the instrument panel. Take care to retain and reposition the small rubber pieces (I).",
+      "visual_description": "Four illustrations for upper dashboard and cluster removal: 98845R shows the upper mounting bolt (G) under the corner loudspeaker grille; 98735R1 shows the complete upper dashboard pad with unclipping edge (A); 98846R indicates the three mounting bolts (H) securing the instrument panel; 98847R shows the rear of the instrument cluster with wiring connectors and small rubber isolator pieces (I)."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98848R, 98857R, 98857-1R, 98849R, J, K, L, M",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "distribution unit, clock, ashtray, heating control panel, headlight adjustment unit, connectors, montre, cendrier, tableau de commande chauffage, correcteur de projecteurs, لوحة تحكم التكييف, ساعة الطبلوه, طفاية, مفتاح تعديل الفوانيس, فيش",
+      "page_number": 661,
+      "section_title": "HEATING - Distribution unit (61)",
+      "transcribed_text": "HEATING Distribution unit 61\n\nRemove the clock, three bolts (J).\nDisconnect the connectors.\nRemove the ashtray mounting, 2 bolts (K).\nRemove the front of the heating control panel, 2 bolts (L).\nDisconnect the control connectors.\nRemove the headlight adjustment unit mounting, two bolts (M).\nDisconnect the connector.",
+      "visual_description": "Four interior disassembly diagrams: 98848R shows the central clock/display housing with three bolts (J); 98857R shows the 2 ashtray mounting bolts (K); 98857-1R shows the 2 lower bolts (L) of the heating control panel front; 98849R shows the 2 bolts (M) of the headlight adjustment and fuse access panel on the driver's lower dashboard."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99784S, 99783S, 98857-2R, 98850R, N, O",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "distribution unit, dashboard mountings, console inner cover, heating duct, steering column sleeve, conduit de chauffage, colonne de direction, groupe de chauffage, خرطوم هواء, دكت التكييف, مسامير تثبيت الطبلوه, عمود الدركسيون, وحدة التكييف",
+      "page_number": 662,
+      "section_title": "HEATING - Distribution unit (61)",
+      "transcribed_text": "HEATING Distribution unit 61\n\nRemove the inner cover of the console, four clips.\nRemove the heating duct.\nRemove the dashboard mountings on the heating assembly, two bolts (N).\nRemove the dashboard mountings on the steering column sleeve , two bolts (O).",
+      "visual_description": "Four illustrations for final dashboard unbolting: 99784S shows the console inner trim cover with four clip locations; 99783S shows the Y-shaped lower heating air duct; 98857-2R points to two dashboard mounting bolts (N) attached to the heating assembly behind the control panel opening; 98850R points to two dashboard mounting bolts (O) on the steering column sleeve behind the instrument cluster opening."
+    }
+  ]
+}

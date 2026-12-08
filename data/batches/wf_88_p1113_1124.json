@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_88_p1113_1124",
+  "chapter_or_system": "Wiring / Electrical",
+  "notes": "Visual agent ingestion: Wiring Schematics (Heated Screen, Mirrors, Airbags & Pretensioners) (p.1113-1124)",
+  "pages": [
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "210, 240, NO, BE, +AVC, PRD98859, 98886S1, C",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "external rear view mirror, external temperature sensor, ohmmeter check, resistance table, clock 210, passenger mirror 240, -40°C, +80°C, wiring diagram, rétroviseur extérieur, sonde température extérieure, montre, مراية جانبية, حساس حرارة خارجي, ساعة تابلوه, ضفيرة, فيشة, مقاومة",
+      "page_number": 1113,
+      "section_title": "WIRING External rear view mirror (88)",
+      "transcribed_text": "The sensor is checked using an ohmmeter between tracks 3 and 4 of connector (C) on the mirror side.\n\nTo reach mirror connector (C) :\n- unclip the inner lining with care,\n- unclip the connector foam cover.\n\nThe correct values are:\nApproximate environment temperature (°C) | Sensor electrical resistance (ohms) Minimum | Maximum\nbetween 0 and 5 | 5400 | 6200\nbetween 6 and 10 | 4400 | 5400\nbetween 11 and 15 | 3700 | 4400\nbetween 16 and 20 | 3000 | 3700\nbetween 21 and 25 | 2500 | 3000\nbetween 26 and 30 | 2100 | 2500\nbetween 31 and 35 | 1700 | 2100\nbetween 36 and 40 | 1450 | 1700\n\nOPERATING FAULTS\n• The external temperature display shows - 40°C : the sensor is disconnected or the wiring is broken.\n• The external temperature display shows + 80°C : the sensor or its wiring is in short circuit.\n• The external temperature sensor shows an incorrect value: replace the sensor.\n\nDIAGRAM\n+ AVC  + before ignition\n210    Clock\n240    Passenger electric rear view mirror\n(Diagram ref: PRD98859)",
+      "visual_description": "Left illustration (ref 98886S1): Interior view of the front passenger door mirror triangle with the inner trim lining unclipped, showing mirror mounting fasteners and connector (C) wrapped in a foam cover. Bottom-left: Table of external temperature sensor resistance ranges in ohms from 0°C to 40°C. Right schematic (ref PRD98859): Electrical diagram showing +AVC (+ before ignition) feeding component 210 (Clock, black connector NO, displaying 17:05 and 25°, pins B1, B2, A1, A2, A3, B3, with two internal indicator/backlight bulbs and resistor; B2 connected to earth, A3 and B3 marked with input/output arrows). Pins A1 and A2 of 210 connect directly to pins 4 and 3 of component 240 (Passenger electric rear view mirror, blue connector BE), which lead to the internal temperature sensor T. Component 240 also shows two mirror adjustment motors M across pins 7, 6, and 8, and a heating/defrost resistor across pins 10 and 1, with pin 1 connected to earth."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "98888S, 98887S, Technical Note 8039",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "external rear view mirror, replacing the sensor, mirror shell, heat shrink sleeving, Technical Note 8039, sonde température extérieure, coquille rétroviseur, حساس حرارة المراية, فك غطا المراية, مكرونة حرارية",
+      "page_number": 1114,
+      "section_title": "WIRING External rear view mirror (88)",
+      "transcribed_text": "REPLACING THE SENSOR\n\nUnclip the mirror shell.\n\nRemove the sensor from its housing.\n\nCut the feed wires for the sensor after marking them.\n\nReplace the sensor and connect the wires using heat shrink sleeving (refer to Technical Note 8039 for information on using the sleeving).",
+      "visual_description": "Top illustration (ref 98888S): Exterior view of the external rear view mirror with the outer shell unclipped and pulled back (arrows indicating retaining clip locations on the shell) to reveal the internal mirror mechanism and wiring. Bottom illustration (ref 98887S): Underside view of the mirror assembly housing showing the external temperature sensor removed from/seated in its lower housing recess and its wire routing inside the mirror base."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "PLIP, section 82",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "infrared remote control, PLIP, changing code, engine immobiliser, resynchronisation, roof console, infrared receiver, ultrasound sensors, passenger compartment connection unit, télécommande infrarouge, antidémarrage, سنتر لوك, ريموت المفتاح, إيموبيلايزر, ريسيفر السقف, كود متغير",
+      "page_number": 1115,
+      "section_title": "WIRING Infrared remote control (PLIP) (88)",
+      "transcribed_text": "GENERAL\nThese vehicles are fitted with a remote control with changing infrared code (PLIP) (vehicle with or without engine immobiliser).\nThis system avoids copying of the infrared code which could lead to the doors being opened or the vehicle being stolen (for vehicles fitted with an engine immobiliser).\nThe code from one or other of the vehicle PLIPs will therefore be different each time the remote control is pressed (changing code).\nWhen replacing a PLIP, a resynchronisation procedure must therefore be carried out to reset the PLIPs to the passenger compartment connection unit (see section 82 PLIP engine immobiliser).\n\nDESCRIPTION\nThe infrared remote control (PLIP)\nThe infrared remote control (PLIP) is integral in the vehicle key.\nIt may be replaced independently of the key, by ordering it using the number in the key head (label).\nIn this case both PLIPs will require resynchronisation (see procedure in section 82).\n\nIMPORTANT: the infrared remote control will not operate if:\n- a neon walkman or a portable computer (with screen open) is operating in the vehicle,\n- there is a succession of PLIP commands close to each other (antiscanning),\n- I after ignition feed appears.\n\nThe infrared receiver\nThis is located in the roof console.\nIt receives the infrared code from the PLIP and transmits it to the passenger compartment connection unit.\nOn vehicles fitted with an alarm, the ultrasound sensors are part of the infrared receiver.\nThe infrared receiver (with or without ultrasound sensors) may be replaced independently of the PLIPs and the passenger compartment connection unit (it is not coded).",
+      "visual_description": "Two-column text-only page describing the changing-code infrared remote control (PLIP) system, key head replacement, interference/antiscanning conditions, and the roof-mounted infrared receiver / alarm ultrasound sensor module. No illustrations or wiring diagrams."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "PLIP, 99293R, 98924S, A, section 87",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "infrared remote control, PLIP, infrared receiver removal, roof console, connector pinout, ultrasound sensor, passenger compartment connection unit, decoder unit, UCH, section 87, récepteur infrarouge, boîtier d'interconnexion habitacle, وحدة UCH, فيشة ريسيفر السقف, علبة الفيوزات الداخلية",
+      "page_number": 1116,
+      "section_title": "WIRING Infrared remote control (PLIP) (88)",
+      "transcribed_text": "REMOVAL\nSlide mounting (A) towards the front of the vehicle.\nDisconnect the connector.\nRemove the assembly.\n\nCONNECTION\nTrack | Allocation\n1 | Ultrasound detection information\n2 | Ultrasound feed\n3 | Earth\n4 | Infrared receiver return\n5 | Infrared receiver feed\n6 | Not used\n\nThe passenger compartment connection unit\nThis unit includes most of the smaller computers including the decoder unit. It cannot be disassembled.\nIt is located on the left hand side under the dashboard.\nFor information on removing the unit, replacing it, fault finding and programming the unit, refer to section 87.",
+      "visual_description": "Top-left illustration (ref 99293R): View of the overhead roof console above the interior rear view mirror showing the infrared receiver / ultrasound unit and mounting cover (A), with dashed arrows showing sliding mounting (A) forward and pulling it down to remove. Bottom-left: 6-track connector pinout table for the infrared receiver / ultrasound unit. Right illustration (ref 98924S): View of the left-hand lower dashboard with the access flap open, showing the fuse block and the passenger compartment connection unit (decoder unit) mounted under the dashboard."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "MAB111975, 96310-1S, 98124S",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbags, seat belt pretensioners, frontal impact, driver airbag, passenger airbag, steering wheel, dashboard, coussins gonflables, prétensionneurs de ceinture, إيرباج, شدادات حزام الأمان, نظام الأمان",
+      "page_number": 1117,
+      "section_title": "WIRING Airbags and seat belt pretensioners (88)",
+      "transcribed_text": "A - GENERAL\n\nIMPORTANT: All operations on the airbag and pretensioner systems must be carried out by qualified, trained personnel.\n\nThere are 3 complementary safety systems to the seat belts.\nIn the event of a frontal impact of sufficiently high force, the computer managing these systems triggers:\n• The pretensioners which tighten the seat belts for the front seats, flattening them against the body.\n• The airbag cushion which inflates from the centre of the steering wheel to protect the driver's head.\n• The airbag module which inflates from the dashboard to protect the head of the front passenger.",
+      "visual_description": "Bottom-left diagram (ref MAB111975): Diagram of a seated front occupant wearing a seat belt with arrows showing the pretensioner retracting the buckle downward and pulling the shoulder/lap belt tight against the torso. Top-right diagram (ref 96310-1S): Side view of a driver in a frontal impact with the steering-wheel driver airbag cushion deployed against the head and torso. Bottom-right diagram (ref 98124S): Side view of a front passenger in a frontal impact with the dashboard passenger airbag cushion deployed."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "77 01 204 830, XR25, 92656S, K, L",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbag configurations, windscreen labels, 77 01 204 830, XR25 test kit, 30 track electronic unit, K line, L line, special tooling, pyrotechnic gas generators, valise XR25, ملصقات الإيرباج, جهاز كشف أعطال XR25, وحدة 30 طرف",
+      "page_number": 1118,
+      "section_title": "WIRING Airbags and seat belt pretensioners (88)",
+      "transcribed_text": "Various vehicle configurations are possible:\nVehicle equipped with:\n- Pretensioners only.\n- Pretensions and driver's airbag.\n- Pretensions and driver's airbag and passenger's airbag.\n\nNOTE:\n• A vehicle fitted with a driver's airbag may be identified by a label applied in the lower corner of the windscreen on the driver's side and the term \"Airbag\" in the centre of the steering wheel.\n• If a passenger airbag is fitted, a second label is applied in the lower corner of the windscreen on the passenger side and the term \"Airbag\" is marked on the dashboard on the passenger side (see passenger airbag chapter).\n\nIf the windscreen is replaced, remember to replace the labels showing that the vehicle is fitted with airbags.\nAll of these labels are available as a set under the Part Number: 77 01 204 830.\n\nB - SPECIAL TOOLING\nPRESENTATION\nXR25 Test kit\nWith the new 30 track electronic units complete with lines K and L, fault finding can be performed using the XR25 test kit (except for vehicles only fitted with pretensioners).\nThis allows computer faults or faulty system lines to be detected.\nNOTE: before each operation, an additional function allows the trigger lines to be de-activated to avoid any risk of triggering the pyrotechnic gas generators (see fault finding section).",
+      "visual_description": "Right illustration (ref 92656S): Technical drawing of the Renault XR25 diagnostic test kit open in its carrying case, showing the keypad/screen unit, diagnostic cable, and handheld probe/connector."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "Elé. 1288, XRBAG, PRD99498, 96833G, +APC, K, L, A, B, C, D, E",
+      "has_illustration": true,
+      "has_wiring_diagram": true,
+      "keywords": "XRBAG test kit, Elé. 1288, XRBAG 30 track adapter, bornier, ohmmeter warning, triggering lines, continuity check, +APC, K, L, valise XRBAG, adaptateur 30 voies, جهاز فحص الإيرباج, أداة Elé. 1288, تحذير الأفوميتر",
+      "page_number": 1119,
+      "section_title": "WIRING Airbags and seat belt pretensioners (88)",
+      "transcribed_text": "XRBAG TEST KIT (Elé. 1288)\nThis test kit is a specific tool which has been designed to test and carry out fault finding on airbag and seat belt pretensioner units.\nIt allows electrical measurements to be taken on the various lines of the system.\n\nIMPORTANT: measurements must not be taken on these system using an ohmmeter or another electrical measuring device: the operating current of the device may cause the systems to trigger (refer to \"Fault finding\" chapter).\n\nXRBAG 30 TRACK ADAPTER\nThis bornier is connected instead of and in the place of the electronic unit fitted with a unique 30 track connector.\nUsing the XRBAG, it allows all the triggering lines to be checked, the supply voltage to the electronic unit to be measured and the illumination of the airbag warning light on the instrument panel to be forced.\nTerminals also allow continuity checks to be carried out on the fault finding lines, the warning light and the supply to the electronic unit.",
+      "visual_description": "Top-left illustration (ref 96833G): Open carrying case for the XRBAG Test Kit (Elé. 1288) showing the test box, coiled harness adapters, and an inset detail of an adapter plug. Top-right schematic/diagram (ref PRD99498): Drawing of the XRBAG 30 track adapter (bornier) featuring five top test sockets labeled with an earth symbol, warning light symbol, +APC, L, and K, and five lower breakout cables labeled A, B, C, D, and E ending in multi-pin harness connectors."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XRBAG, Elé. 1287, 96832R",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "airbag dummy ignition module, XRBAG, destruction equipment, Elé. 1287, pyrotechnic gas generators, scrapping, module factice, outil destruction pyrotechnique, مقاومة وهمية للإيرباج, أداة تفجير الإيرباج Elé. 1287",
+      "page_number": 1120,
+      "section_title": "WIRING Airbags and seat belt pretensioners (88)",
+      "transcribed_text": "AIRBAG DUMMY IGNITION MODULE\nA dummy ignition module in a small red box is supplied with the XRBAG tool.\nIt has the same electrical specifications as a real ignition module and is used to replace the airbag cushion during fault finding to avoid discharge of the batteries when the unit is being removed from the vehicle, in the case of an \"autonomous\" airbag in the steering wheel.\nTwo dummy ignition modules are required for testing the passenger airbag.\nRefer to your After Sales Head Office for further information.\n\nDESTRUCTION EQUIPMENT\nIn order to avoid any risk of an accident the pyrotechnic gas generators for the airbags and pretensioners must be triggered before the vehicle or the part is scrapped.\n- Special tool Elé. 1287 MUST be used.\nRefer to the section \"Destruction procedure\" in the Airbag section.",
+      "visual_description": "Bottom illustration (ref 96832R): Technical drawing of the open carrying case for special tool Elé. 1287 (pyrotechnic destruction equipment), showing coiled firing leads with alligator clips and control dials/buttons on the case panel."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "98717S, 98716S, XR25, K, L, bargraph n° 14",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "central computer, airbag ECU, central console, tunnel, discharge wait time, 5 minutes, 2 seconds, tightening torque 0.4 daN.m, XR25 unlock, bargraph 14, arrow pointing forwards, calculateur airbag, console centrale, كنترول الإيرباج, كونسول وسطى, عزم ربط 0.4, فك قفل الكنترول",
+      "page_number": 1121,
+      "section_title": "WIRING Airbags and seat belt pretensioners (88)",
+      "transcribed_text": "C - CENTRAL COMPUTER\nThis is located on the tunnel in the central console.\n\nIMPORTANT\nBefore removing the computer:\n• Turn the ignition off.\n• Remove the fuse (see wiring diagram section \"Allocation of fuses\") and wait for 5 minutes for the reserve capacity in the computer to discharge for pretensioners only, otherwise with airbag(s), wait for 2 seconds for the computer to discharge automatically.\n• Disconnect the computer connector to avoid all risk of triggering the system.\n• Ensure that no one is in the passenger compartment during the complete operation on the computer.\n\nTo access the computer, remove the central console.\n\nIt contains:\n- an electro-mechanical safety sensor,\n- a decelerometer for the airbags,\n- an ignition circuit for the various pyrotechnic systems,\n- an energy reserve,\n- a circuit for fault finding and for storing detected faults,\n- a circuit for controlling the warning light on the instrument panel,\n- a K - L communications interfaces through the diagnostic socket.\n\nATTENTION :\n■ the computer must be replaced if the seat belt pretensioners and airbags have been triggered. Certain components lose their nominal specifications after the trigger energy has passed through them.\n■ when replacing a pretensioner and airbag computer, it must be unlocked with the XR25 test kit before it is operated (see fault finding section \"interpretation of bargraph n° 14\").\n\nIMPORTANT: When refitting the computer, it must be secured to the vehicle before the connectors are reconnected. The arrow on the computer must be pointing forwards (tightening torque 0.4 daN.m).",
+      "visual_description": "Bottom-left illustration (ref 98717S): Interior view of the centre floor tunnel behind the gear lever with the central console removed, showing the airbag/pretensioner central computer bolted onto the tunnel. Middle-right illustration (ref 98716S): Isometric drawing of the central computer module showing its front multi-pin connector socket, side mounting tabs, and an orientation arrow on top pointing toward the front of the vehicle."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "30 track connector, K, L",
+      "has_illustration": false,
+      "has_wiring_diagram": true,
+      "keywords": "airbag computer pinout, 30 track connector, pretensioner signal, driver airbag signal, passenger airbag signal, K diagnostic line, L diagnostic line, shunt, triggering wiring, broche calculateur airbag, connecteur 30 voies, فيشة كنترول الإيرباج, أطراف 30 بن, ضفيرة الإيرباج",
+      "page_number": 1122,
+      "section_title": "WIRING Airbags and seat belt pretensioners (88)",
+      "transcribed_text": "CONNECTION\nOne 30 track connector\nTrack | Allocation\n1 | + driver's pretensioner signal\n2 | - driver's pretensioner signal\n3 | + passenger's pretensioner signal\n4 | - passenger's pretensioner signal\n5 | + after ignition\n6* | + passenger airbag signal (line 1)\n7* | - passenger airbag signal (line 1)\n8 | Warning light\n9 | Earth\n10* | + driver's airbag signal\n11* | - driver's airbag signal\n12 | \"K\" diagnostic line\n13* | - passenger airbag signal (line 2)\n14* | - passenger airbag signal (line 2)\n15 | \"L\" diagnostic line\n16-17 | Shunt\n18-19 | Shunt\n20 | Not used\n21-22 | Shunt\n23 | Not used\n24 | Not used\n25-26 | Shunt\n26 | (paired with 25)\n27 | Not used\n28-29 | Shunt\n30 | Not used\n* depending on equipment\n\nNOTE:\n• The 30 track connector of the computer short circuits the various triggering lines when it is disconnected. In effect, shunts located opposite each pretensioner or airbag line prevent these systems triggering accidentally (due to the aerial effect, for example).\n• The feed to the computer and ignition modules is normally provided by the vehicle's battery.\nNevertheless, an energy reserve capacity is included in the computer in case the battery is disconnected at the beginning of an impact.\n\nIMPORTANT:\n• when an operation is carried out under the vehicle (exhaust, bodywork, etc.), do not use a hammer or transfer impact forces to the floor of the vehicle without removing the airbag / pretensioner fuse and waiting 5 minutes for the reserve capacity to discharge (see section \"Allocation of fuses\" wiring diagram technical note) .With airbag function(s) wait for 2 seconds for the unit to discharge automatically.\n• when fitting an after-sales electrical accessory (speaker, alarm or any device which may generate a magnetic field), it must not be placed near to the airbag and pretensioner computer.\n\nOPERATIONS ON THE TRIGGERING WIRING\nIf a fault is found on one of the wires, the component must be replaced and not repaired.\nThe wiring or connectors of this safety device are not designed to be repaired in the normal way.\nIMPORTANT: when fitting new wiring, check that it is not damaged and that it is clean.",
+      "visual_description": "Left column: Complete 30-track connector pinout table for the airbag and pretensioner central computer, detailing pretensioner tracks (1–4), + after ignition (5), passenger airbag line 1 (6*–7*) and line 2 (13*–14*), warning light (8), earth (9), driver airbag (10*–11*), K and L diagnostic lines (12, 15), safety shunt pairs (16–17, 18–19, 21–22, 25–26, 28–29), and unused tracks (20, 23, 24, 27, 30). Note that track 14* is printed as \"- passenger airbag signal (line 2)\" in the source table. Right column: Safety notes regarding connector short-circuit shunts, battery/reserve capacitor, under-vehicle hammering precautions, magnetic field clearance, and non-repairability of triggering wiring."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "XRBAG",
+      "has_illustration": false,
+      "has_wiring_diagram": false,
+      "keywords": "airbag operation, pretensioner triggering, decelerometer, electro-mechanical safety sensor, instrument panel warning light, XRBAG check, témoin airbag, fonctionnement prétensionneurs, لمبة الإيرباج, طريقة عمل الإيرباج والشدادات, فحص بعد حادث",
+      "page_number": 1123,
+      "section_title": "WIRING Airbags and seat belt pretensioners (88)",
+      "transcribed_text": "OPERATION WITH AIRBAG AND PRETENSIONER EQUIPMENT\nWhen the ignition is turned on, the airbag warning light illuminates for a few seconds then extinguishes.\nThe computer is then in stand-by mode and monitors vehicle decelerations as recorded by the integrated decelerometer,\nIn the event of a frontal impact of sufficient force, the pyrotechnic generators of the two seat belt pretensioners are triggered simultaneously after receiving confirmation of the impact by the electro-mechanical safety sensor.\nUnder the force of the gas generated by the system, a piston is moved in a cylinder, pulling a cable connected to a corresponding central buckle which retracts the seat belt (see pretensioners section).\nIf the frontal impact is greater, the decelerometer, through the impact confirmation by the electro-mechanical safety sensor, triggers the ignition modules of the pyrotechnic gas generators which inflate the driver and passenger airbag.\nThese systems will not trigger in the event of:\n- a side impact,\n- a rear impact.\nWhen triggered, a pyrotechnic gas generator produces an explosion and a small amount of smoke.\nNOTE: with pretensioners only, the computer only has one sensor (electro-mechanical) and operates like 1st generation computers.\n\nIMPORTANT : the system MUST must be checked using the XRBAG tool following:\n- an accident which did not cause the system to trigger,\n- an attempted theft or actual theft of the vehicle.\n- before selling a second hand car.\n\nINSTRUMENT PANEL WARNING LIGHT\nThis warning light is used for the pretensioners and airbags except for vehicles fitted with pretensioners only.\nWhen the ignition is turned on, it should illuminate for a few seconds, then extinguish (and remain extinguished). If it does not illuminate when the ignition is turned on or if it illuminates when the vehicle is moving, there is a fault in the system (see \"Fault finding\").",
+      "visual_description": "Two-column text page explaining airbag and pretensioner triggering logic, decelerometer and electro-mechanical safety sensor operation, non-triggering conditions (side/rear impacts), mandatory XRBAG inspection cases, and instrument panel warning light behavior. Two small boxed airbag warning light pictogram icons appear inline next to the warning light text and heading."
+    },
+    {
+      "chapter_or_system": "Wiring / Electrical",
+      "component_codes": "98722S, DI8801R, DI8802, 96423S, A, B, C",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "seat belt pretensioners, front seats, 70 mm retraction, catch A, pyrotechnic gas generator B, connector C, small opening buckle, inertia reel replacement, prétensionneurs de ceinture, boucle, شدادات حزام الأمان, كلبس الحزام, مقاعد أمامية, 70 مم",
+      "page_number": 1124,
+      "section_title": "WIRING Airbags and seat belt pretensioners (88)",
+      "transcribed_text": "D - SEAT BELT PRETENSIONERS\nDESCRIPTION\nThese are mounted on the side of the front seats.\n\nA pretensioner includes:\n- a special seat belt catch (A),\n- a pyrotechnic gas generator and ignition module (B).\n\nWhen triggered, the system retracts the catch by up to 70 mm (maximum).\n\nThe components of the pretensioner cannot be separated.\n\nIMPORTANT: the pretensioner catches must be used with seat belts having buckles with small openings.\n\nSEAT BELTS\nIf the seat belt pretensioners have been triggered, the front seat belt or belts must be replaced if they were in use at the time of the impact (if in any doubt, replace the seat belt). The physical forces applied to the catch affect the inertia reel and may have damaged the reel mechanism.",
+      "visual_description": "Top-left illustration (ref 98722S): View of a front seat frame showing the seat belt pretensioner mounted along the seat side and its wire harness routing underneath. Bottom-left cutaway diagram (ref DI8801R): Cross-section of the pretensioner assembly identifying callout A (seat belt catch), C (electrical connector on top of the generator), and B (pyrotechnic gas generator and ignition module inside the cylinder). Top-right cutaway diagram (ref DI8802): Cross-section of the pretensioner in the triggered state showing the piston displaced inside the cylinder and the catch pulled down (up to 70 mm retraction). Middle-right diagram (ref 96423S): Comparison of compatible vs. incompatible seat belt buckle tongues—left shows a valid tongue with a small square opening, right shows an incompatible tongue with a large slot marked with a large X."
+    }
+  ]
+}

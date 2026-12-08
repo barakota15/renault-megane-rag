@@ -1,0 +1,139 @@
+{
+  "batch_id": "wf_61_62_p0711_0722",
+  "chapter_or_system": "HVAC / Air Conditioning",
+  "notes": "Visual agent ingestion: Heating & Air Conditioning (HVAC / Compressor / Blower) (p.711-722)",
+  "pages": [
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99061R, 99060R, 99059R, L, R134a, P.A.G. SP 10",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, evaporator, expansion valve, evaporator sensor, resistance, R134a, PAG SP 10, climatisation, évaporateur, détendeur, sonde évaporateur, تكييف, ثلاجة التكييف, إيفابوراتير, بلف تكييف, أكسبنشن, حساس ثلاجة, فريون R134a, زيت كمبريسور, عزم ربط",
+      "page_number": 711,
+      "section_title": "AIR CONDITIONING - Evaporator (62)",
+      "transcribed_text": "AIR CONDITIONING\nEvaporator\n62\n\nREMOVAL\nThe evaporator may only be replaced after removing the fan assembly (see method on page 62-44).\nRemove the 10 mounting bolts from the half housings.\nExtract the evaporator sensor.\nSensor values:\nTemperature (°) | Resistance Ω\n4 | 13302\n20 | 6222\n25 | 4981\n\nRemove the expansion valve (bolt L).\nExtract the evaporator.\n\nREFITTING\nEnsure the wiring tubes do not touch (risk of noise).\nRefitting is the reverse of removal.\nTighten the bolts securing the union between the expansion valve and the evaporator to a torque of 0.6 daN.m (ensure the seals are in good condition).\nApply a vacuum, then fill the circuit with refrigerant R134a using the filling station (see method in the \"Air conditioning\" Workshop Repair Manual).\n\nIMPORTANT\nWhen replacing an evaporator, add 30 ml of P.A.G. SP 10 oil to the compressor.",
+      "visual_description": "Three technical line illustrations:\n1. Diagram 99061R: Side view of the HVAC evaporator housing assembly with two black arrows pointing to the mounting fasteners of the half housings.\n2. Diagram 99060R: Lower/side view of the evaporator housing showing the evaporator temperature sensor being extracted upward (indicated by a vertical arrow) with its wiring harness.\n3. Diagram 99059R: Close-up cutaway view of the expansion valve attached to the evaporator block, with callout L pointing to the two securing bolts.\nBelow the left column is a resistance-vs-temperature table for the evaporator sensor (4°: 13302 Ω, 20°: 6222 Ω, 25°: 4981 Ω)."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "F3R, E ENGINE, 99502-1R, 99058R, A, B, R134a",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, compressor, F3R engine, E engine, power assisted steering pump pulley, R134a, climatisation, compresseur, moteur F3R, تكييف, كمبريسور تكييف, كباس تكييف, طرمبة باور, سير مجموعة, فريون R134a, عزم ربط",
+      "page_number": 712,
+      "section_title": "AIR CONDITIONING - Compressor (F3R ENGINE) (62)",
+      "transcribed_text": "F3R ENGINE | AIR CONDITIONING - Compressor | 62\n\nREPLACEMENT\nNOTE\nE ENGINE\nThere are no special notes for replacing the compressor. Follow the method given below.\n\nDrain the circuit of refrigerant R134a (see method in the \"Air conditioning\" Workshop Repair Manual).\nDisconnect the battery.\nRemove:\n- the injection computer,\n- the belt (see section 11),\n- the power assisted steering pump pulley, 3 bolts (A).\n\nUnclip the power assisted steering fluid reservoir.\nRemove the retaining bolt for the R134a pipes.\nRemove the 4 compressor mounting bolts (B).\n\nREFITTING\nIf a new compressor is fitted, it is supplied filled with oil.\nBefore refitting, fit the lower 2 mounting bolts to the compressor.\nPosition the compressor correctly (filling plug and connector at the top).\nTighten the 4 bolts (B).\nTighten the retaining bolts for the R134a pipes on the compressor to a torque of 3 daN.m.\nApply a vacuum, then fill the circuit with refrigerant R134a using the filling station (see method in the \"Air conditioning\" Workshop Repair Manual).\n\nIMPORTANT\nWhen replacing a compressor, it is important to ensure the correct oil level (see page 62-48).",
+      "visual_description": "Two technical line illustrations:\n1. Diagram 99502-1R: Front engine accessory drive view showing the crankshaft pulley, auxiliary belt pulleys, and the power assisted steering (PAS) pump pulley at top right with callout A pointing to its 3 mounting bolts, and the A/C compressor pulley positioned below it.\n2. Diagram 99058R: Angled view of the A/C compressor installed in the engine bay, showing corrugated wiring loom, refrigerant hoses, and callout B pointing to the compressor mounting bolts."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "F8Q, 99211S, R134a",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, compressor, F8Q engine, alternator, cooling assembly, R134a, climatisation, compresseur, moteur F8Q, تكييف, كمبريسور تكييف, كباس تكييف, دينامو, ديزل F8Q, فريون R134a, عزم ربط",
+      "page_number": 713,
+      "section_title": "AIR CONDITIONING - Compressor (F8Q ENGINE) (62)",
+      "transcribed_text": "F8Q ENGINE | AIR CONDITIONING - Compressor | 62\n\nREMOVAL\nDrain the circuit of refrigerant R134a (see method in the \"Air conditioning\" Workshop Repair Manual).\nDisconnect the battery.\nRemove:\n- the cooling assembly (see method in chapter 19),\n- the alternator (see section 16),\n- the retaining bolt for the R134a pipes.\n- the 4 compressor mounting bolts.\n\nREFITTING\nRefitting is the reverse of removal.\nTighten the retaining bolt for the R134a pipes on the compressor to a torque of 3 daN.m.\nFill the refrigerant R134a circuit using the filling station.\n\nIMPORTANT\nWhen replacing a compressor, it is important to ensure the correct oil level (see page 62-48).",
+      "visual_description": "One technical line illustration:\nDiagram 99211S: Front-side view of the F8Q engine accessory belt drive showing the alternator at top right, tensioner/idler pulleys, crankshaft pulley, and the A/C compressor with multi-ribbed clutch pulley at bottom center-right."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "SD7V, PRG62.1, SP 10, P.A.G., R134a",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, compressor oil level, variable displacement compressor, SD7V, PAG SP 10, oil plug, R134a, climatisation, niveau huile compresseur, تكييف, زيت كمبريسور, كباس SD7V, زيت PAG SP 10, طبة زيت, معايرة زيت, عزم ربط",
+      "page_number": 714,
+      "section_title": "AIR CONDITIONING - Compressor oil level (62)",
+      "transcribed_text": "AIR CONDITIONING\nCompressor oil level\n62\n\nVARIABLE DISPLACEMENT COMPRESSOR SD7V\nDrain the circuit of refrigerant R134a (see method in the \"Air conditioning\" Workshop Repair Manual).\nThe compressor must be removed.\nUnscrew and remove the oil plug.\nTurn the compressor over and allow the oil to drain out (to drain as much oil as possible, turn the compressor by hand).\nTop up the compressor oil level by injecting 135 cc of SP 10 (P.A.G. oil).\nRefit the oil plug as quickly as possible and leave the air conditioning system hermetically sealed to minimise the absorption of moisture by the oil in the compressor.\nRefit the drain plug taking care to ensure the seal and the sealing face are clean (torque tighten to 1.5 daN.m).\nRefit the compressor.\nFill the circuit with R134a using the filling station.\n\nIMPORTANT\nIf an existing compressor is being replaced by a new compressor, some of the oil from the new compressor must be drained off, to ensure that the amount of oil in the new compressor corresponds to that drained from the old compressor.\nOil drained from new compressor = Oil in new compressor - Oil remaining in old compressor\n\nIMPORTANT\nThe compressor oil level must be topped up if a pipe has burst.",
+      "visual_description": "One technical line illustration:\nDiagram PRG62.1: Isometric drawing of the Sanden SD7V variable displacement A/C compressor showing the front ribbed pulley/clutch assembly, mounting lugs, top oil plug port, rear housing plate, and electrical connector wire lead extending upward."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "98836S, 98838S, R134a",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, condenser, radiator grille, upper cross member, fan assembly, pressostat, thermistor, dehydrating bottle, R134a, climatisation, condenseur, تكييف, سربنتينة تكييف, كوندنسر, مروحة ريداتير, صدر عربية, شبكة امامية, فريون R134a",
+      "page_number": 715,
+      "section_title": "AIR CONDITIONING - Condenser (62)",
+      "transcribed_text": "AIR CONDITIONING\nCondenser\n62\n\nREMOVAL\nPut the vehicle on a lift.\nUnclip the power assisted steering fluid reservoir.\nDrain the refrigerant fluid R134a from the circuit (see method in the \"Air conditioning\" Workshop Repair Manual).\nRemove the dehydrating bottle.\nFit plugs to the openings to prevent the absorption of moisture.\nDisconnect:\n- the connector for the fan assembly,\n- the connector for the thermistor,\n- the connector for the trifunction pressostat,\n- the connector for the fan assembly relay.\nRemove the engine undertray.\nRemove the 2 lower mounting bolts from the fan assembly, then the 2 upper bolts.\nRemove the fan assembly with its mounting.\nRemove the 2 half-grilles from the radiator grille.\nRemove the 6 mounting bolts from the upper cross member.\nRemove the mounting bolt from the pipes on the condenser.\nFit plugs to the openings to prevent the absorption of moisture.\nLift the cooling assembly and move it as far forward as possible.",
+      "visual_description": "Two technical line illustrations:\n1. Diagram 98836S: Front grille/headlamp surround detail showing the radiator half-grille area and retaining clip/fastener.\n2. Diagram 98838S: Front upper cross member / slam panel view showing mounting points and surrounding engine bay trim above the radiator/condenser assembly."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99177-1R2, R134a, P.A.G. SP 10",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, condenser, mounting bolts, radiator, R134a, PAG SP 10, climatisation, condenseur, تكييف, سربنتينة تكييف, كوندنسر, ريداتير, زيت PAG SP 10, فريون R134a",
+      "page_number": 716,
+      "section_title": "AIR CONDITIONING - Condenser (continued) (62)",
+      "transcribed_text": "AIR CONDITIONING\nCondenser\n62\n\nRemove the 2 lower mounting bolts using an extension via the bumper.\nRemove the 2 upper mounting bolts.\nMove the radiator as far back as possible towards the engine.\nRelease the condenser.\n\nREFITTING\nRefitting is the reverse of removal.\nCheck the condition of the seals.\nApply a vacuum, then fill the circuit with refrigerant R134a using the filling station (see method in the \"Air conditioning\" Workshop Repair Manual).\n\nIMPORTANT\nWhen replacing the condenser, add 30 ml of P.A.G. SP 10 oil to the compressor.",
+      "visual_description": "One technical line illustration:\nDiagram 99177-1R2: View of the cooling fan assembly, shroud, and dehydrating bottle (left), with two vertical black arrows indicating the two upper condenser mounting bolts along the top frame rail."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99062R1, K, L, R134a",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, expansion valve, evaporator, tightening torque, R134a, climatisation, détendeur, couple de serrage, تكييف, بلف تكييف, أكسبنشن, ثلاجة التكييف, عزم ربط, فريون R134a",
+      "page_number": 717,
+      "section_title": "AIR CONDITIONING - Expansion valve (62)",
+      "transcribed_text": "AIR CONDITIONING\nExpansion valve\n62\n\nREPLACEMENT\nDrain the refrigerant R134a from the circuit (see method in the \"Air conditioning\" Workshop Repair Manual).\nRemove:\n- mounting bolt (K) securing the connecting pipes,\n- the two bolts (L) mounting the expansion valve on the evaporator.\n\nWhen refitting, ensure the pipe seals are in good condition.\n\nTightening torques:\n- bolt (K) : 0.8 daN.m\n- bolt (L) : 0.6 daN.m\n\nApply a vacuum, then fill the circuit with refrigerant R134a using the filling station (see method in the \"Air conditioning\" Workshop Repair Manual).",
+      "visual_description": "One technical line illustration:\nDiagram 99062R1: Engine bay bulkhead/firewall view behind the coolant expansion tank and brake fluid reservoir showing the A/C pipes connecting to the expansion valve. Callout K indicates the mounting bolt securing the connecting pipes to the expansion valve, and callout L points to the expansion valve mounting bolts on the evaporator."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99177-1R, A, B, C, R134a, P.A.G. SP 10",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, dehydrating bottle, receiver drier, cooling assembly, PAG SP 10, R134a, climatisation, bouteille déshydratante, تكييف, فلتر فريون, مجفف تكييف, ريسيفير دراير, زيت PAG SP 10, فريون R134a",
+      "page_number": 718,
+      "section_title": "AIR CONDITIONING - Dehydrating bottle (62)",
+      "transcribed_text": "AIR CONDITIONING\nDehydrating bottle\n62\n\nREMOVAL\nDrain the refrigerant R134a from the circuit (see method in the \"Air conditioning\" Workshop Repair Manual).\nRemove the bolt mounting the pipes to the dehydrating bottle (A).\nRemove nut (C) from under the dehydrating bottle.\nRemove the 2 bolts mounting the dehydrating bottle to the cooling assembly (B).\nFit plugs to the openings to prevent the absorption of moisture.\n\nREFITTING\nRefitting is the reverse of removal.\nLubricate threads using P.A.G. SP 10 oil and check the condition of the seals.\nApply a vacuum, then fill the circuit with refrigerant R134a using the filling station (see method in the \"Air conditioning\" Workshop Repair Manual).\nWhen replacing the dehydrating bottle, add 15 ml of P.A.G. SP 10 oil to the compressor.",
+      "visual_description": "One technical line illustration:\nDiagram 99177-1R: View of the cooling fan shroud and the cylindrical dehydrating bottle mounted on the left side, with callout A pointing to the top pipe mounting bolt, callout B pointing to the 2 bolts securing the bottle bracket to the cooling assembly, and callout C pointing to the lower nut underneath the bottle."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "PRG62.2, PRG62.3, R134a, P.A.G. SP 10",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, connecting pipes, low pressure pipe, high pressure pipe, compressor, condenser, expansion valve, PAG SP 10, R134a, climatisation, tuyaux de liaison, haute pression, basse pression, تكييف, خراطيم تكييف, مواسير تكييف, ماسورة ضغط عالي, ماسورة ضغط واطي, أولسيهات تكييف, زيت PAG SP 10",
+      "page_number": 719,
+      "section_title": "AIR CONDITIONING - Connecting pipes (62)",
+      "transcribed_text": "AIR CONDITIONING\nConnecting pipes\n62\n\nDisconnect the battery.\nDrain the refrigerant R134a from the circuit (see method in the \"Air conditioning\" Workshop Repair Manual).\n\nLOW PRESSURE PIPE\nREMOVAL\nRemove the mounting bolt from the expansion valve.\nFit plugs to the expansion valve and the pipe.\nRemove the mounting bolt from the compressor.\nFit plugs in the openings on the compressor and the pipe.\nRemove the low pressure pipe.\n\nREFITTING\nRefitting is the reverse of removal.\nCheck the condition of seals and lubricate with P.A.G. SP 10 oil (2 g approximately).\nWhen replacing a pipe, add 10 ml of SP 10 oil or if a pipe bursts (rapid leak), add 100 ml.\n\nHIGH PRESSURE PIPE BETWEEN COMPRESSOR AND CONDENSER\nREMOVAL\nRemove the mounting bolt from the compressor.\nFit plugs to the compressor and the pipe.\nRemove the mounting bolt from the condenser.\nFit the trifunction pressostat.\nRemove the pipe.\nFit plugs in the openings.\n\nREFITTING\nRefitting is the reverse of removal.\nCheck the condition of seals and lubricate with P.A.G. SP 10 oil (2 g approximately).\nWhen replacing a pipe, add 10 ml of SP 10 oil or if a pipe bursts (rapid leak), add 100 ml.",
+      "visual_description": "Two exploded technical line illustrations:\n1. Diagram PRG62.2 (left): Low pressure pipe routed between the A/C compressor (bottom left) and the expansion valve/evaporator (top right), showing dashed alignment lines and O-ring seals at both flange connections.\n2. Diagram PRG62.3 (right): High pressure pipe routed between the A/C compressor (top right) and the condenser (bottom left), showing dashed alignment lines, mounting brackets, and O-ring seals at both connections."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "PRG62.4, PRG62.5, R134a, P.A.G. SP 10",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, connecting pipes, high pressure pipe, dehydrating bottle, expansion valve, condenser, PAG SP 10, R134a, climatisation, tuyaux haute pression, تكييف, مواسير تكييف, ماسورة ضغط عالي, مجفف تكييف, سربنتينة تكييف, بلف تكييف, أولسيهات تكييف, زيت PAG SP 10",
+      "page_number": 720,
+      "section_title": "AIR CONDITIONING - Connecting pipes (continued) (62)",
+      "transcribed_text": "AIR CONDITIONING\nConnecting pipes\n62\n\nDisconnect the battery.\nDrain the refrigerant R134a from the circuit (see method in the \"Air conditioning\" Workshop Repair Manual).\n\nHIGH PRESSURE PIPE BETWEEN THE DEHYDRATING BOTTLE AND EXPANSION VALVE\nREMOVAL\nRelease the pipe from its mountings.\nRemove:\n- the air filter sleeve,\n- the air filter mounting,\n- the high pressure pipe.\n\nREFITTING\nRefitting is the reverse of removal.\nCheck the condition of seals and lubricate with P.A.G. SP 10 oil (2 g approximately).\nWhen replacing a pipe, add 10 ml of SP 10 oil or if a pipe bursts (rapid leak), add 100 ml.\n\nHIGH PRESSURE PIPE BETWEEN THE DEHYDRATING BOTTLE AND CONDENSER\nREMOVAL\nRemove:\n- the mounting bolt on the dehydrating bottle.\n- the mounting bolt on the condenser.\nFit plugs to the openings.\nRemove the high pressure pipe.\n\nREFITTING\nRefitting is the reverse of removal.\nCheck the condition of seals and lubricate with P.A.G. SP 10 oil (2 g approximately).\nWhen replacing a pipe, add 10 ml of SP 10 oil or if a pipe bursts (rapid leak), add 100 ml.",
+      "visual_description": "Two exploded technical line illustrations:\n1. Diagram PRG62.4 (left): High pressure pipe connecting the dehydrating bottle (left) to the expansion valve/evaporator (top right), showing dashed alignment lines and O-ring seals.\n2. Diagram PRG62.5 (right): High pressure pipe connecting the dehydrating bottle (top left) to the condenser port (bottom left), showing dashed alignment lines, cushioned sleeve/clamp, and O-ring seals."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99060S, 99177-1R1, SCHRADER",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, electrical control, evaporator sensor, trifunction pressostat, pressure switch, Schrader valve, cooling fan high speed, 2 bars, 19 bars, 27 bars, climatisation, commande électrique, sonde évaporateur, pressostat trifonction, تكييف, حساس ثلاجة, بريسوستات, حساس ضغط فريون, بلف شريدر, مروحة تكييف, عزم ربط",
+      "page_number": 721,
+      "section_title": "AIR CONDITIONING - Electrical control (62)",
+      "transcribed_text": "AIR CONDITIONING\nElectrical control\n62\n\nEVAPORATOR SENSOR\nThe temperature sensor is mounted on the body of the air conditioning unit in the scuttle panel.\nThe sensor can be removed after removing the fan unit (see method on page 62-44).\nRelease the wiring and remove the evaporator sensor.\n\nREFITTING\nRefitting is the reverse of removal.\nEnsure the mounting hole on the evaporator is correctly positioned before refitting the sensor.\n\nTRIFUNCTION PRESSOSTAT\nThe trifunction pressostat protecting the refrigerant circuit has three functions:\n- low pressure (2 bars),\n- high pressure (27 bars),\n- engine cooling fan high speed (19 bars).\nIt is located next to the dehydrating bottle.\nOperations may be carried out on the pressostat without the refrigerant circuit being drained; it is mounted using a \"SCHRADER\" valve.\nTightening torque : 0.9 daN.m.",
+      "visual_description": "Two technical line illustrations:\n1. Diagram 99060S (left): Evaporator/HVAC housing showing the evaporator temperature sensor installed at top right with its wiring lead routed along the side.\n2. Diagram 99177-1R1 (right): Cooling fan shroud and dehydrating bottle assembly with a black arrow pointing to the trifunction pressostat screwed onto the refrigerant pipe line next to the dehydrating bottle."
+    },
+    {
+      "chapter_or_system": "HVAC / Air Conditioning",
+      "component_codes": "99063R1, A, B, C, D, E, F, G",
+      "has_illustration": true,
+      "has_wiring_diagram": false,
+      "keywords": "air conditioning, electrical control, component unit, scuttle panel, evaporator sensor connector, power module, wiper motor connector, air conditioning intermediate connector, air recycling motor connector, fan assembly relay, climatisation, boîtier composants, تكييف, ضفيرة تكييف, فيشة, ريلي مروحة, حساس ثلاجة, وحدة باور, موتور مساحات, هواية داخلية",
+      "page_number": 722,
+      "section_title": "AIR CONDITIONING - Electrical control (Component unit) (62)",
+      "transcribed_text": "AIR CONDITIONING\nElectrical control\n62\n\nCOMPONENT UNIT\nThis is located in the scuttle panel, mounted by a strap (A) to the air conditioning unit.\n\nKey to components:\nB - Evaporator sensor connector\nC - Power module\nD - Wiper motor connector\nE - Air conditioning intermediate connector\nF - Air recycling motor connector\nG - Fan assembly relay\n\nDescription of the component unit\n- 2 track connector for the evaporator sensor.\n- 12 track connector for the air conditioning intermediate loom.\n- 4 track connector for the air recycling motor.\n- Fan relay.",
+      "visual_description": "One technical line illustration:\nDiagram 99063R1: View inside the scuttle panel/plenum chamber showing the HVAC component unit strapped to the air conditioning housing, with callout letters: A (mounting strap), B (2-track evaporator sensor connector), C (power module), D (wiper motor connector), E (12-track air conditioning intermediate connector), F (4-track air recycling motor connector), and G (fan assembly relay)."
+    }
+  ]
+}
